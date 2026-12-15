@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="지그비 1C 릴레이 4채널·1채널 모듈 도식">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef2f7"/>
+    </linearGradient>
+    <linearGradient id="pcb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e293b"/><stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#334155"/><stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#dbe3ec" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#grid)" opacity="0.55"/>
+
+  <!-- title chip -->
+  <g font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+    <rect x="48" y="52" width="268" height="52" rx="26" fill="#0f172a"/>
+    <text x="182" y="86" text-anchor="middle" fill="#ffffff" font-size="26" font-weight="700">Zigbee 1C Relay</text>
+    <text x="48" y="152" fill="#64748b" font-size="24">AC 85–250V · NC / COM / NO</text>
+  </g>
+
+  <!-- 4CH module -->
+  <g filter="url(#sh)">
+    <rect x="70" y="210" width="660" height="330" rx="26" fill="url(#pcb)"/>
+    <rect x="70" y="210" width="660" height="330" rx="26" fill="none" stroke="#0b1220" stroke-width="3"/>
+    <!-- terminal blocks: 4 groups of 3 -->
+    <g fill="#0b3b2e">
+      <rect x="104" y="250" width="132" height="54" rx="10"/>
+      <rect x="266" y="250" width="132" height="54" rx="10"/>
+      <rect x="428" y="250" width="132" height="54" rx="10"/>
+      <rect x="590" y="250" width="112" height="54" rx="10"/>
+    </g>
+    <g fill="#f59e0b">
+      <circle cx="126" cy="277" r="7"/><circle cx="156" cy="277" r="7"/><circle cx="186" cy="277" r="7"/>
+      <circle cx="288" cy="277" r="7"/><circle cx="318" cy="277" r="7"/><circle cx="348" cy="277" r="7"/>
+      <circle cx="450" cy="277" r="7"/><circle cx="480" cy="277" r="7"/><circle cx="510" cy="277" r="7"/>
+      <circle cx="612" cy="277" r="7"/><circle cx="642" cy="277" r="7"/>
+    </g>
+    <!-- relays -->
+    <g fill="url(#cap)">
+      <rect x="112" y="336" width="128" height="120" rx="10"/>
+      <rect x="272" y="336" width="128" height="120" rx="10"/>
+      <rect x="432" y="336" width="128" height="120" rx="10"/>
+      <rect x="592" y="336" width="106" height="120" rx="10"/>
+    </g>
+    <g fill="#94a3b8" font-family="Pretendard, sans-serif" font-size="20" text-anchor="middle">
+      <text x="176" y="404">CH1</text><text x="336" y="404">CH2</text><text x="496" y="404">CH3</text><text x="645" y="404">CH4</text>
+    </g>
+    <!-- status leds -->
+    <g fill="#f97316">
+      <circle cx="132" cy="486" r="6"/><circle cx="292" cy="486" r="6"/><circle cx="452" cy="486" r="6"/><circle cx="612" cy="486" r="6"/>
+    </g>
+    <text x="660" y="494" text-anchor="end" fill="#64748b" font-family="Pretendard, sans-serif" font-size="18">4CH</text>
+  </g>
+
+  <!-- 1CH module -->
+  <g filter="url(#sh)">
+    <rect x="70" y="600" width="330" height="230" rx="24" fill="url(#pcb)"/>
+    <g fill="#0b3b2e">
+      <rect x="104" y="638" width="132" height="50" rx="10"/>
+    </g>
+    <g fill="#f59e0b">
+      <circle cx="126" cy="663" r="7"/><circle cx="156" cy="663" r="7"/><circle cx="186" cy="663" r="7"/>
+    </g>
+    <rect x="272" y="638" width="96" height="50" rx="10" fill="#0b3b2e"/>
+    <circle cx="296" cy="663" r="7" fill="#f59e0b"/><circle cx="326" cy="663" r="7" fill="#f59e0b"/>
+    <rect x="112" y="716" width="140" height="86" rx="10" fill="url(#cap)"/>
+    <text x="182" y="770" text-anchor="middle" fill="#94a3b8" font-family="Pretendard, sans-serif" font-size="20">CH1</text>
+    <circle cx="286" cy="760" r="6" fill="#f97316"/>
+    <text x="368" y="812" text-anchor="end" fill="#64748b" font-family="Pretendard, sans-serif" font-size="18">1CH</text>
+  </g>
+
+  <!-- zigbee antenna waves -->
+  <g stroke="#f97316" stroke-width="4" fill="none" opacity="0.9">
+    <path d="M640 690a40 40 0 0 1 0 56"/>
+    <path d="M672 668a78 78 0 0 1 0 100"/>
+    <path d="M704 646a116 116 0 0 1 0 144"/>
+  </g>
+  <text x="672" y="640" text-anchor="middle" fill="#f97316" font-family="Pretendard, sans-serif" font-size="22" font-weight="700">Zigbee</text>
+
+  <g font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+    <text x="70" y="900" fill="#0f172a" font-size="30" font-weight="700">4CH + 1CH = 5구역</text>
+    <text x="70" y="944" fill="#64748b" font-size="22">기존 3선식 구동기 5개를 그대로 물려 앱으로 개폐</text>
+  </g>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="D형 실리콘 문풍지 단면 도식">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef2f7"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e2e8f0"/><stop offset="1" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="silicone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dbe4ee"/>
+    </linearGradient>
+    <filter id="sh2" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+    <pattern id="grid2" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#dbe3ec" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg2)"/>
+  <rect width="800" height="1000" fill="url(#grid2)" opacity="0.55"/>
+
+  <g font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+    <rect x="48" y="52" width="300" height="52" rx="26" fill="#0f172a"/>
+    <text x="198" y="86" text-anchor="middle" fill="#ffffff" font-size="26" font-weight="700">D-Profile Silicone</text>
+    <text x="48" y="152" fill="#64748b" font-size="24">접착식 · D형 단면 · 5M × 2롤</text>
+  </g>
+
+  <!-- door frame section -->
+  <g filter="url(#sh2)">
+    <rect x="90" y="220" width="250" height="520" rx="14" fill="url(#frame)" stroke="#b6c2d1" stroke-width="3"/>
+    <text x="215" y="800" text-anchor="middle" fill="#64748b" font-family="Pretendard, sans-serif" font-size="22">문틀 (단면)</text>
+    <!-- adhesive strip -->
+    <rect x="340" y="220" width="26" height="520" fill="#f97316" opacity="0.85"/>
+    <text x="353" y="200" text-anchor="middle" fill="#f97316" font-family="Pretendard, sans-serif" font-size="20" font-weight="700">양면테이프</text>
+  </g>
+
+  <!-- D profile body -->
+  <g filter="url(#sh2)">
+    <path d="M366 260h58a120 120 0 0 1 0 240h-58z" fill="url(#silicone)" stroke="#94a3b8" stroke-width="3"/>
+    <path d="M366 260h58a120 120 0 0 1 0 240h-58z" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.6"/>
+    <path d="M424 292a80 80 0 0 1 0 176" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 8"/>
+    <!-- height dimension -->
+    <g stroke="#0f172a" stroke-width="2">
+      <path d="M470 260h26M470 500h26M483 260v240"/>
+    </g>
+    <text x="500" y="390" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="24" font-weight="700">9mm</text>
+    <!-- width dimension -->
+    <g stroke="#0f172a" stroke-width="2">
+      <path d="M340 530v30M424 530v30M340 545h84"/>
+    </g>
+    <text x="382" y="580" text-anchor="middle" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="24" font-weight="700">5mm</text>
+  </g>
+
+  <!-- door leaf -->
+  <g filter="url(#sh2)">
+    <rect x="520" y="300" width="190" height="360" rx="10" fill="#e8edf4" stroke="#b6c2d1" stroke-width="3"/>
+    <text x="615" y="700" text-anchor="middle" fill="#64748b" font-family="Pretendard, sans-serif" font-size="22">문짝</text>
+  </g>
+
+  <g stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 7">
+    <path d="M462 380h56"/>
+  </g>
+
+  <g font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+    <rect x="90" y="856" width="620" height="86" rx="18" fill="#0f172a"/>
+    <text x="118" y="894" fill="#ffffff" font-size="24" font-weight="700">10m 기준 1m당 약 630원</text>
+    <text x="118" y="926" fill="#94a3b8" font-size="20">문틈 1곳 시공에 2~3m면 충분 · 남는 길이는 창틀 보강용</text>
+  </g>
+</svg>
