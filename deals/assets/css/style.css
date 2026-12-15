@@ -504,9 +504,14 @@ select#sort {
 
 /* 도식 이미지 카드 */
 .card-media.light { background: #f8fafc; }
-.card-media.light .overlay { background: linear-gradient(transparent, rgba(248,250,252,.96)); }
-.card-media.light .tagline { border: 1px solid var(--line); }
-.card-media.light .credit { color: #64748b; }
+.card-media.light .overlay {
+  inset: 0 0 auto 0;
+  padding: 10px 12px 0;
+  background: none;
+  align-items: flex-start;
+}
+.card-media.light .tagline { border: 1px solid var(--line); box-shadow: 0 1px 2px rgba(15,23,42,.06); }
+.card-media.light .credit { display: none; }
 .card-media.light .save-badge { box-shadow: 0 8px 18px -10px rgba(234,88,12,.55); }
 
 .why {

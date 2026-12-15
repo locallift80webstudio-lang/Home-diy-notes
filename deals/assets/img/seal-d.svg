@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680" width="800" height="680" role="img" aria-label="D형 실리콘 문풍지 단면 도식">
   <defs>
     <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef2f7"/>
+      <stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef3f9"/>
     </linearGradient>
     <linearGradient id="frame" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#e2e8f0"/><stop offset="1" stop-color="#cbd5e1"/>
@@ -13,48 +13,42 @@
       <feDropShadow dx="0" dy="9" stdDeviation="11" flood-color="#0f172a" flood-opacity="0.16"/>
     </filter>
     <pattern id="grid2" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#dbe3ec" stroke-width="1"/>
+      <path d="M40 0H0V40" fill="none" stroke="#dce4ee" stroke-width="1"/>
     </pattern>
   </defs>
 
   <rect width="800" height="680" fill="url(#bg2)"/>
-  <rect width="800" height="680" fill="url(#grid2)" opacity="0.55"/>
-
-  <g font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
-    <rect x="48" y="44" width="296" height="50" rx="25" fill="#0f172a"/>
-    <text x="196" y="77" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="700">D-Profile Silicone</text>
-    <text x="48" y="134" fill="#64748b" font-size="23">접착식 · D형 단면 · 5M × 2롤 = 10m</text>
-  </g>
+  <rect width="800" height="680" fill="url(#grid2)" opacity="0.5"/>
 
   <!-- door frame section -->
   <g filter="url(#sh2)">
-    <rect x="120" y="196" width="196" height="374" rx="12" fill="url(#frame)" stroke="#b6c2d1" stroke-width="3"/>
-    <rect x="316" y="196" width="26" height="374" fill="#f97316" opacity="0.85"/>
-    <text x="329" y="178" text-anchor="middle" fill="#ea580c" font-family="Pretendard, sans-serif" font-size="19" font-weight="700">양면테이프</text>
-    <text x="218" y="600" text-anchor="middle" fill="#64748b" font-family="Pretendard, sans-serif" font-size="21">문틀 (단면)</text>
+    <rect x="110" y="150" width="192" height="360" rx="12" fill="url(#frame)" stroke="#b6c2d1" stroke-width="3"/>
+    <rect x="302" y="150" width="26" height="360" fill="#f97316" opacity="0.85"/>
+    <text x="315" y="132" text-anchor="middle" fill="#ea580c" font-family="Pretendard, sans-serif" font-size="19" font-weight="700">양면테이프</text>
+    <text x="206" y="544" text-anchor="middle" fill="#64748b" font-family="Pretendard, sans-serif" font-size="21">문틀 (단면)</text>
   </g>
 
   <!-- D profile body -->
   <g filter="url(#sh2)">
-    <path d="M342 226h54a106 106 0 0 1 0 212h-54z" fill="url(#silicone)" stroke="#94a3b8" stroke-width="3"/>
-    <path d="M396 254a78 78 0 0 1 0 156" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 8"/>
+    <path d="M328 180h50a100 100 0 0 1 0 200h-50z" fill="url(#silicone)" stroke="#94a3b8" stroke-width="3"/>
+    <path d="M378 208a72 72 0 0 1 0 144" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 8"/>
     <g stroke="#0f172a" stroke-width="2">
-      <path d="M438 226h24M438 438h24M450 226v212"/>
+      <path d="M416 180h22M416 380h22M427 180v200"/>
     </g>
-    <text x="472" y="340" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="23" font-weight="700">9mm</text>
+    <text x="446" y="288" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="23" font-weight="700">9mm</text>
     <g stroke="#0f172a" stroke-width="2">
-      <path d="M320 470v26M396 470v26M320 483h76"/>
+      <path d="M306 404v24M378 404v24M306 416h72"/>
     </g>
-    <text x="358" y="522" text-anchor="middle" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="23" font-weight="700">5mm</text>
+    <text x="342" y="452" text-anchor="middle" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="23" font-weight="700">5mm</text>
   </g>
 
   <!-- door leaf -->
   <g filter="url(#sh2)">
-    <rect x="520" y="250" width="182" height="300" rx="10" fill="#e8edf4" stroke="#b6c2d1" stroke-width="3"/>
-    <text x="611" y="596" text-anchor="middle" fill="#64748b" font-family="Pretendard, sans-serif" font-size="21">문짝</text>
+    <rect x="520" y="196" width="172" height="284" rx="10" fill="#e8edf4" stroke="#b6c2d1" stroke-width="3"/>
+    <text x="606" y="544" text-anchor="middle" fill="#64748b" font-family="Pretendard, sans-serif" font-size="21">문짝</text>
   </g>
 
   <g stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 7">
-    <path d="M412 340h104"/>
+    <path d="M392 280h108"/>
   </g>
 </svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680" width="800" height="680" role="img" aria-label="지그비 1C 릴레이 4채널·1채널 모듈 도식">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef2f7"/>
+      <stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef3f9"/>
     </linearGradient>
     <linearGradient id="pcb" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#1e293b"/><stop offset="1" stop-color="#0f172a"/>
@@ -13,67 +13,64 @@
       <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#0f172a" flood-opacity="0.18"/>
     </filter>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#dbe3ec" stroke-width="1"/>
+      <path d="M40 0H0V40" fill="none" stroke="#dce4ee" stroke-width="1"/>
     </pattern>
   </defs>
 
   <rect width="800" height="680" fill="url(#bg)"/>
-  <rect width="800" height="680" fill="url(#grid)" opacity="0.55"/>
-
-  <g font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
-    <rect x="48" y="44" width="262" height="50" rx="25" fill="#0f172a"/>
-    <text x="179" y="77" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="700">Zigbee 1C Relay</text>
-    <text x="48" y="134" fill="#64748b" font-size="23">AC 85–250V · 채널별 NC / COM / NO</text>
-  </g>
+  <rect width="800" height="680" fill="url(#grid)" opacity="0.5"/>
 
   <!-- 4CH module -->
   <g filter="url(#sh)">
-    <rect x="70" y="176" width="660" height="250" rx="24" fill="url(#pcb)"/>
+    <rect x="96" y="96" width="608" height="252" rx="24" fill="url(#pcb)"/>
     <g fill="#0b3b2e">
-      <rect x="104" y="206" width="132" height="48" rx="9"/>
-      <rect x="266" y="206" width="132" height="48" rx="9"/>
-      <rect x="428" y="206" width="132" height="48" rx="9"/>
-      <rect x="590" y="206" width="112" height="48" rx="9"/>
+      <rect x="126" y="126" width="122" height="46" rx="9"/>
+      <rect x="276" y="126" width="122" height="46" rx="9"/>
+      <rect x="426" y="126" width="122" height="46" rx="9"/>
+      <rect x="576" y="130" width="24" height="38" rx="5" fill="none"/>
     </g>
     <g fill="#f59e0b">
-      <circle cx="126" cy="230" r="6"/><circle cx="156" cy="230" r="6"/><circle cx="186" cy="230" r="6"/>
-      <circle cx="288" cy="230" r="6"/><circle cx="318" cy="230" r="6"/><circle cx="348" cy="230" r="6"/>
-      <circle cx="450" cy="230" r="6"/><circle cx="480" cy="230" r="6"/><circle cx="510" cy="230" r="6"/>
-      <circle cx="612" cy="230" r="6"/><circle cx="642" cy="230" r="6"/>
+      <circle cx="146" cy="149" r="6"/><circle cx="172" cy="149" r="6"/><circle cx="198" cy="149" r="6"/>
+      <circle cx="296" cy="149" r="6"/><circle cx="322" cy="149" r="6"/><circle cx="348" cy="149" r="6"/>
+      <circle cx="446" cy="149" r="6"/><circle cx="472" cy="149" r="6"/><circle cx="498" cy="149" r="6"/>
     </g>
+    <rect x="566" y="126" width="108" height="46" rx="9" fill="#0b3b2e"/>
+    <circle cx="590" cy="149" r="6" fill="#f59e0b"/><circle cx="620" cy="149" r="6" fill="#f59e0b"/>
     <g fill="url(#cap)">
-      <rect x="112" y="284" width="128" height="98" rx="10"/>
-      <rect x="272" y="284" width="128" height="98" rx="10"/>
-      <rect x="432" y="284" width="128" height="98" rx="10"/>
-      <rect x="592" y="284" width="106" height="98" rx="10"/>
+      <rect x="132" y="200" width="120" height="96" rx="10"/>
+      <rect x="282" y="200" width="120" height="96" rx="10"/>
+      <rect x="432" y="200" width="120" height="96" rx="10"/>
+      <rect x="582" y="200" width="92" height="96" rx="10"/>
     </g>
     <g fill="#94a3b8" font-family="Pretendard, sans-serif" font-size="19" text-anchor="middle">
-      <text x="176" y="341">CH1</text><text x="336" y="341">CH2</text><text x="496" y="341">CH3</text><text x="645" y="341">CH4</text>
+      <text x="192" y="256">CH1</text><text x="342" y="256">CH2</text><text x="492" y="256">CH3</text><text x="628" y="256">CH4</text>
     </g>
     <g fill="#f97316">
-      <circle cx="132" cy="400" r="5"/><circle cx="292" cy="400" r="5"/><circle cx="452" cy="400" r="5"/><circle cx="612" cy="400" r="5"/>
+      <circle cx="152" cy="314" r="5"/><circle cx="302" cy="314" r="5"/><circle cx="452" cy="314" r="5"/><circle cx="602" cy="314" r="5"/>
     </g>
   </g>
 
   <!-- 1CH module -->
   <g filter="url(#sh)">
-    <rect x="70" y="456" width="330" height="172" rx="22" fill="url(#pcb)"/>
-    <rect x="104" y="482" width="132" height="44" rx="9" fill="#0b3b2e"/>
+    <rect x="96" y="382" width="316" height="160" rx="22" fill="url(#pcb)"/>
+    <rect x="126" y="406" width="122" height="42" rx="9" fill="#0b3b2e"/>
     <g fill="#f59e0b">
-      <circle cx="126" cy="504" r="6"/><circle cx="156" cy="504" r="6"/><circle cx="186" cy="504" r="6"/>
+      <circle cx="146" cy="427" r="6"/><circle cx="172" cy="427" r="6"/><circle cx="198" cy="427" r="6"/>
     </g>
-    <rect x="272" y="482" width="96" height="44" rx="9" fill="#0b3b2e"/>
-    <circle cx="296" cy="504" r="6" fill="#f59e0b"/><circle cx="326" cy="504" r="6" fill="#f59e0b"/>
-    <rect x="112" y="544" width="140" height="66" rx="10" fill="url(#cap)"/>
-    <text x="182" y="586" text-anchor="middle" fill="#94a3b8" font-family="Pretendard, sans-serif" font-size="19">CH1</text>
-    <circle cx="286" cy="576" r="5" fill="#f97316"/>
+    <rect x="282" y="406" width="92" height="42" rx="9" fill="#0b3b2e"/>
+    <circle cx="304" cy="427" r="6" fill="#f59e0b"/><circle cx="334" cy="427" r="6" fill="#f59e0b"/>
+    <rect x="132" y="464" width="130" height="58" rx="10" fill="url(#cap)"/>
+    <text x="197" y="500" text-anchor="middle" fill="#94a3b8" font-family="Pretendard, sans-serif" font-size="18">CH1</text>
+    <circle cx="294" cy="492" r="5" fill="#f97316"/>
   </g>
 
   <!-- zigbee antenna waves -->
   <g stroke="#f97316" stroke-width="4" fill="none" opacity="0.9">
-    <path d="M470 520a40 40 0 0 1 0 56"/>
-    <path d="M502 498a78 78 0 0 1 0 100"/>
-    <path d="M534 476a116 116 0 0 1 0 144"/>
+    <path d="M494 418a40 40 0 0 1 0 56"/>
+    <path d="M526 396a78 78 0 0 1 0 100"/>
+    <path d="M558 374a116 116 0 0 1 0 144"/>
   </g>
-  <text x="512" y="470" text-anchor="middle" fill="#f97316" font-family="Pretendard, sans-serif" font-size="21" font-weight="700">Zigbee</text>
+  <text x="536" y="368" text-anchor="middle" fill="#f97316" font-family="Pretendard, sans-serif" font-size="21" font-weight="700">Zigbee</text>
+  <text x="620" y="470" fill="#94a3b8" font-family="Pretendard, sans-serif" font-size="20">3선식</text>
+  <text x="620" y="500" fill="#94a3b8" font-family="Pretendard, sans-serif" font-size="20">구동기 ×5</text>
 </svg>
