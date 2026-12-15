@@ -28,7 +28,7 @@ window.DEAL_DATA = {
       name: "맨핫(MANHOT) 4×4 6구 지그비 스마트스위치",
       brand: "MANHOT",
       headline: "한국 2연 박스(126×124mm)에 틈새 없이 들어가는 6구",
-      image: { src: "assets/img/switch-6gang.jpg?v=2", alt: "맨핫 6구 지그비 스마트스위치 언박싱 사진", credit: "직접 촬영" },
+      image: { src: "assets/img/switch-6gang.jpg?v=2", alt: "거실 벽에 설치를 마친 맨핫 6구 지그비 스마트스위치", credit: "직접 촬영" },
       priceText: "27,100원",
       priceSub: "US $20.23 · 환율 1,340원 기준",
       priceKrw: 27100,
