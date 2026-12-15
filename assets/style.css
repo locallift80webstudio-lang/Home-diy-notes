@@ -638,6 +638,8 @@ figure img {
   height: auto;
   display: block;
   background: var(--soft);
+  border-radius: 14px;
+  border: 1px solid var(--line);
 }
 figcaption {
   font-family: var(--f-serif);
@@ -657,7 +659,7 @@ figcaption {
   background: linear-gradient(160deg, #f4f1ec 0%, #fbfaf8 100%);
   box-shadow: 0 26px 46px -38px rgba(22, 32, 42, 0.75);
 }
-.shot img { border-radius: 0; }
+.shot img { border-radius: 0; border: 0; }
 .shot.tall img {
   max-height: 580px;
   width: auto;
