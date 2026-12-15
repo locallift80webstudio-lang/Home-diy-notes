@@ -6,7 +6,7 @@
     <description>직접 뜯어보고 직접 고친 집 이야기. 전기 배선, 스마트 스위치, 지그비, 각방 난방, 창호 자동화까지 실제로 해보고 사진과 비용을 그대로 남긴 기록입니다.</description>
     <language>ko</language>
     <copyright>© 2026 홈DIY 노트</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:30:00 +0900</lastBuildDate>
     <generator>홈DIY 노트</generator>
     <atom:link href="https://locallift80webstudio-lang.github.io/Home-diy-notes/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -14,6 +14,15 @@
       <title>홈DIY 노트</title>
       <link>https://locallift80webstudio-lang.github.io/Home-diy-notes/</link>
     </image>
+    <item>
+      <title>구형 현대통신 월패드(HNT-2102K) × 베스틴 도어락(IDL-312R) 셀프 무선 연동 후기 (업체 13.5만 원 → 5.3만 원)</title>
+      <link>https://locallift80webstudio-lang.github.io/Home-diy-notes/posts/bestin-doorlock-wallpad-sync.html</link>
+      <guid isPermaLink="true">https://locallift80webstudio-lang.github.io/Home-diy-notes/posts/bestin-doorlock-wallpad-sync.html</guid>
+      <pubDate>Tue, 15 Dec 2026 19:30:00 +0900</pubDate>
+      <category>전기</category>
+      <category>스마트홈</category>
+      <description>2009년식 현대통신 이마주 HNT-2102K 월패드에 베스틴 IDL-312R 도어락을 4선 무선 연동기로 직접 연결한 기록. 송신기 HYT600HN-AU·수신기 HIR-RX240-N 구성, TB103 단자대 결선표, 등록 순서와 실제 비용(13.5만 원 → 5.3만 원)까지 사진 9장으로 정리했습니다.</description>
+    </item>
     <item>
       <title>아파트 거실 4구 스위치, 알리 지그비 6구 스마트 스위치 교체 후기 (2연 박스 사이즈 함정 + 천장 N선 요비선 작업)</title>
       <link>https://locallift80webstudio-lang.github.io/Home-diy-notes/posts/smart-switch-n-wire-diy.html</link>
