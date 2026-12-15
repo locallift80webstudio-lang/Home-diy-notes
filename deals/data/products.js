@@ -72,7 +72,7 @@ window.DEAL_DATA = {
       name: "전기 배선용 3mm 요비선 30M",
       brand: "JakyLove 6 Store",
       headline: "천장 등 구멍에서 스위치 복스까지 한 번에",
-      image: { src: "assets/img/fish-tape.jpg", alt: "천장 등 구멍에서 스위치 복스로 요비선이 통과한 사진", credit: "직접 촬영" },
+      image: { src: "assets/img/fish-tape.jpg?v=2", alt: "천장 등 구멍에서 스위치 복스로 주황색 요비선이 통과한 사진", credit: "직접 촬영" },
       priceText: "7,700원",
       priceSub: "US $5.77 · 환율 1,340원 기준",
       priceKrw: 7732,
