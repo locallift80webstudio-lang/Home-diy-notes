@@ -50,7 +50,7 @@ window.DEAL_DATA = {
       name: "맨핫(MANHOT) 1~4구 무중성선 지그비 스마트스위치",
       brand: "MANHOT",
       headline: "기존 배선 그대로, 2~3구 자리는 이걸로 끝",
-      image: { src: "assets/img/switch-neutralfree.jpg", alt: "무중성선 맨핫 스마트스위치를 설치한 벽면 사진", credit: "직접 촬영" },
+      image: { src: "assets/img/switch-neutralfree.jpg?v=2", alt: "주방등 3구 자리에 설치한 무중성선 맨핫 지그비 스마트스위치", credit: "직접 촬영" },
       priceText: "17,000원",
       priceSub: "US $12.69 · 환율 1,340원 기준",
       priceKrw: 17005,
