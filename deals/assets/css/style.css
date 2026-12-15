@@ -69,6 +69,19 @@ img, svg { display: block; max-width: 100%; }
   color: #94a3b8;
   font-variant-numeric: tabular-nums;
 }
+.disclosure .legal-link {
+  flex: none;
+  color: #fdba74;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(253,186,116,.45);
+  white-space: nowrap;
+}
+.disclosure .legal-link:hover { color: #fff; border-bottom-color: #fff; }
+@media (max-width: 720px) {
+  .disclosure .legal-link { margin-left: 18px; }
+}
 @media (max-width: 720px) {
   .disclosure .wrap { flex-wrap: wrap; }
   .disclosure .asof { margin-left: 18px; }
@@ -596,6 +609,79 @@ select#sort {
   background: var(--bg-alt);
 }
 .empty b { display: block; color: var(--ink); font-size: 16px; margin-bottom: 6px; }
+
+/* ── 이용 안내·면책 고지 ───────────────────────────── */
+.legal {
+  scroll-margin-top: 76px;
+  background: #f8fafc;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 34px 0 30px;
+}
+.legal h2 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 16px;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -.025em;
+  color: var(--ink);
+}
+.legal h2::before {
+  content: "";
+  width: 4px;
+  height: 18px;
+  border-radius: 2px;
+  background: var(--orange);
+}
+.legal ol {
+  margin: 0;
+  padding: 0 0 0 2px;
+  list-style: none;
+  counter-reset: legal;
+  display: grid;
+  gap: 12px;
+  max-width: 78ch;
+}
+.legal li {
+  counter-increment: legal;
+  position: relative;
+  padding: 13px 16px 13px 44px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: #334155;
+}
+.legal li::before {
+  content: counter(legal);
+  position: absolute;
+  left: 14px;
+  top: 13px;
+  width: 21px;
+  height: 21px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+}
+.legal li b {
+  display: block;
+  color: var(--ink);
+  font-weight: 800;
+  margin-bottom: 2px;
+}
+.legal-foot {
+  margin: 14px 0 0;
+  font-size: 12.5px;
+  color: var(--muted);
+  max-width: 78ch;
+}
 
 /* ── 푸터 ───────────────────────────── */
 .site-footer {
