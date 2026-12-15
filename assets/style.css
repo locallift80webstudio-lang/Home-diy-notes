@@ -672,6 +672,8 @@ figcaption {
   border-top: 1px solid var(--line-soft);
   font-size: 13.5px;
 }
+.shot-link { display: block; -webkit-tap-highlight-color: transparent; }
+.shot-link:hover { text-decoration: none; }
 .shot .shot-no {
   position: absolute;
   top: 12px;
@@ -897,7 +899,7 @@ figcaption {
   .site-nav { gap: 4px; font-size: 13px; }
   .site-nav a { padding: 5px 9px; }
   figure { margin: 20px -4px 24px; }
-  .shot.tall img { max-height: 460px; }
+  .shot.tall img { max-height: 620px; }
   .stats { grid-template-columns: 1fr 1fr; }
   .stat b { font-size: 21px; }
   .compare { grid-template-columns: 1fr; }
@@ -918,6 +920,7 @@ figcaption {
 
 @media (max-width: 480px) {
   .shots { grid-template-columns: 1fr; gap: 14px; }
+  .shots .shot img { max-height: 560px; width: auto; max-width: 100%; margin: 0 auto; }
   .prose .lead { font-size: 17px; }
   .summary { padding: 18px 16px 14px; }
   .stat b { font-size: 19px; }
