@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>홈DIY 노트</title>
+    <link>https://locallift80webstudio-lang.github.io/Home-diy-notes/</link>
+    <description>직접 뜯어보고 직접 고친 집 이야기. 전기 배선, 스마트 스위치, 지그비, 각방 난방, 창호 자동화까지 실제로 해보고 사진과 비용을 그대로 남긴 기록입니다.</description>
+    <language>ko</language>
+    <copyright>© 2026 홈DIY 노트</copyright>
+    <lastBuildDate>Tue, 15 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <generator>홈DIY 노트</generator>
+    <atom:link href="https://locallift80webstudio-lang.github.io/Home-diy-notes/feed.xml" rel="self" type="application/rss+xml"/>
+    <image>
+      <url>https://locallift80webstudio-lang.github.io/Home-diy-notes/assets/smart-switch/16.jpg</url>
+      <title>홈DIY 노트</title>
+      <link>https://locallift80webstudio-lang.github.io/Home-diy-notes/</link>
+    </image>
+    <item>
+      <title>아파트 거실 4구 스위치, 알리 지그비 6구 스마트 스위치 교체 후기 (2연 박스 사이즈 함정 + 천장 N선 요비선 작업)</title>
+      <link>https://locallift80webstudio-lang.github.io/Home-diy-notes/posts/smart-switch-n-wire-diy.html</link>
+      <guid isPermaLink="true">https://locallift80webstudio-lang.github.io/Home-diy-notes/posts/smart-switch-n-wire-diy.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+      <category>전기</category>
+      <category>스마트홈</category>
+      <description>아파트 2연 스위치 박스(126×124mm)에 지그비 6구 스마트 스위치를 설치한 기록. 무중성선 스위치와 중성선 필수 모델의 차이, 천장 다운라이트 구멍에서 N선을 요비선으로 끌어온 과정, 와고 커넥터 분기까지 사진 16장으로 정리했습니다.</description>
+    </item>
+  </channel>
+</rss>

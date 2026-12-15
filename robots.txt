@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://locallift80webstudio-lang.github.io/Home-diy-notes/sitemap.xml
