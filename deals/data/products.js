@@ -12,7 +12,7 @@ window.DEAL_DATA = {
     blogName: "홈DIY 노트",
     /* 판매처 검색 링크 — 제휴(수수료) 링크가 아닌 가격 비교용 검색 주소입니다. */
     search: {
-      naver: "https://search.shopping.naver.com/search/all?query=",
+      naver: "https://search.naver.com/search.naver?query=",
       coupang: "https://www.coupang.com/np/search?q=",
       danawa: "https://search.danawa.com/dsearch.php?query="
     },
