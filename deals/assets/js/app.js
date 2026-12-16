@@ -17,6 +17,7 @@
   var $rocket = document.getElementById("f-rocket");
   var $modal = document.getElementById("modal");
   var $sheetBody = document.getElementById("sheetBody");
+  var $sheetCta = document.getElementById("sheetCta");
   var $sheetTitle = document.getElementById("sheetTitle");
 
   var lastFocus = null;
@@ -237,16 +238,17 @@
         '<div class="srcline">가격·평점 출처: ' + (sources || "판매처 표시") + "<br>" +
           "가격은 판매처 사정으로 수시로 바뀝니다. 결제 전 판매처에서 다시 확인하세요.<br>" +
           esc(site.imageNote) + "</div>" +
-      "</div>" +
-      '<div class="sheet-cta">' +
-        '<a class="buybtn" href="' + esc(searchUrl("naver", p.query)) + '" target="_blank" rel="noopener nofollow">' +
-          "최저가 보러가기" +
-          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>' +
-        "</a>" +
-        '<div class="altlinks">' +
-          '<a href="' + esc(searchUrl("coupang", p.query)) + '" target="_blank" rel="noopener nofollow">쿠팡</a>' +
-          '<a href="' + esc(searchUrl("danawa", p.query)) + '" target="_blank" rel="noopener nofollow">다나와</a>' +
-        "</div>" +
+      "</div>";
+  }
+
+  function ctaHTML(p) {
+    return '<a class="buybtn" href="' + esc(searchUrl("naver", p.query)) + '" target="_blank" rel="noopener nofollow">' +
+        "최저가 보러가기" +
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>' +
+      "</a>" +
+      '<div class="altlinks">' +
+        '<a href="' + esc(searchUrl("coupang", p.query)) + '" target="_blank" rel="noopener nofollow">쿠팡</a>' +
+        '<a href="' + esc(searchUrl("danawa", p.query)) + '" target="_blank" rel="noopener nofollow">다나와</a>' +
       "</div>";
   }
 
@@ -256,6 +258,8 @@
     if (!p) return;
     lastFocus = document.activeElement;
     $sheetBody.innerHTML = detailHTML(p);
+    $sheetCta.innerHTML = ctaHTML(p);
+    $sheetCta.hidden = false;
     $sheetTitle.textContent = p.brand;
     $sheetTitle.setAttribute("data-sub", catLabel(p.cat));
     $modal.dataset.open = "true";
