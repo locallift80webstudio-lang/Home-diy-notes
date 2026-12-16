@@ -162,7 +162,7 @@ window.DEAL_DATA = {
       reviewSrc: "쿠팡 구매평",
       asOf: "2026-12-14",
       ship: "무료배송",
-      tags: ["1위 그룹", "연속배수"],
+      tags: ["연속배수", "판매 상위"],
       image: { src: "assets/img/shop/dehumidifier.jpg", alt: "투명 물통과 바퀴가 달린 흰색 제습기" },
       specs: ["일일 제습량 12L · 물통 3L", "소비전력 315W · 에너지효율 4등급", "연속배수 · 바퀴 · 꺼짐예약 · 만수알림", "출시 2023-10 / (주)위닉스"],
       pros: [
