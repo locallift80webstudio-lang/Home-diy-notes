@@ -45,13 +45,22 @@
 
   /* ── 상단 ── */
   .bar {
-    position: sticky;
-    top: 0;
+    position: relative;
     z-index: 30;
     background: var(--bg);
     border-bottom: 1px solid var(--line);
-    padding: 14px 18px 12px;
-    backdrop-filter: blur(8px);
+    padding: 16px 18px 13px;
+  }
+  .bar::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -1px;
+    transform: translateX(-50%);
+    width: 54px;
+    height: 3px;
+    border-radius: 3px;
+    background: var(--green);
   }
   .bar-in { max-width: 820px; margin: 0 auto; }
   .kicker {
@@ -212,6 +221,9 @@
   }
   .paper > :first-child { margin-top: 0; }
   .paper > :last-child { margin-bottom: 0; }
+  /* 발행 화면과 비슷하게 보이도록 미리보기에서만 다른 글꼴로 대신 그림 (붙여넣는 HTML은 그대로) */
+  .paper [style*="Nanum Myeongjo"] { font-family: Hahmlet, serif !important; }
+  .paper [style*="Nanum Pen"] { font-family: Gaegu, cursive !important; }
 
   .slot {
     display: flex;
@@ -343,7 +355,8 @@ const ST = {
   lead: "margin:0 0 18px;font-size:20px;font-weight:800;line-height:1.5;color:#14251b;letter-spacing:-0.6px;font-family:'Nanum Myeongjo','나눔명조',serif",
   h2: "margin:0 0 10px;font-size:19px;font-weight:800;line-height:1.45;color:#0a8f47;letter-spacing:-0.4px",
   body: "margin:0 0 12px;font-size:15px;line-height:1.9;color:#1b1b1b",
-  name: "margin:0 0 3px;font-size:20px;font-weight:800;line-height:1.4;color:#14251b;letter-spacing:-0.5px",
+  name: "margin:0 0 3px;font-size:20px;font-weight:800;line-height:1.45;color:#14251b;letter-spacing:-0.5px;font-family:'Nanum Myeongjo','나눔명조',serif",
+  pen: "margin:0 0 14px;font-size:16.5px;line-height:1.7;color:#22322a;font-family:'Nanum Pen Script','나눔손글씨 펜',cursive",
   sub: "margin:0 0 9px;font-size:14px;font-weight:600;color:#63766a",
   meta: "margin:0 0 16px;font-size:13.5px;line-height:1.7;color:#5f6368",
   info: "margin:0 0 7px;font-size:14.5px;line-height:1.85;color:#2e2e2e",
@@ -385,7 +398,8 @@ S.push({
   P("3만 원짜리 전기요가 리뷰 7만 건을 달고 옵니다. 그런데 그 안에 “1~3단은 미지근하다”는 한 줄이 섞여 있으면, 결제 버튼 앞에서 손이 멈추죠.") +
   P("반대로 제습기는 " + hl("리뷰 3,685건 중 별 1~2점이 딱 2%") + "라는 숫자가 오히려 안심이 됩니다.") +
   P("그래서 이 글은 제가 써본 후기가 아닙니다. 쿠팡·네이버·다나와·오늘의집 화면에 실제로 표시된 " + b("가격과 리뷰 수") + "만 모아서, 리뷰가 많이 쌓인 상품 위주로 12종을 추렸습니다.") +
-  P("제품마다 " + grn("“누구에게 맞는지”") + "와 " + org("“아쉬운 점”") + "을 같이 적었으니, 사기 전에 여기서 한 번만 걸러 가세요 👇") +
+  P("제품마다 " + grn("“누구에게 맞는지”") + "와 " + org("“아쉬운 점”") + "을 같이 적었습니다.") +
+  P("사기 전에 여기서 딱 한 번만 걸러 가세요 👇", ST.pen) +
   '<p style="' + ST.gray + '"><b>⚠️ 가격은 상품마다 조회일이 다릅니다.</b> 각 항목에 조회일을 적어 두었고, 결제 전에 판매처 표시가를 꼭 다시 확인하세요.</p>'
 });
 
