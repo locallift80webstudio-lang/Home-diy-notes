@@ -21,8 +21,8 @@
   --c-frame-bg: #e4f6f3;
   --c-door: #b45309;
   --c-door-bg: #fdf1dc;
-  --c-insulation: #6d38d9;
-  --c-insulation-bg: #f1e9ff;
+  --c-rail: #6d38d9;
+  --c-rail-bg: #f1e9ff;
   --radius: 18px;
   --shadow-1: 0 1px 2px rgba(15, 23, 42, .05), 0 1px 3px rgba(15, 23, 42, .04);
   --shadow-2: 0 14px 30px rgba(15, 23, 42, .11);
@@ -148,7 +148,7 @@ button { font: inherit; color: inherit; }
 .chip[data-cat="overlap"] .swatch { background: var(--c-overlap); }
 .chip[data-cat="frame"] .swatch { background: var(--c-frame); }
 .chip[data-cat="door"] .swatch { background: var(--c-door); }
-.chip[data-cat="insulation"] .swatch { background: var(--c-insulation); }
+.chip[data-cat="rail"] .swatch { background: var(--c-rail); }
 .chip[aria-pressed="true"] {
   background: var(--ink); color: #fff; border-color: var(--ink);
   box-shadow: 0 4px 12px rgba(15, 23, 42, .22);
@@ -284,7 +284,7 @@ main { padding-bottom: 8px; }
 .card[data-cat="overlap"] .cat-chip { color: var(--c-overlap); background: var(--c-overlap-bg); }
 .card[data-cat="frame"] .cat-chip { color: var(--c-frame); background: var(--c-frame-bg); }
 .card[data-cat="door"] .cat-chip { color: var(--c-door); background: var(--c-door-bg); }
-.card[data-cat="insulation"] .cat-chip { color: var(--c-insulation); background: var(--c-insulation-bg); }
+.card[data-cat="rail"] .cat-chip { color: var(--c-rail); background: var(--c-rail-bg); }
 
 .card h3 {
   margin: 4px 0 0; font-size: 17px; line-height: 1.28;
