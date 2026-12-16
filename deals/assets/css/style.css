@@ -485,11 +485,11 @@ table.cmp td .note { display: block; font-weight: 500; color: var(--muted); font
 .altlinks a:hover { border-color: var(--line-2); color: var(--ink); }
 
 @media (max-width: 460px) {
-  .priceline { gap: 3px; flex-wrap: nowrap; }
-  .priceline .pct { font-size: 12px; }
-  .priceline .now { font-size: 15.5px; }
-  .priceline .now small { font-size: 11px; }
-  .priceline .was { font-size: 10.5px; white-space: nowrap; }
+  .priceline { gap: 3px; flex-wrap: nowrap; overflow: hidden; }
+  .priceline .pct { font-size: 11.5px; }
+  .priceline .now { font-size: 15px; white-space: nowrap; }
+  .priceline .now small { font-size: 10.5px; }
+  .priceline .was { font-size: 9.5px; white-space: nowrap; }
   .card-body { padding: 9px 10px 11px; }
   .card h2 { font-size: 12.8px; }
 }
