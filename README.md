@@ -1,4 +1,36 @@
-홈DIY 노트
+# 홈DIY 노트
 
 직접 사서 직접 시공한 아파트 DIY·스마트홈 기록을 올리는 블로그입니다.
-GitHub Pages로 https://locallift80webstudio-lang.github.io/Home-diy-notes/ 에서 운영합니다.
+
+- 공개 사이트: https://locallift80webstudio-lang.github.io/Home-diy-notes/
+- 최저가 픽: https://locallift80webstudio-lang.github.io/Home-diy-notes/deals/
+- 샷시 바람막이·문풍지: https://locallift80webstudio-lang.github.io/Home-diy-notes/deals/sash-seals/
+
+## 편집 원칙
+
+1. 직접 구매하고 직접 시공한 경험을 중심으로 기록합니다.
+2. 모델명, 배선 상태, 실제 비용, 실패한 부분을 숨기지 않습니다.
+3. 협찬, 제휴 링크, 내돈내산 여부를 글마다 분명히 표시합니다.
+4. 전기·도어락·월패드 글은 작업 순서보다 안전 안내를 먼저 보여줍니다.
+5. 잘못된 내용은 조용히 지우지 않고, 수정 이유와 날짜를 남기는 방향으로 고칩니다.
+
+## 상품 페이지 운영 원칙
+
+- 제휴 고지는 상품 목록보다 먼저 보이게 둡니다.
+- 가격, 평점, 리뷰 수는 조회 기준일과 판매처를 함께 표시합니다.
+- 가격은 결제 전 판매처에서 다시 확인하라고 안내합니다.
+- AI로 만든 대표 이미지는 실제 상품 사진이 아님을 표시합니다.
+- 품절, 링크 오류, 큰 가격 변동은 확인 즉시 수정하거나 페이지를 내립니다.
+
+## 저장소 구조
+
+- `index.html` — 블로그 홈
+- `posts/` — 직접 시공 기록
+- `deals/` — 상품 큐레이션과 가격 비교
+- `assets/` — 블로그 공통 스타일과 글 사진
+- `sitemap.xml`, `robots.txt`, `feed.xml` — 검색·구독용 파일
+- `docs/OPERATIONS.md` — 발행과 점검 체크리스트
+
+## 안전 안내
+
+이 저장소의 글은 개인 시공 기록이며 전문 시공 지침을 대신하지 않습니다. 전기, 도어락, 월패드 작업 전에는 차단기를 내리고 제조사 매뉴얼을 확인하세요. 배선이 애매하거나 자격이 필요한 작업은 관리사무소, 전기 안전관리자, 시공 업체에 맡기세요.
