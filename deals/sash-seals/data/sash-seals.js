@@ -52,7 +52,7 @@ window.SASH_SEALS = {
       no:  3, id: "mohair-body-guard", cat: "overlap",
       title: "모헤어 일체형 풍지판", sub: "단단한 바디 + 두툼한 모헤어 털",
       summary: "PVC·알루미늄 바디에 두툼한 모헤어 털이 결합된 풍지판이 샷시 겹침부와 레일 틈을 촘촘히 메워 막아요.",
-      where: "샷시 창문 겹침부·레일 틈", gap: "약 2~5mm 겹침·레일 틈", material: "PVC·알루미늄 바디 + 모헤어 털",
+      where: "샷시 창문 겹침부·레일 틈", gap: "약 2~5mm 겹침·레일 틈", material: "알루미늄 바디 + 모헤어 털",
       tip: "바디 높이와 털 길이를 레일 틈에 맞추고, 털이 창짝에 닿아 창을 밀 때 뻑뻑하지 않은지 확인하세요.",
       img: "img/03-mohair-body-guard.png", alt: "흰 샷시 창문 겹침부에 끼운 PVC 바디 일체형 모헤어 풍지판과 여분 스트립 일러스트",
       query: "샷시 모헤어 일체형 풍지판",
