@@ -150,6 +150,10 @@
         '<p class="sub">' + esc(p.sub) + "</p>" +
         rating +
         priceLine +
+        '<a class="cardbuy" href="' + esc(p.affiliateUrl || searchUrl("coupang", p.query)) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(p.name) + ' 쿠팡에서 최저가 보기">' +
+          "쿠팡 최저가 보기" +
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>' +
+        "</a>" +
         '<div class="cardfoot">' +
           '<span class="' + delivClass + '">' + esc(p.ship) + "</span>" +
           '<span class="seemore">상세<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>' +
@@ -242,12 +246,17 @@
   }
 
   function ctaHTML(p) {
-    return '<a class="buybtn" href="' + esc(searchUrl("naver", p.query)) + '" target="_blank" rel="noopener nofollow">' +
-        "최저가 보러가기" +
+    var buyHref = p.affiliateUrl || searchUrl("coupang", p.query);
+    var isAff = !!p.affiliateUrl;
+    return '<div class="ctablock">' +
+      '<a class="buybtn" href="' + esc(buyHref) + '" target="_blank" rel="noopener noreferrer">' +
+        (isAff ? "쿠팡에서 최저가 보기" : "최저가 보러가기") +
         '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>' +
       "</a>" +
+      (isAff ? '<p class="ctanote">쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 받을 수 있습니다.</p>' : "") +
+      "</div>" +
       '<div class="altlinks">' +
-        '<a href="' + esc(searchUrl("coupang", p.query)) + '" target="_blank" rel="noopener nofollow">쿠팡</a>' +
+        '<a href="' + esc(searchUrl("naver", p.query)) + '" target="_blank" rel="noopener nofollow">네이버 최저가</a>' +
         '<a href="' + esc(searchUrl("danawa", p.query)) + '" target="_blank" rel="noopener nofollow">다나와</a>' +
       "</div>";
   }
@@ -277,11 +286,13 @@
 
   /* ── 이벤트 ── */
   $grid.addEventListener("click", function (e) {
+    if (e.target.closest("a")) return; /* 카드 안 구매 링크는 링크대로 이동 */
     var card = e.target.closest(".card");
     if (card) openDetail(card.dataset.id);
   });
   $grid.addEventListener("keydown", function (e) {
     if (e.key !== "Enter" && e.key !== " ") return;
+    if (e.target.closest("a")) return;
     var card = e.target.closest(".card");
     if (card) { e.preventDefault(); openDetail(card.dataset.id); }
   });

@@ -2,6 +2,9 @@
  * 가격·평점·리뷰 수는 모두 아래 '출처'에 적은 실제 조회값입니다(조회일은 상품마다 asOf).
  * 확인되지 않은 값은 넣지 않았고, 정가가 확인되지 않은 상품은 할인율 대신 '최저가' 표시를 씁니다.
  * 가격·링크 갱신은 이 파일만 고치면 됩니다.
+ *
+ * affiliateUrl — 쿠팡 파트너스(활동 ID AF1828356) 단축 링크. 카드·상세의 메인 구매 버튼이 이 주소로 이동합니다.
+ *   제휴 고지: "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
  */
 window.DEAL_DATA = {
   site: {
@@ -10,7 +13,8 @@ window.DEAL_DATA = {
     updated: "2026-12-16",
     blogUrl: "../",
     blogName: "홈DIY 노트",
-    /* 판매처 검색 링크 — 제휴(수수료) 링크가 아닌 가격 비교용 검색 주소입니다. */
+    /* 판매처 검색 링크 — 상세 화면의 보조 버튼용 가격 비교 검색 주소입니다.
+       실제 구매 버튼은 상품마다 affiliateUrl(쿠팡 파트너스)을 씁니다. */
     search: {
       naver: "https://search.naver.com/search.naver?query=",
       coupang: "https://www.coupang.com/np/search?q=",
@@ -67,6 +71,7 @@ window.DEAL_DATA = {
       ],
       bestFor: "첫 전기요를 가장 싸게, 그리고 가장 많이 팔린 걸로 시작하려는 분",
       query: "한일의료기 HL-D205 전기요",
+      affiliateUrl: "https://link.coupang.com/a/jwO890LhRc",
       sources: [{ label: "가격·리뷰 조회 글 (2026-11-20)", url: "https://smart-infoguide.tistory.com/8" }]
     },
     {
@@ -107,6 +112,7 @@ window.DEAL_DATA = {
       ],
       bestFor: "침실·원룸에 작고 관리 쉬운 가습기를 하나 두려는 분",
       query: "오아 무드1000 미니 가습기",
+      affiliateUrl: "https://link.coupang.com/a/jwPdPyKmbs",
       sources: [{ label: "가격·평점 조회 글 (2026-12-03)", url: "https://digital.shopping-log.com/guide/digital-%EA%B3%84%EC%A0%88%EA%B0%80%EC%A0%84-%EA%B0%80%EC%8A%B5%EA%B8%B0-%EA%B0%80%EC%8A%B5%EA%B8%B0%EC%84%B8%EC%B2%99-20261203/" }]
     },
     {
@@ -147,6 +153,7 @@ window.DEAL_DATA = {
       ],
       bestFor: "설거지·욕실 청소를 한 개로 끝내고 싶은 분",
       query: "스크럽대디 수세미",
+      affiliateUrl: "https://link.coupang.com/a/jwPiO5gKNE",
       sources: [{ label: "가격 추이·리뷰 (2026-12)", url: "https://rankingbox.kr/products/9132497584" }]
     },
     {
@@ -187,6 +194,7 @@ window.DEAL_DATA = {
       ],
       bestFor: "20평대 거실과 실내 빨래에 20만 원대 제습기를 맞추려는 분",
       query: "위닉스 뽀송 제습기 12L DXTE120-MPK",
+      affiliateUrl: "https://link.coupang.com/a/jwPmwOSsua",
       sources: [
         { label: "후기 3,685건 분석 (2026-12-14)", url: "https://gajun.kr/guide/winix-pposong-review/" },
         { label: "후기 항목 비율 상세", url: "https://gajun.pinda.kr/review/winix-pposong-dehumidifier-12l-dxte120-mpk" }
@@ -230,6 +238,7 @@ window.DEAL_DATA = {
       ],
       bestFor: "비데를 처음 들이면서 총 지출을 15만 원 아래로 맞추려는 분",
       query: "노비타 비데 BD-N330T",
+      affiliateUrl: "https://link.coupang.com/a/jwPpYDc5n2",
       sources: [{ label: "다나와 상품 비교 (2026-12-16)", url: "https://prod.danawa.com/vssearch/?productCodes=12424853" }]
     },
     {
@@ -270,6 +279,7 @@ window.DEAL_DATA = {
       ],
       bestFor: "3~4인 가구에서 냉동 간식·반찬을 자주 굽는 주방",
       query: "쿠첸 에어프라이어 5L COV-D050I",
+      affiliateUrl: "https://link.coupang.com/a/jwPsnznifI",
       sources: [{ label: "쿠팡 가격 추이·리뷰 (2026-12)", url: "https://rankingbox.kr/products/8017574780" }]
     },
     {
@@ -311,6 +321,7 @@ window.DEAL_DATA = {
       ],
       bestFor: "먼지 비우는 일까지 자동화하고 싶은 30평대 집",
       query: "LG 코드제로 A9 AX920BWE",
+      affiliateUrl: "https://link.coupang.com/a/jwPvHWTfFY",
       sources: [
         { label: "네이버 순위·평점 (2026-12-16)", url: "https://todayrank.kr/rank/price/%EB%AC%B4%EC%84%A0%EC%B2%AD%EC%86%8C%EA%B8%B0" },
         { label: "다나와 사양·최저가", url: "https://prod.danawa.com/list/?cate=102207" }
@@ -354,6 +365,7 @@ window.DEAL_DATA = {
       ],
       bestFor: "이사를 했거나 수전이 오래돼 녹물이 신경 쓰이는 집",
       query: "닥터피엘 2중 필터 샤워기 기본세트",
+      affiliateUrl: "https://link.coupang.com/a/jwPzfiQ01k",
       sources: [{ label: "오늘의집 브랜드관 가격·리뷰 (2026-12)", url: "https://store.ohou.se/brands/10165?categoryId=12000000" }]
     },
     {
@@ -394,6 +406,7 @@ window.DEAL_DATA = {
       ],
       bestFor: "안방·아기방에 조용한 국내 브랜드 공기청정기가 필요한 분",
       query: "삼성 블루스카이 3100 AP70F03102RTD",
+      affiliateUrl: "https://link.coupang.com/a/jwPBFMmQuG",
       sources: [{ label: "쿠팡 가격·후기 비교 (2026-11-25)", url: "https://www.tipboxing.com/p/air-purifier-2026/" }]
     },
     {
@@ -434,47 +447,48 @@ window.DEAL_DATA = {
       ],
       bestFor: "하루 종일 물을 들고 다니는 출퇴근·운동용 텀블러",
       query: "스탠리 퀜처 H2.0 플로우스테이트 텀블러 887ml",
+      affiliateUrl: "https://link.coupang.com/a/jwPEaAy6Me",
       sources: [{ label: "에누리 가격·리뷰 (2026-12-16)", url: "https://price.enuri.com/catalog/101838343" }]
     },
     {
-      id: "casamaru-dryingrack",
-      cat: "tool",
-      brand: "까사마루",
-      name: "까사마루 프리모 건조대",
-      sub: "리뷰 868건 · 원룸·베란다 접이식 건조대",
-      price: 19550,
-      listPrice: null,
-      rating: null,
-      reviews: 868,
+      id: "comet-dryingrack",
+      cat: "living",
+      brand: "코멧",
+      name: "코멧 홈 접이식 대형 빨래건조대 (그레이 · 대형)",
+      sub: "구매 1위 · 리뷰 2만 3천 건 · 한 달 1만 명 이상 구매",
+      price: 15970,
+      listPrice: 24000,
+      rating: 4.5,
+      reviews: 23745,
       reviewSrc: "쿠팡 구매평",
       asOf: "2026-12-16",
       ship: "로켓배송 · 무료",
-      tags: ["로켓배송", "접이식"],
-      image: { src: "assets/img/shop/dryingrack.jpg", alt: "양쪽 날개와 바퀴가 달린 흰색 접이식 빨래건조대" },
-      specs: ["접이식 · 스테인리스 봉", "옷걸이 걸이 날개 · 보조 살대", "1만 원대 후반 가격대", "평점은 판매처에 표시되지 않음"],
+      tags: ["구매 1위", "로켓배송"],
+      image: { src: "assets/img/shop/dryingrack.jpg", alt: "밝은 회색 배경에 놓인 흰색 접이식 빨래건조대 (대표 이미지)" },
+      specs: ["20개 살대 · 간격 넓은 살대", "스테인리스 프레임", "높이·각도 조절", "그레이 · 대형 1개"],
       pros: [
-        "리뷰 868건으로 1만 원대 건조대 중 검증이 많은 편",
-        "접어서 세로로 세워 두면 원룸에서도 자리를 덜 차지함",
-        "수건·속옷과 옷걸이 건조를 한 대로 처리"
+        "쿠팡 빨래건조대 순위에서 ‘구매 1위’로 표시되는 상품 — 한 달에 1만 명 이상이 구매했다고 화면에 적혀 있습니다",
+        "20개 살대에 간격이 넓어 빨래를 겹치지 않게 걸고 빼기 편함",
+        "높이·각도 조절이 되는 스테인리스 A자 프레임이라 접어서 세워 둘 수 있음"
       ],
       voices: [
-        "\"스테인리스인데 흰색이라 깔끔하다\"는 후기가 반복됩니다",
-        "조립 설명서가 부실해 조립이 조금 어려웠다는 의견",
-        "보조 건조대로는 좋지만, 혼자 이걸로만 쓰기엔 봉이 부족할 수 있다는 후기"
+        "리뷰 23,745건에 평점 4.5 — 1만 원대 건조대 중 평가가 가장 많이 쌓인 편입니다",
+        "‘호평받는 견고한 스테인리스 프레임’이 상품 화면의 판매 포인트로 올라 있습니다",
+        "A자로 펼치는 대형이라 펼친 채로는 폭을 꽤 차지합니다. 세워 둘 자리를 먼저 재 보세요"
       ],
       compare: [
-        { label: "이 상품", value: "19,550원", note: "로켓배송 · 2026-12-16" },
-        { label: "관측 최저", value: "14,780원", note: "지난 기록" },
-        { label: "관측 최고", value: "24,910원", note: "지난 기록" }
+        { label: "이 상품 (그레이 · 대형)", value: "15,970원", note: "정가 24,000원 · 33% 할인 · 2026-12-16 쿠팡 화면" }
       ],
       caution: [
-        "이 상품은 판매처에 평점이 표시되지 않아 별점 없이 리뷰 수만 적었습니다.",
-        "19,550원은 최근 3주 평균 수준입니다. 14,780원까지 내려간 기록이 있습니다.",
-        "무거운 겨울 외투를 한쪽에 몰아 넣으면 흔들릴 수 있습니다."
+        "정가 24,000원에 33% 할인을 적용한 15,970원입니다. 할인율은 쿠팡 화면 표기 그대로이고, 결제 전 다시 확인하세요.",
+        "‘단순변심 30일 무료반품’이 표시되어 있습니다(2026-12-16 화면). 사용 흔적이 있으면 제한될 수 있으니 받자마자 상태를 확인하세요.",
+        "로켓배송 도착일은 조회 시점에 ‘내일(목) 12/17 도착’으로 표시된 값입니다. 주문 시점에 따라 달라집니다.",
+        "20개 살대 대형 모델이라 펼치면 폭이 넓습니다. 배란다·원룸에 놓을 자리를 실측해 두세요."
       ],
-      bestFor: "원룸·베란다에 세워 둘 보조 건조대",
-      query: "까사마루 프리모 건조대",
-      sources: [{ label: "쿠팡 가격 추이·리뷰 수 (2026-12-16)", url: "https://www.lowchart.com/21492983-83981333" }]
+      bestFor: "한 달에 만 명 넘게 사는 대형 건조대를 1만 5천 원대로 맞추려는 집",
+      query: "코멧 홈 접이식 대형 빨래건조대",
+      affiliateUrl: "https://link.coupang.com/a/jwPImcAr1w",
+      sources: [{ label: "쿠팡 상품 화면 (2026-12-16)", url: "https://link.coupang.com/a/jwPImcAr1w" }]
     },
     {
       id: "bosch-go3",
@@ -514,6 +528,7 @@ window.DEAL_DATA = {
       ],
       bestFor: "가구 조립·콘센트·DIY 마감 작업이 잦은 집",
       query: "보쉬 GO 3 충전 스크루드라이버",
+      affiliateUrl: "https://link.coupang.com/a/jwPKZ9DE3U",
       sources: [{ label: "다나와 비교 (2026-12-11)", url: "https://prod.danawa.com/vssearch/?productCodes=21591449" }]
     }
   ]

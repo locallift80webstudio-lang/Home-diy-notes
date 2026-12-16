@@ -49,8 +49,8 @@ button { font: inherit; color: inherit; }
 /* ── 제휴 고지 (최상단) ───────────────────────────── */
 .disclosure {
   background: var(--navy);
-  color: #cfd8e6;
-  font-size: 12.5px;
+  color: #e2ebf7;
+  font-size: 13px;
   letter-spacing: -.01em;
 }
 .disclosure .wrap {
@@ -323,6 +323,18 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 14px 16px 8px; }
 .priceline .now small { font-size: 12px; font-weight: 700; margin-left: 1px; }
 .priceline .was { color: #9aa3af; font-size: 11.5px; text-decoration: line-through; }
 
+/* 카드 안 구매 버튼 (쿠팡 파트너스 제휴 링크) */
+.cardbuy {
+  margin-top: 3px;
+  display: flex; align-items: center; justify-content: center; gap: 3px;
+  background: var(--red); color: #fff; font-weight: 800; font-size: 12.5px;
+  letter-spacing: -.02em; padding: 8px 6px; border-radius: 9px;
+  cursor: pointer; box-shadow: 0 3px 10px rgba(228, 57, 60, .22);
+  transition: background .16s ease;
+}
+.cardbuy:hover { background: #cf2f32; }
+.cardbuy svg { width: 12px; height: 12px; flex: 0 0 auto; }
+
 .cardfoot {
   margin-top: auto; padding-top: 6px;
   display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
@@ -469,6 +481,11 @@ table.cmp td .note { display: block; font-weight: 500; color: var(--muted); font
   display: flex; gap: 10px; align-items: center;
 }
 .sheet-cta[hidden] { display: none; }
+.ctablock { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.ctanote {
+  margin: 0; font-size: 10.5px; line-height: 1.35; color: var(--muted);
+  letter-spacing: -.01em; text-align: center;
+}
 .buybtn {
   flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
   background: var(--red); color: #fff; font-weight: 800; font-size: 15px;
@@ -506,9 +523,10 @@ table.cmp td .note { display: block; font-weight: 500; color: var(--muted); font
   .detail-top .pic { width: 100%; max-width: none; aspect-ratio: 4/3; }
   .detail-top .pic img { aspect-ratio: 4/3; }
   .detail-top h3 { font-size: 16.5px; }
-  .altlinks { flex-direction: column; }
+  .altlinks { flex-direction: row; }
   .altlinks a { padding: 8px 9px; text-align: center; }
   .buybtn { padding: 13px; font-size: 14px; }
+  .cardbuy { font-size: 12px; padding: 7px 6px; }
 }
 
 /* ── 이용 안내 ─────────────────────────────────────── */
@@ -569,6 +587,7 @@ table.cmp td .note { display: block; font-weight: 500; color: var(--muted); font
   .bestfor { background: #14243d; border-color: #1f3557; color: #bcd4ff; }
   .bestfor b { color: #dbe8ff; }
   .buybtn { color: #fff; }
+  .cardbuy { color: #fff; }
   .site-footer { background: #080c13; }
 }
 
