@@ -32,7 +32,7 @@ window.ALI_ESSENTIALS = {
       title: "창문·문틀 문풍지 D/E형 5m",
       sub: "Brown·I형 9mm×2mm·5M · Choice 한정특가",
       badge: "Choice 한정특가",
-      summary: "Choice 상품 한정 특가 52% 할인 적용가. 기본옵션 Brown·I형 9mm×2mm·5M. 이 업체 자체 리뷰는 1,209건·판매 5,000+이고 7,559건은 유사상품 합산 수치라고 페이지에 명시. 재고 14개.",
+      summary: "Choice 상품 한정 특가 적용가. 기본옵션 Brown·I형 9mm×2mm·5M. 이 업체 자체 리뷰는 1,209건·판매 5,000+이고 7,559건은 유사상품 합산 수치라고 페이지에 명시. 재고 14개.",
       productName: "5m/10m DIEP 모양 창 씰 스트립 4색 자체 접착 고무 웨더스트리핑",
       price: 1896,
       listPrice: 3992,
