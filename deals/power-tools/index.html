@@ -139,6 +139,12 @@ button{font:inherit;color:inherit}
 .buy svg{width:17px;height:17px}
 .card .fine{margin:8px 0 0;font-size:11.5px;color:var(--muted);text-align:center;font-weight:600}
 
+/* 모바일: 구매 페이지 이동 메뉴 4개가 한 줄에 들어가도록 */
+@media (max-width:560px){
+  .deals-nav-menu{gap:6px!important;padding-left:10px!important;padding-right:10px!important}
+  .deals-nav-menu a{font-size:12px!important;line-height:1.2!important;padding:9px 2px!important}
+}
+
 /* 이용 안내 */
 .legal{margin:26px 0 0;background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .legal .wrap{padding-top:26px;padding-bottom:30px}
