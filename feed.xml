@@ -6,7 +6,7 @@
     <description>직접 뜯어보고 직접 고친 집 이야기. 전기 배선, 스마트 스위치, 지그비, 각방 난방, 창호 자동화까지 실제로 해보고 사진과 비용을 그대로 남긴 기록입니다.</description>
     <language>ko</language>
     <copyright>© 2026 홈DIY 노트</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 19:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 23:00:00 +0900</lastBuildDate>
     <generator>홈DIY 노트</generator>
     <atom:link href="https://locallift80webstudio-lang.github.io/Home-diy-notes/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -14,6 +14,15 @@
       <title>홈DIY 노트</title>
       <link>https://locallift80webstudio-lang.github.io/Home-diy-notes/</link>
     </image>
+    <item>
+      <title>에어컨 켜지면 루버창이 저절로 열린다?! 지그비 전력계 분전반 설치기</title>
+      <link>https://locallift80webstudio-lang.github.io/Home-diy-notes/posts/zigbee-power-meter.html</link>
+      <guid isPermaLink="true">https://locallift80webstudio-lang.github.io/Home-diy-notes/posts/zigbee-power-meter.html</guid>
+      <pubDate>Thu, 17 Dec 2026 23:00:00 +0900</pubDate>
+      <category>전기</category>
+      <category>스마트홈</category>
+      <description>분전반 에어컨(A/C) 차단기 회로에 지그비 CT 클램프 전력계를 설치해 실외기 소비전력을 투야 앱으로 실시간 확인한 기록. 루버창 자동 개폐 시스템의 첫 단계를 사진 9장으로 정리했습니다.</description>
+    </item>
     <item>
       <title>구형 현대통신 월패드(HNT-2102K) × 베스틴 도어락(IDL-312R) 셀프 무선 연동 후기 (업체 13.5만 원 → 5.3만 원)</title>
       <link>https://locallift80webstudio-lang.github.io/Home-diy-notes/posts/bestin-doorlock-wallpad-sync.html</link>
