@@ -268,27 +268,6 @@
 
     <p>자동화는 투야(Smart Life·스마트라이프) 앱에 2개를 만들었습니다. 분전반의 <strong>실외기 전력</strong>과 실외기실 <strong>온도</strong>를 조건으로 씁니다.</p>
 
-    <div class="parts">
-      <div class="part"><span class="k">루버창열림</span><span class="v">조건 <code>Current &gt; 500mA</code> (에어컨 켜짐) → 컨트롤러 정회전으로 피스톤 나옴 = 열림</span></div>
-      <div class="part"><span class="k">루버창닫힘</span><span class="v">조건 <code>Current &lt; 420mA</code> 그리고 <code>Temp &lt; 35.00°C</code> (에어컨 꺼짐) → 컨트롤러 역회전으로 피스톤 들어감 = 닫힘</span></div>
-      <div class="part"><span class="k">동작 시간</span><span class="v">결과에 <code>Timer 1 : 15s</code> — 15초 뒤 스위치를 자동으로 OFF</span></div>
-    </div>
-
-    <p class="warn">※ 영상에서 실제로 설정한 전류 기준값은 <strong>420mA</strong>입니다(400mA대). 집 전력계의 대기 전류에 따라 400~500mA 사이에서 맞추면 됩니다.</p>
-
-    <div class="shots">
-      <figure class="shot tall">
-        <span class="shot-no">APP</span>
-        <a class="shot-link" href="../assets/louver-window/v1.jpg" target="_blank" rel="noopener" aria-label="스마트라이프 앱 화면 크게 보기"><img src="../assets/louver-window/v1.jpg" alt="스마트라이프 앱 루버창닫힘 자동화 조건 화면 — Current 미만 420mA, Temp 미만 35.00°C" width="590" height="1280" loading="lazy" decoding="async"></a>
-        <figcaption>루버창닫힘 조건 — <code>Current 미만 420mA</code> + <code>Temp 미만 35.00°C</code>.</figcaption>
-      </figure>
-      <figure class="shot tall">
-        <span class="shot-no">APP</span>
-        <a class="shot-link" href="../assets/louver-window/v2.jpg" target="_blank" rel="noopener" aria-label="스마트라이프 앱 화면 크게 보기"><img src="../assets/louver-window/v2.jpg" alt="스마트라이프 앱 루버창열림 자동화 조건 화면 — Current 보다 큼 500mA" width="590" height="1280" loading="lazy" decoding="async"></a>
-        <figcaption>루버창열림 조건 — <code>Current 보다 큼 500mA</code>.</figcaption>
-      </figure>
-    </div>
-
     <div class="product">
       <span class="label">AD · 제휴 링크</span>
       <p class="name">투야 지그비 전력계 (CT 클램프 타입, 80A 1CT)</p>
