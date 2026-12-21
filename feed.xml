@@ -6,7 +6,7 @@
     <description>직접 뜯어보고 직접 고친 집 이야기. 전기 배선, 스마트 스위치, 지그비, 각방 난방, 창호 자동화까지 실제로 해보고 사진과 비용을 그대로 남긴 기록입니다.</description>
     <language>ko</language>
     <copyright>© 2026 홈DIY 노트</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 22:15:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:15:00 +0900</lastBuildDate>
     <generator>홈DIY 노트</generator>
     <atom:link href="https://locallift80webstudio-lang.github.io/Home-diy-notes/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -14,6 +14,15 @@
       <title>홈DIY 노트</title>
       <link>https://locallift80webstudio-lang.github.io/Home-diy-notes/</link>
     </image>
+    <item>
+      <title>실외기실 루버창 자동화 완성기 3탄 — 에어컨 켜면 저절로 열린다! 상·하 병렬 액추에이터 + 투명 하이박스 배선 + 몰딩 마감</title>
+      <link>https://locallift80webstudio-lang.github.io/Home-diy-notes/posts/louver-window-automation-diy.html</link>
+      <guid isPermaLink="true">https://locallift80webstudio-lang.github.io/Home-diy-notes/posts/louver-window-automation-diy.html</guid>
+      <pubDate>Mon, 21 Dec 2026 20:15:00 +0900</pubDate>
+      <category>전기</category>
+      <category>스마트홈</category>
+      <description>상·하 병렬 액추에이터 2개 장착, HME-32Lh 누전차단기·12V 어댑터·2CH 지그비 스위치를 넣은 투명 하이박스 배선, 몰딩 마감까지. 스마트라이프 반복 알람을 막는 자동화 상호 On/Off 제어 팁과 비용 비교(부품 5종 84,581원)를 사진 12장으로 정리했습니다.</description>
+    </item>
     <item>
       <title>에어컨 켜지면 루버창이 저절로 열린다?! 액추에이터 결선+온도센서 장착기 2탄</title>
       <link>https://locallift80webstudio-lang.github.io/Home-diy-notes/posts/louver-actuator-2.html</link>
