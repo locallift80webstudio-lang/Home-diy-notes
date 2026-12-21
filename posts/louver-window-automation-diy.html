@@ -39,11 +39,17 @@
 }
 </script>
 <style>
-.prose{font-size:1.13rem;line-height:1.9}
-.prose h2{font-size:1.65rem;line-height:1.45;margin-top:2.2em}
-.prose figcaption{font-size:1.02rem;line-height:1.7}
-.prose .lead{font-size:1.22rem;line-height:1.85}
-.prose .toc{font-size:1.05rem;line-height:1.9}
+/* 2탄(louver-actuator-2)과 동일한 글자체·크기·줄간격 */
+body{font-family:-apple-system,'Malgun Gothic',sans-serif;font-size:19px;line-height:1.75}
+.article,.article-head,.prose{font-family:-apple-system,'Malgun Gothic',sans-serif}
+.article h1,.article-head h1{font-family:-apple-system,'Malgun Gothic',sans-serif;font-size:36px;line-height:1.35}
+.article h2,.prose h2{font-family:-apple-system,'Malgun Gothic',sans-serif;font-size:28px;line-height:1.4}
+.article h3,.prose h3{font-family:-apple-system,'Malgun Gothic',sans-serif;font-size:22px;line-height:1.4}
+.prose{font-size:19px;line-height:1.75}
+.prose .lead{font-size:19px;line-height:1.75}
+.prose .toc{font-size:19px;line-height:1.75}
+.article .meta,.prose figcaption{font-size:16px;line-height:1.75}
+@media(max-width:560px){body,.prose{font-size:18px}.article h1,.article-head h1{font-size:30px}}
 </style>
 </head>
 <body>
