@@ -27,6 +27,7 @@
 - `index.html` — 블로그 홈
 - `posts/` — 직접 시공 기록
 - `deals/` — 상품 큐레이션과 가격 비교
+- `guides/` — 영문 가이드 허브와 SEO 아티클 2편(영문 전용, 국내 `/deals/` 메뉴와 분리)
 - `assets/` — 블로그 공통 스타일과 글 사진
 - `sitemap.xml`, `robots.txt`, `feed.xml` — 검색·구독용 파일
 - `docs/OPERATIONS.md` — 발행과 점검 체크리스트

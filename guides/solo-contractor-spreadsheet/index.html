@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How Solo Contractors Track Quotes, Jobs, Mileage &amp; Taxes Without $49/mo Software | LocalLift Studio</title>
+<meta name="description" content="Handyman job tracker spreadsheet + solo contractor invoice template: track quotes, jobs, expenses, IRS mileage and taxes in Excel / Google Sheets — no $49/mo app.">
+<meta name="theme-color" content="#0b1220">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://locallift80webstudio-lang.github.io/Home-diy-notes/guides/solo-contractor-spreadsheet/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="LocalLift Studio">
+<meta property="og:title" content="How Solo Contractors Track Quotes, Jobs, Mileage &amp; Taxes Without $49/mo Software">
+<meta property="og:description" content="A no-subscription bookkeeping system for one-person trade businesses — quotes, job status, who owes you, receipts and IRS mileage in one spreadsheet.">
+<meta property="og:url" content="https://locallift80webstudio-lang.github.io/Home-diy-notes/guides/solo-contractor-spreadsheet/">
+<meta property="og:image" content="https://locallift80webstudio-lang.github.io/Home-diy-notes/guides/assets/solo/cover-3d.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How Solo Contractors Track Quotes, Jobs, Mileage &amp; Taxes Without $49/mo Software">
+<meta name="twitter:description" content="Quotes, jobs, who owes you, receipts and IRS mileage — one spreadsheet, one-time price, no monthly fee.">
+<meta name="twitter:image" content="https://locallift80webstudio-lang.github.io/Home-diy-notes/guides/assets/solo/cover-3d.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23f59e0b'/%3E%3Cpath d='M9 21l7-7 3 3-7 7zM19 6l3 3-4 4-3-3z' fill='%23111827'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/guides.css">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Article",
+      "headline":"How Solo Contractors Track Quotes, Jobs, Mileage & Taxes Without $49/mo Software",
+      "description":"A practical, no-subscription system for solo handymen, electricians, plumbers and cleaners: track quotes, jobs, expenses, IRS mileage and taxes in one Excel / Google Sheets spreadsheet.",
+      "datePublished":"2026-12-21",
+      "dateModified":"2026-12-21",
+      "inLanguage":"en-US",
+      "author":{"@type":"Organization","name":"LocalLift Studio"},
+      "publisher":{"@type":"Organization","name":"LocalLift Studio"},
+      "mainEntityOfPage":{"@type":"WebPage","@id":"https://locallift80webstudio-lang.github.io/Home-diy-notes/guides/solo-contractor-spreadsheet/"},
+      "image":"https://locallift80webstudio-lang.github.io/Home-diy-notes/guides/assets/solo/cover-3d.jpg"
+    },
+    {
+      "@type":"BreadcrumbList",
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"Guides","item":"https://locallift80webstudio-lang.github.io/Home-diy-notes/guides/"},
+        {"@type":"ListItem","position":2,"name":"Solo Contractor Spreadsheet","item":"https://locallift80webstudio-lang.github.io/Home-diy-notes/guides/solo-contractor-spreadsheet/"}
+      ]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"What is the cheapest way for a solo contractor to track quotes and jobs?","acceptedAnswer":{"@type":"Answer","text":"A spreadsheet. You need one row per quote or job with a status (Quoted, Scheduled, Completed, Paid), a payment date and a balance-due flag. The Solo Contractor Ops Dashboard does this in Excel or Google Sheets for a one-time $12.99 (launch price) instead of a monthly field-service app subscription."}},
+        {"@type":"Question","name":"Is an Excel spreadsheet enough for a handyman business?","acceptedAnswer":{"@type":"Answer","text":"For a one-person trade business, yes — quotes, jobs, expenses, mileage and repeat clients fit in six tabs. A spreadsheet does not send automatic customer texts, book jobs online or process card payments; if you need those, a field-service app such as Jobber or Housecall Pro is the right tool."}},
+        {"@type":"Question","name":"How do I track mileage for taxes without an app?","acceptedAnswer":{"@type":"Answer","text":"Log each trip with the date, job ID and miles. Enter the miles in the Expenses & Mileage tab and a formula multiplies them by the IRS standard business mileage rate stored in Settings. The workbook ships with the 2025 rate of $0.70/mile; for 2026 the IRS business rate was 72.5 cents/mile from January 1 to June 30 and 76 cents/mile from July 1 to December 31 — update the rate cell to match the current IRS page."}},
+        {"@type":"Question","name":"Can I use Google Sheets instead of Excel?","acceptedAnswer":{"@type":"Answer","text":"Yes. The workbook works in Excel 2016 or later, Microsoft 365 and Google Sheets (upload the .xlsx, open it with Google Sheets, then File → Save as Google Sheets). Apple Numbers is not supported."}},
+        {"@type":"Question","name":"Does the Solo Contractor Ops Dashboard work for electricians, plumbers, painters and cleaners?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every job has a Job Type column, and the sample data includes handyman, plumbing, electrical, carpentry, cleaning and landscaping jobs. The included 15 client text and email scripts are written for any home-service trade."}},
+        {"@type":"Question","name":"Is the Solo Contractor Ops Dashboard a subscription?","acceptedAnswer":{"@type":"Answer","text":"No. It is a one-time purchase: $12.99 during launch through January 1, 2027 (list price $16.99). You get an instant download of the .xlsx workbook and an 8-page PDF with a printable invoice, job sign-off form and 15 client scripts. No monthly fee."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="theme-contractor">
+
+<div class="topbar" role="note" aria-label="Disclosure">
+  <div class="wrap">
+    <span class="dot" aria-hidden="true"></span>
+    <p><strong>Guide from LocalLift Studio</strong> — we make and sell the spreadsheets linked on this page (Gumroad store). Jobber, Housecall Pro and the IRS are mentioned for comparison only; we are not affiliated with them.</p>
+    <span class="asof">Updated 2026-12-21</span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="../" aria-label="LocalLift Studio Guides">
+      <span class="mark" aria-hidden="true">L</span>
+      <span class="name">LocalLift Studio<small>English guides · practical spreadsheets</small></span>
+    </a>
+    <span class="mast-spacer"></span>
+    <nav class="mast-nav" aria-label="Guide navigation">
+      <a class="navlink" href="./">All guides</a>
+      <a class="navlink" href="../home-renovation-budget-checklist/">Renovation guide</a>
+      <a class="cta" href="https://locallift8.gumroad.com/l/solo-contractor-ops-dashboard?utm_source=guide&amp;utm_medium=seo&amp;utm_campaign=contractor" target="_blank" rel="noopener">Get the template · $12.99</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">Guide · Solo contractor business · Quotes, jobs, mileage &amp; taxes</p>
+    <h1>How Solo Contractors Track Quotes, Jobs, Mileage &amp; Taxes <em>Without $49/mo Software</em></h1>
+    <p class="lead">A one-person handyman, electrician, plumber, painter or cleaner does not need a subscription for a crew. Here is a spreadsheet system that tracks <strong>every quote, job, receipt and mile</strong> in one Excel / Google Sheets workbook — and what it costs next to Jobber and Housecall Pro.</p>
+    <div class="meta-row">
+      <span class="pill">Updated <b>Dec 21, 2026</b></span>
+      <span class="pill">Read time <b>9 min</b></span>
+      <span class="pill accent">Template <b>$12.99 one-time</b></span>
+      <span class="pill">Bundle <b>$19.99</b></span>
+    </div>
+  </div>
+</section>
+
+<main class="article">
+  <div class="wrap col">
+
+    <p class="breadcrumb"><a href="../">Guides</a> / Solo contractor spreadsheet</p>
+
+    <p>If you run a one-person trade business, you have probably been told you need a field-service app. (Or you searched for a <strong>handyman job tracker spreadsheet</strong> or a <strong>solo contractor invoice template</strong> and found a page of Etsy listings and free app trials.) The big field-service apps are good products — and priced for companies with a crew.</p>
+
+    <p>That is not a knock on the apps. It just means the first question is about fit, not features. <strong>Jobber's entry plan is $49 a month</strong> if you pay month-to-month ($29 billed annually). <strong>Housecall Pro's entry plan is $79 a month</strong> ($59 billed annually). That is $588 to $948 a year before you have sent a single invoice.</p>
+
+    <p>You do not have to skip them forever. You just do not need them to answer the four questions that matter every week: <strong>What did I quote? What am I owed? What did I spend — and how many miles did I drive? Who should I call back?</strong> Those four questions fit in a spreadsheet, and a spreadsheet costs $12.99 once instead of $49 every month.</p>
+
+    <div class="callout">
+      <p class="k">The short answer</p>
+      <p>Log <strong>four things</strong> and let formulas do the math: (1) every quote and job with a status — including the quotes you lose, because that is how you get your quote win rate; (2) the payment date and the balance still owed; (3) every receipt and every mile at the IRS rate; (4) repeat clients with a next-follow-up date.</p>
+      <p>Put them in one workbook with a Dashboard tab that totals them. You can build it yourself from this guide, or start from the ready-made <strong>Solo Contractor Ops Dashboard</strong> (6 tabs, 1,319 formulas, 8-page PDF pack) for $12.99.</p>
+    </div>
+
+    <!-- TOP PRODUCT / CTA (A + Bundle) -->
+    <section class="product" aria-label="Solo Contractor Ops Dashboard">
+      <div class="top">
+        <div class="pic"><img src="../assets/solo/cover-3d.jpg" width="1600" height="1200" alt="Solo Contractor Ops Dashboard — 3D laptop and phone showing the contractor spreadsheet dashboard"></div>
+        <div class="info">
+          <p class="kicker">The ready-made version · Item A</p>
+          <h3>Solo Contractor Ops Dashboard</h3>
+          <p>One Excel / Google Sheets workbook for a solo trade business: Dashboard, Jobs &amp; Quotes, Expenses &amp; Mileage, Client CRM, Settings and Read Me — plus a printable invoice, job sign-off form and 15 client scripts in an 8-page PDF.</p>
+          <ul>
+            <li>6 tabs · 1,319 built-in formulas · 4 auto charts · 12-month breakdown</li>
+            <li>Undated — 2026 / 2027 Ready: change one amber year cell to re-run any year</li>
+            <li>Works in Excel 2016+, Microsoft 365 and Google Sheets</li>
+          </ul>
+          <div class="price-row">
+            <span class="now">$12.99</span><span class="was">$16.99</span><span class="off">LAUNCH PRICE</span><span class="one">ONE-TIME · NO MONTHLY FEE</span>
+          </div>
+          <div class="btn-row">
+            <a class="btn" href="https://locallift8.gumroad.com/l/solo-contractor-ops-dashboard?utm_source=guide&amp;utm_medium=seo&amp;utm_campaign=contractor" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>Get Solo Contractor Ops Dashboard — $12.99</a>
+            <a class="btn sub" href="https://locallift8.gumroad.com/l/contractor-renovation-bundle?utm_source=guide&amp;utm_medium=seo&amp;utm_campaign=contractor" target="_blank" rel="noopener">Add the renovation tracker — 2-pack bundle $19.99</a>
+          </div>
+          <p class="btn-note">Instant download · Launch price through Jan 1, 2027 · Sample data included (fictional)</p>
+        </div>
+      </div>
+    </section>
+
+    <nav class="toc" aria-label="In this guide">
+      <p class="t">In this guide</p>
+      <ol>
+        <li><a href="#what-to-track">What a solo contractor actually needs to track</a></li>
+        <li><a href="#app-cost">What field-service apps cost in 2026</a></li>
+        <li><a href="#tabs">The 6-tab spreadsheet setup</a></li>
+        <li><a href="#mileage">Mileage, expenses &amp; the IRS rate</a></li>
+        <li><a href="#compare">Excel vs Google Sheets vs Jobber &amp; Housecall Pro</a></li>
+        <li><a href="#setup">Set it up in 15 minutes</a></li>
+        <li><a href="#follow-up">Quote → invoice → paid routine</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="what-to-track">1. What a solo contractor actually needs to track</h2>
+    <p>A field-service app has dozens of features built for teams: dispatch boards, routing, GPS tracking, payroll. A one-person shop has five real jobs. If your bookkeeping covers these five, you know as much about your business as any dashboard will tell you.</p>
+
+    <ol class="steps">
+      <li><b>Every quote — including the ones you lose</b><span>One row per quote: date, client, trade, description, amount and status. Logging the losses is what gives you a <strong>quote win rate</strong>, and a lost quote is a follow-up call that is still worth making 48 hours later.</span></li>
+      <li><b>Job status from Quoted to Paid</b><span>Use a dropdown instead of free typing: <strong>Quoted → Scheduled → Completed → Paid</strong>. No typos, no mystery rows, and the dashboard can count each stage.</span></li>
+      <li><b>Who still owes you — and for how long</b><span>When you mark a job <strong>Completed</strong> without a payment date, the balance due should turn red by itself. When it is paid, <strong>days to pay</strong> = payment date minus job date.</span></li>
+      <li><b>Every receipt and every mile</b><span>Materials, tools, insurance, subcontractors — plus miles driven to jobs. Enter the miles only; the rate from Settings calculates the deduction and total cost.</span></li>
+      <li><b>Repeat clients and the next follow-up</b><span>Phone, email, address, last job date, usually how many days between visits, and a follow-up column that turns <strong>DUE NOW</strong> when it is time to call.</span></li>
+    </ol>
+
+    <figure class="shot">
+      <div class="frame"><img src="../assets/solo/dashboard-kpi.jpg" width="1600" height="316" alt="Eight KPI tiles from the Solo Contractor Ops Dashboard: revenue paid in $19,495, expenses $9,630, net profit $9,865, outstanding $2,125, quote win rate 61.1%, average job value $406, miles driven 1,420 mi, jobs completed 53" loading="lazy"></div>
+      <figcaption><b>The Dashboard tab.</b> Eight live KPI tiles recalculate the moment a job, expense or mile changes — no formulas to write. Sample data shown is fictional.</figcaption>
+    </figure>
+
+    <h2 id="app-cost">2. What field-service apps cost in 2026 (and what they give you)</h2>
+    <p>Bean counters are not the only reason to look at the price. Field-service apps do things a spreadsheet cannot — online booking, automated customer texts, card payments, routing. The question is whether a solo operator gets enough use out of those features to justify a monthly fee. Here is what the two best-known options charge as of December 2026.</p>
+
+    <p class="scroll-hint">Swipe the table sideways →</p>
+    <div class="table-scroll">
+      <table class="compare">
+        <thead><tr><th>Plan (1 user)</th><th>Month-to-month</th><th>Billed annually</th><th>What the entry plan includes</th></tr></thead>
+        <tbody>
+          <tr><th>Jobber Core</th><td><strong>$49/mo</strong></td><td>$29/mo</td><td>Online booking, quotes, invoices &amp; online payments, a website, reporting, 100+ app integrations</td></tr>
+          <tr><th>Jobber Connect</th><td>$139/mo</td><td>$99/mo</td><td>Adds automated client reminders, payment collection, checklists, quote/invoice follow-ups, time &amp; expense tracking, QuickBooks sync</td></tr>
+          <tr><th>Housecall Pro Basic</th><td><strong>$79/mo</strong></td><td>$59/mo</td><td>Online booking, scheduling &amp; dispatch, estimates &amp; invoicing, payments, price book, job costing, review requests</td></tr>
+          <tr><th>Housecall Pro Essentials</th><td>$189/mo</td><td>$149/mo</td><td>For up to 5 users; adds flat-rate pricing, checklist automations, photo reports, GPS, QuickBooks sync</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small">Source: <a class="inline" href="https://www.getjobber.com/pricing/" target="_blank" rel="noopener nofollow">getjobber.com/pricing</a> and <a class="inline" href="https://www.housecallpro.com/pricing/" target="_blank" rel="noopener nofollow">housecallpro.com/pricing</a>, checked December 2026. Prices exclude tax and payment processing fees (Housecall Pro card processing starts around 2.59%). Plans and prices change — check the vendor's page before you buy. We are not affiliated with either company.</p>
+
+    <div class="note"><strong>Run the math:</strong> Jobber Core at $49/month is <strong>$588 a year</strong>. Housecall Pro Basic at $79/month is <strong>$948 a year</strong>. The Solo Contractor Ops Dashboard is <strong>$12.99 once</strong> (launch price through Jan 1, 2027; list $16.99) — about 1/45th of a year of Jobber Core. If you only need quotes, jobs, expenses, mileage and client notes, the spreadsheet wins on price. If you need automated texts and online booking, the apps earn their fee.</div>
+
+    <h2 id="tabs">3. The 6-tab spreadsheet setup (what goes where)</h2>
+    <p>Whether you build your own file or start from the template, keep the tabs separate. Mixing jobs and receipts on one sheet is where spreadsheets go to die. The Solo Contractor Ops Dashboard uses six tabs:</p>
+
+    <h3>Dashboard — the one screen you check on Friday</h3>
+    <p>Revenue paid in, expenses including mileage, net profit and margin, outstanding to collect, quote win rate, average job value, miles driven, jobs completed — plus 4 auto-updating charts and a 12-month breakdown table. Type the report year into one amber cell and every figure and chart refreshes (2025–2028).</p>
+
+    <figure class="shot">
+      <div class="frame"><img src="../assets/solo/monthly-charts.jpg" width="1498" height="398" alt="Two dashboard charts: monthly revenue vs expenses bars and net profit by month line" loading="lazy"></div>
+      <figcaption><b>Monthly Revenue vs Expenses</b> and <b>Net Profit by Month</b> charts, fed by the Jobs &amp; Quotes and Expenses tabs.</figcaption>
+    </figure>
+
+    <h3>Jobs &amp; Quotes — your handyman job tracker (one row per quote or job)</h3>
+    <p>Job ID, date, client (dropdown), job type, description, quote amount, status, payment method, payment date, days to pay, balance due. Pick the status from a dropdown — <strong>Quoted → Scheduled → Completed → Paid</strong> — and a job marked Completed but unpaid gets a red balance-due flag automatically. A last column tells you what to do next (quote sent, invoice sent, second follow-up, waiting on payment, and so on).</p>
+
+    <figure class="shot">
+      <div class="frame"><img src="../assets/solo/jobs-quotes.jpg" width="1600" height="559" alt="Jobs and Quotes spreadsheet tab showing job IDs, dates, clients, job types, descriptions, quote amounts, status dropdown, payment method, payment date, days to pay and a red balance due flag of $415.00" loading="lazy"></div>
+      <figcaption><b>Jobs_and_Quotes tab.</b> One row per job; status dropdown; payment date and days-to-pay; the <b>$415.00</b> red flag is a completed job that is still unpaid. Sample data is fictional.</figcaption>
+    </figure>
+
+    <h3>Expenses &amp; Mileage — every receipt, every mile</h3>
+    <p>Categories for materials, software &amp; phone, tools, insurance, subcontractor and vehicle &amp; fuel. For each trip you enter the job ID and the miles in one column — the IRS rate stored in Settings calculates the mileage deduction and total cost. That is the column most solo operators guess at all year and regret in April.</p>
+
+    <h3>Client CRM — the follow-up that turns into work</h3>
+    <p>Client name, phone, email, address, how often they usually book (the “revisit every” days), lifetime revenue, last job date and a follow-up status column that turns <strong>DUE NOW</strong> on its own when a client is due for a call. It reads the job history — you do not have to groom it.</p>
+
+    <h3>Settings — enter these once</h3>
+    <p>Business name, owner, phone, email, address, license number, invoice footer, default labor rate, sales tax rate, payment terms, invoice prefix, late fee — and the <strong>IRS mileage rate</strong> (amber cell). Everything else in the workbook reads these values, including the printable invoice.</p>
+
+    <h3>Read Me — a 5-step quick start</h3>
+    <p>A one-page guide inside the workbook: what each tab does, which cells are inputs (white), which are formulas (light blue) and which are rate switches (amber). Sample data is included so you can click around — then delete it and start with your own jobs.</p>
+
+    <!-- MID PRODUCT / CTA (A + Bundle) -->
+    <section class="product" aria-label="Solo Contractor Ops Dashboard — mid article">
+      <div class="top">
+        <div class="pic"><img src="../assets/solo/invoice-scripts-pdf.jpg" width="1600" height="469" alt="The 8-page PDF pack: printable invoice, job sign-off form, follow-up playbook and 15 client scripts" loading="lazy"></div>
+        <div class="info">
+          <p class="kicker">Included free with Item A · 8-page PDF pack</p>
+          <h3>Printable invoice, sign-off form &amp; 15 client scripts</h3>
+          <p>Alongside the workbook you get an 8-page US Letter PDF: a printable invoice (a fill-in solo contractor invoice template with line items, tax, deposit and balance due), a job completion &amp; sign-off form (protects you on extra work), a 30-day payment follow-up playbook and 15 word-for-word client text and email scripts — first reply, quote sent, 48-hour follow-up, booking confirmation, day-before reminder, on-my-way, running late, extra-work approval, invoice sent, three payment reminders, review request, referral and win-back.</p>
+          <div class="price-row">
+            <span class="now">$12.99</span><span class="was">$16.99</span><span class="off">LAUNCH PRICE</span><span class="one">ONE-TIME</span>
+          </div>
+          <div class="btn-row">
+            <a class="btn" href="https://locallift8.gumroad.com/l/solo-contractor-ops-dashboard?utm_source=guide&amp;utm_medium=seo&amp;utm_campaign=contractor" target="_blank" rel="noopener">Get the dashboard + PDF pack — $12.99</a>
+            <a class="btn sub" href="https://locallift8.gumroad.com/l/contractor-renovation-bundle?utm_source=guide&amp;utm_medium=seo&amp;utm_campaign=contractor" target="_blank" rel="noopener">Contractor + renovation 2-pack — $19.99</a>
+          </div>
+          <p class="btn-note">Get it on Gumroad · Instant download .xlsx + .pdf</p>
+        </div>
+      </div>
+    </section>
+
+    <h2 id="mileage">4. Mileage, expenses &amp; the IRS rate: how the math works</h2>
+    <p>The mileage column is where most solo contractors lose real money — not because the rate is complicated, but because the log is empty in April. The rule is simple: <strong>log the trip when it happens</strong> (date, job ID, miles), and let a formula apply the rate.</p>
+    <p>In the workbook, the rate lives in one amber cell on the <strong>Settings</strong> tab (labelled <em>IRS Mileage Rate ($/mile)</em>). Every row on <em>Expenses_and_Mileage</em> multiplies the miles you type by that rate, shows the deduction, and adds it to the total cost of the job. The Dashboard’s “Miles driven” tile and “Est. mileage deduction” line read the same cell.</p>
+
+    <p class="scroll-hint">Swipe the table sideways →</p>
+    <div class="table-scroll">
+      <table class="compare">
+        <thead><tr><th>IRS standard business mileage rate</th><th>Rate per mile</th><th>Where it applies</th></tr></thead>
+        <tbody>
+          <tr><th>2025 (full year)</th><td><strong>$0.70</strong></td><td>The workbook’s built-in default</td></tr>
+          <tr><th>2026 · Jan 1 – Jun 30</th><td>$0.725</td><td>Update the amber Settings cell</td></tr>
+          <tr><th>2026 · Jul 1 – Dec 31</th><td>$0.76</td><td>IRS mid-year increase (Announcement 2026-11)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small">Source: <a class="inline" href="https://www.irs.gov/tax-professionals/standard-mileage-rates" target="_blank" rel="noopener nofollow">IRS — Standard mileage rates</a> (checked December 21, 2026). The 2026 business rate was raised mid-year because of rising fuel costs.</p>
+
+    <div class="note"><strong>One rate cell = one rate per file.</strong> When the IRS changes the rate mid-year (as it did on July 1, 2026), the cleanest fix is to keep a copy of the workbook per rate period — for example “2026 H1 — 72.5¢” and “2026 H2 — 76¢” — and change the amber cell the day the new rate starts. Then total both copies when you file. If you would rather keep one file, set the rate in effect from July 1 and enter the first-half trips in a separate copy first.</div>
+
+    <p>Two more things worth knowing before tax season:</p>
+    <ul>
+      <li><strong>Miles or actual expenses, not both.</strong> The standard mileage rate is an alternative to deducting actual gas, repairs and insurance — the IRS does not let you claim both for the same car. Ask a tax professional which fits your vehicle.</li>
+      <li><strong>Keep the receipts.</strong> The Expenses tab has a receipt-number column for a reason: a line without a receipt is a number you will have to defend. This guide and the template are bookkeeping tools, not tax, legal or accounting advice.</li>
+    </ul>
+
+    <h2 id="compare">5. Excel vs Google Sheets vs Jobber &amp; Housecall Pro</h2>
+    <p>Here is the honest comparison for a one-person trade business. The spreadsheet is not a worse version of an app; it is a different tool with a different cost structure.</p>
+
+    <p class="scroll-hint">Swipe the table sideways →</p>
+    <div class="table-scroll">
+      <table class="compare">
+        <thead><tr><th>For a 1-person shop</th><th>Solo Contractor Ops Dashboard</th><th>Jobber (Core → Connect)</th><th>Housecall Pro (Basic)</th></tr></thead>
+        <tbody>
+          <tr><th>Price</th><td class="cell-ours">$12.99 once (launch; list $16.99)</td><td>$49/mo monthly · $29/mo annual; Connect $139/$99</td><td>$79/mo monthly · $59/mo annual</td></tr>
+          <tr><th>12-month cost</th><td class="cell-ours"><strong>$12.99</strong></td><td><strong>$588</strong> (Core, monthly)</td><td><strong>$948</strong> (Basic, monthly)</td></tr>
+          <tr><th>Quotes &amp; invoices</th><td class="cell-ours"><span class="yes">✓</span> quote log + printable invoice</td><td><span class="yes">✓</span> professional quotes &amp; invoices</td><td><span class="yes">✓</span> estimates &amp; invoices</td></tr>
+          <tr><th>Who owes you</th><td class="cell-ours"><span class="yes">✓</span> status dropdown, red balance flag, days-to-pay</td><td><span class="yes">✓</span> job status &amp; payments</td><td><span class="yes">✓</span> job status &amp; payments</td></tr>
+          <tr><th>Expenses &amp; IRS mileage</th><td class="cell-ours"><span class="yes">✓</span> miles × rate, deduction, total cost</td><td>Connect adds time &amp; expense tracking</td><td><span class="yes">✓</span> job costing; QBO sync from Essentials</td></tr>
+          <tr><th>Repeat-client follow-up</th><td class="cell-ours"><span class="yes">✓</span> CRM tab, DUE NOW flag</td><td>Connect adds automated reminders &amp; follow-ups</td><td><span class="yes">✓</span> customer history, review requests</td></tr>
+          <tr><th>Online booking &amp; automatic texts</th><td class="cell-ours"><span class="no">—</span> you send the included scripts</td><td>Booking in Core; two-way SMS in Grow</td><td>Booking in Basic</td></tr>
+          <tr><th>Card payments</th><td class="cell-ours"><span class="no">—</span> log check / Zelle / Venmo / cash</td><td><span class="yes">✓</span> processing fees apply</td><td><span class="yes">✓</span> from ~2.59% + fees</td></tr>
+          <tr><th>Works offline</th><td class="cell-ours"><span class="yes">✓</span> Excel desktop</td><td><span class="no">—</span> cloud app</td><td><span class="no">—</span> cloud app</td></tr>
+          <tr><th>Best for</th><td class="cell-ours">One person who wants every number, no subscription</td><td>Solo pros who want automations and online booking</td><td>Small teams that need dispatch, payments and routing</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small">App features summarised from each vendor’s public pricing page (December 2026) and are a short summary, not a complete feature list — check the vendor pages. Jobber and Housecall Pro are trademarks of their owners; LocalLift Studio is not affiliated with either.</p>
+
+    <p><strong>Use the app instead of the spreadsheet when…</strong> you are ready to pay for automatic booking and reminders, you process card payments in the field every day, or you are hiring your first employee and need dispatch. <strong>Use the spreadsheet when…</strong> you are solo, you mostly get paid by check, Zelle, Venmo or cash, you want to see every number and keep the file forever, and you would rather put the $588 a year toward tools.</p>
+
+    <h2 id="setup">6. Set it up in 15 minutes (5 steps)</h2>
+    <ol class="steps">
+      <li><b>Open Settings and fill in your business details</b><span>Name, phone, email, address, license number, labor rate, sales tax and the mileage rate in the amber cell. These feed the printable invoice and the mileage math.</span></li>
+      <li><b>Go to Jobs_and_Quotes and clear the sample rows</b><span>Select the sample jobs and hit Delete (or keep them to explore first). Log a new quote: Job ID, date, client, job type, description, quote amount and status.</span></li>
+      <li><b>Add receipts and trips in Expenses_and_Mileage</b><span>Every Home Depot run, tool, insurance payment, subcontractor and trip. For travel, type the job ID and the miles — the rate and cost fill themselves.</span></li>
+      <li><b>Type the report year in the Dashboard amber cell</b><span>2026 for this year, 2027 next year — the KPI tiles, monthly table and charts refresh. Undated: no hard-coded months to edit.</span></li>
+      <li><b>Check Client_CRM every Sunday</b><span>Any client whose follow-up column says DUE NOW gets a call or the win-back script from the PDF. That is the cheapest new job you will ever get.</span></li>
+    </ol>
+
+    <div class="note"><strong>Google Sheets:</strong> upload the .xlsx to Google Drive, open it with Google Sheets, then <em>File → Save as Google Sheets</em>. Formulas, dropdowns, conditional formatting and charts carry over. <strong>Excel:</strong> Excel 2016 or later, or Microsoft 365. <strong>Apple Numbers is not supported.</strong></div>
+
+    <h2 id="follow-up">7. Quote → invoice → paid: the routine that gets you paid faster</h2>
+    <p>Tracking is half the job; following up is the other half. The workbook ships with 15 word-for-word scripts and a 30-day payment follow-up playbook so you never have to stare at a blank message:</p>
+    <ul>
+      <li><strong>Same day:</strong> send the quote (your status becomes “Quoted”) and log the amount — even if you think you will not win it.</li>
+      <li><strong>48 hours later:</strong> send the quote follow-up script. If it is a no, move on; if it is a yes, status → “Scheduled”.</li>
+      <li><strong>Day before &amp; day of:</strong> booking confirmation, day-before reminder and on-my-way text.</li>
+      <li><strong>On site:</strong> use the extra-work approval script before you do anything outside the quote, and the job sign-off form when you are done.</li>
+      <li><strong>Invoice day:</strong> change the status to Completed, send the invoice, and log the date. If the money is not in by day 7, you are already on the playbook’s second reminder.</li>
+      <li><strong>When the money lands:</strong> enter the payment date and method, status → “Paid”. The Dashboard adds the revenue and days-to-pay calculates itself.</li>
+    </ul>
+
+    <figure class="shot">
+      <div class="frame"><img src="../assets/solo/expenses-mileage.jpg" width="1600" height="583" alt="Expenses and Mileage spreadsheet tab with categories such as materials, tools, vehicle and fuel, plus miles, IRS rate of $0.70 per mile, mileage deduction and total cost" loading="lazy"></div>
+      <figcaption><b>Expenses_and_Mileage tab.</b> Materials, tools, insurance and subcontractors — plus trips where you enter only the miles and the IRS rate does the rest. Fictional sample data.</figcaption>
+    </figure>
+
+    <h2 id="faq">Frequently asked questions</h2>
+    <div class="faq">
+      <details open>
+        <summary>What is the cheapest way for a solo contractor to track quotes and jobs?</summary>
+        <p>A spreadsheet: one row per quote or job with a status (Quoted → Scheduled → Completed → Paid), a payment date and a balance-due flag. The Solo Contractor Ops Dashboard does this in Excel or Google Sheets for a one-time $12.99 (launch price) instead of a $49–$79 monthly app subscription.</p>
+      </details>
+      <details>
+        <summary>Is an Excel spreadsheet enough for a handyman business?</summary>
+        <p>For a one-person trade business, yes — quotes, jobs, expenses, mileage and repeat clients fit in six tabs. A spreadsheet does not send automatic texts, take online bookings or process card payments; if you need those, an app such as Jobber or Housecall Pro is the right tool.</p>
+      </details>
+      <details>
+        <summary>How do I track mileage for taxes without an app?</summary>
+        <p>Log each trip with date, job ID and miles. In the workbook, enter the miles in Expenses_and_Mileage and a formula multiplies them by the IRS business mileage rate on the Settings tab. The built-in default is $0.70/mile (the 2025 rate); for 2026 the IRS business rate was 72.5¢/mile (Jan 1 – Jun 30) and 76¢/mile (Jul 1 – Dec 31). Update the amber cell to the current rate and check irs.gov.</p>
+      </details>
+      <details>
+        <summary>Can I use Google Sheets instead of Excel?</summary>
+        <p>Yes. Upload the .xlsx to Google Drive, open it with Google Sheets, then File → Save as Google Sheets. Formulas, dropdowns, conditional formatting and charts carry over. It works in Excel 2016 or later, Microsoft 365 and Google Sheets — Apple Numbers is not supported.</p>
+      </details>
+      <details>
+        <summary>Does it work for electricians, plumbers, painters and cleaners?</summary>
+        <p>Yes. Every job has a Job Type column (Handyman, Plumbing, Electrical, Carpentry, Cleaning, Landscaping…), and the 15 client scripts are written for any home-service trade. The dashboard is built for a solo operator, not a multi-user crew with permissions.</p>
+      </details>
+      <details>
+        <summary>Is the Solo Contractor Ops Dashboard a subscription?</summary>
+        <p>No. It is a one-time purchase: $12.99 during launch through January 1, 2027 (list price $16.99). You get an instant download of the .xlsx workbook and the 8-page PDF pack. No monthly fee. Sample data is fictional; the template is a business planning tool, not tax, legal or accounting advice.</p>
+      </details>
+    </div>
+
+    <!-- BOTTOM CTA (A + Bundle) -->
+    <div class="cta-band" aria-label="Get the template">
+      <p class="k">Ready to stop guessing — and stop paying monthly</p>
+      <h2>Get the Solo Contractor Ops Dashboard — $12.99 one-time</h2>
+      <p>6 tabs · 1,319 formulas · 4 charts · printable invoice · 15 client scripts · Excel &amp; Google Sheets · launch price through Jan 1, 2027 (list $16.99). Or get it together with the Home Renovation Budget &amp; Timeline Tracker in the 2-pack bundle for $19.99.</p>
+      <div class="btns">
+        <a class="btn light" href="https://locallift8.gumroad.com/l/solo-contractor-ops-dashboard?utm_source=guide&amp;utm_medium=seo&amp;utm_campaign=contractor" target="_blank" rel="noopener">Get Item A on Gumroad — $12.99</a>
+        <a class="btn ghost" href="https://locallift8.gumroad.com/l/contractor-renovation-bundle?utm_source=guide&amp;utm_medium=seo&amp;utm_campaign=contractor" target="_blank" rel="noopener">Get the 2-pack bundle — $19.99</a>
+      </div>
+    </div>
+
+    <h2 style="margin-top:34px">Keep reading</h2>
+    <div class="grid-2">
+      <a class="gcard" href="../home-renovation-budget-checklist/">
+        <div class="thumb"><img src="../assets/renovation/cover-3d.jpg" width="1600" height="1200" alt="Home Renovation Budget and Timeline Tracker cover" loading="lazy"></div>
+        <div class="gb">
+          <p class="tag" style="color:#8a320c">Renovation guide</p>
+          <h3>How to Stop the 20–30% Home Renovation Budget Surprise</h3>
+          <p>A room-by-room budget tracker and the 14-phase renovation timeline, explained with the real workbook tabs.</p>
+          <span class="go">Read the guide →</span>
+        </div>
+      </a>
+      <a class="gcard" href="../">
+        <div class="thumb"><img src="../assets/bundle/bundle-offer.jpg" width="1600" height="1200" alt="Contractor and renovation 2-pack bundle" loading="lazy"></div>
+        <div class="gb">
+          <p class="tag">All guides</p>
+          <h3>LocalLift Studio Guides</h3>
+          <p>Every English guide and template in one place: solo contractor ops, home renovation budget, and the 2-pack bundle.</p>
+          <span class="go">Browse the hub →</span>
+        </div>
+      </a>
+    </div>
+
+    <section class="legal-block">
+      <h2>How we checked · Disclosure</h2>
+      <p><strong>Who we are.</strong> LocalLift Studio publishes this guide and sells the Solo Contractor Ops Dashboard and the Contractor &amp; Renovation Bundle on Gumroad. Links to Gumroad on this page are our own product links, not affiliate links. We are not affiliated with Jobber, Housecall Pro or the IRS.</p>
+      <ul>
+        <li><strong>Pricing checked:</strong> December 2026 on getjobber.com/pricing and housecallpro.com/pricing; Gumroad prices checked December 21, 2026 ($12.99 / $9.99 / $19.99 launch prices through January 1, 2027). Prices, plans and fees change — confirm on the source before you buy.</li>
+        <li><strong>Tax rate checked:</strong> IRS standard mileage rates page, December 21, 2026 — 2025 business rate 70¢/mile; 2026 business rate 72.5¢/mile (Jan 1 – Jun 30) and 76¢/mile (Jul 1 – Dec 31).</li>
+        <li><strong>Product facts:</strong> 6 tabs, 1,319 formulas, 4 charts, 8-page PDF, Excel 2016+ / Microsoft 365 / Google Sheets (Apple Numbers not supported), undated 2026 / 2027 Ready. All screenshots are renders of the actual workbook with fictional sample data.</li>
+        <li><strong>Not advice:</strong> this article is general information, not tax, legal or accounting advice. Confirm deductions and record-keeping with a qualified professional.</li>
+      </ul>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 LocalLift Studio — English guides. Independent guide; we sell the linked templates on Gumroad.</span>
+    <span><a href="../">All guides</a> · <a href="https://locallift8.gumroad.com/l/solo-contractor-ops-dashboard?utm_source=guide&amp;utm_medium=seo&amp;utm_campaign=contractor" target="_blank" rel="noopener">Solo Contractor Ops Dashboard</a> · <a href="https://www.youtube.com/@LocalLiftStudioHQ" target="_blank" rel="noopener">YouTube</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
