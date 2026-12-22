@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Job Estimate Calculator — Handyman Hourly Rate &amp; Contractor Day Rate Calculator (US / UK) | LocalLift Studio</title>
+<meta name="description" content="Free job estimate calculator for US and UK contractors: work out a handyman hourly rate, use the contractor day rate calculator (US / UK) mode, add materials, markup or margin, contingency, sales tax or VAT and deposit — then print a clean PDF estimate with no email required.">
+<meta name="theme-color" content="#0b1220">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://locallift80webstudio-lang.github.io/Home-diy-notes/tools/contractor-estimate-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LocalLift Studio">
+<meta property="og:title" content="Job Estimate Calculator — Handyman Hourly Rate &amp; Contractor Day Rate Calculator (US / UK)">
+<meta property="og:description" content="Free job estimate calculator for US and UK contractors: hourly rate or day rate, crew size, materials, travel fee, markup vs margin, contingency, tax, deposit and a printable PDF estimate.">
+<meta property="og:url" content="https://locallift80webstudio-lang.github.io/Home-diy-notes/tools/contractor-estimate-calculator/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Job Estimate Calculator — Handyman Hourly Rate &amp; Contractor Day Rate Calculator (US / UK)">
+<meta name="twitter:description" content="Free job estimate calculator for US and UK contractors with markup vs margin, contingency, tax, deposit and a printable PDF estimate.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1220'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='16' font-weight='900' fill='%23f59e0b' font-family='Arial'%3E%24%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebApplication",
+      "name":"Contractor Estimate Calculator — Handyman Hourly Rate & Day Rate (US / UK)",
+      "url":"https://locallift80webstudio-lang.github.io/Home-diy-notes/tools/contractor-estimate-calculator/",
+      "description":"Free job estimate calculator for US and UK handymen, contractors and solo trade businesses. Enter a handyman hourly rate or contractor day rate, crew size, materials, travel fee, contingency, markup or margin, sales tax or VAT and deposit, then print a clean PDF estimate.",
+      "applicationCategory":"BusinessApplication",
+      "operatingSystem":"Any web browser",
+      "isAccessibleForFree":true,
+      "inLanguage":"en-US",
+      "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
+      "featureList":[
+        "Handyman hourly rate and contractor day rate modes",
+        "Crew size multiplier",
+        "Materials, travel / call-out fee and minimum charge",
+        "Markup and margin calculated separately",
+        "Contingency %, deposit % and optional sales tax / VAT",
+        "Print-ready PDF estimate sheet with customer and job name",
+        "USD ($) and GBP (£) currency toggle"
+      ],
+      "publisher":{"@type":"Organization","name":"LocalLift Studio"}
+    },
+    {
+      "@type":"BreadcrumbList",
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"Tools","item":"https://locallift80webstudio-lang.github.io/Home-diy-notes/tools/"},
+        {"@type":"ListItem","position":2,"name":"Contractor Estimate Calculator","item":"https://locallift80webstudio-lang.github.io/Home-diy-notes/tools/contractor-estimate-calculator/"}
+      ]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"How do I calculate a handyman hourly rate?","acceptedAnswer":{"@type":"Answer","text":"Add up what one billable hour really costs you — your target annual pay, insurance, tools, vehicle, phone and software — then divide by the billable hours you can actually sell in a year, and add room for slow weeks and unpaid admin time. This calculator starts from the hourly rate you enter and shows the profit, effective margin and effective markup on the whole job so you can see whether that rate is high enough."}},
+        {"@type":"Question","name":"What is the difference between markup and margin in a contractor estimate?","acceptedAnswer":{"@type":"Answer","text":"Markup is added on top of your cost. Margin is the share of the selling price that is profit. A 20% markup on a $1,000 cost gives a $1,200 price and a 16.7% margin; a 20% margin needs a $1,250 price, which is a 25% markup. This calculator shows both effective markup and effective margin so they are never mixed up."}},
+        {"@type":"Question","name":"How does a contractor day rate calculator work in the US and UK?","acceptedAnswer":{"@type":"Answer","text":"Choose Day rate mode, enter your day rate, the number of days and crew size. The calculator multiplies them for the labor total, then adds materials, travel fee, minimum charge, contingency, tax and your chosen markup or margin. Use the USD ($) or GBP (£) toggle to change the currency symbol and labels; in GBP mode the tax field is labelled VAT."}},
+        {"@type":"Question","name":"What deposit should a contractor ask for?","acceptedAnswer":{"@type":"Answer","text":"Deposits are commonly 10–50% of the total. Many solo contractors ask for 25–30% up front or the cost of materials before ordering. Enter your Deposit % and the calculator shows the deposit due and the balance on completion."}},
+        {"@type":"Question","name":"Does this job estimate calculator include sales tax or VAT?","acceptedAnswer":{"@type":"Answer","text":"Yes, optionally. Enter your sales tax % (US) or VAT % (UK) and it is applied to the price before tax. Sales tax rates depend on state, county and city; the UK standard VAT rate is 20%. Leave the field at 0 if tax does not apply."}},
+        {"@type":"Question","name":"Is this contractor estimate calculator free? Do I need an email?","acceptedAnswer":{"@type":"Answer","text":"It is free and needs no sign-up or email. Enter your job details and press Download Free Estimate Template (PDF) to print a clean estimate sheet or save it as a PDF. The optional Gumroad templates are paid one-time products and are not required to use the calculator."}},
+        {"@type":"Question","name":"Can I use this calculator for a crew and for hourly or day-rate jobs?","acceptedAnswer":{"@type":"Answer","text":"Yes. Choose Hourly rate or Day rate, enter the hours or days and the crew size. Labor is rate × quantity × crew; materials, travel, minimum charge, contingency, tax, deposit and balance are calculated from that starting point."}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#f2f5fa; --surface:#fff; --surface-2:#f8fafc; --ink:#0f172a; --ink-2:#334155; --muted:#64748b;
+  --line:#e2e8f0; --line-2:#cbd5e1; --navy:#0b1220; --navy-2:#15243d; --amber:#f59e0b; --amber-ink:#7c4a03;
+  --amber-soft:#fff7e6; --green:#0e7a4b; --green-soft:#e9f8f0; --red:#b91c1c; --red-soft:#fef2f2;
+  --radius:18px; --shadow:0 1px 2px rgba(15,23,42,.05),0 10px 24px rgba(15,23,42,.07);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.55;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","Liberation Sans",Arial,"DejaVu Sans",sans-serif;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+img,svg{max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 16px}
+h1,h2,h3{line-height:1.18;letter-spacing:-.02em;color:var(--ink);margin:0}
+h2{font-size:clamp(22px,3.2vw,30px);font-weight:900;margin-bottom:12px}
+h3{font-size:18px;font-weight:800;margin:22px 0 8px}
+p{margin:0 0 14px;color:var(--ink-2);font-size:16px;line-height:1.7}
+ul,ol{margin:0 0 14px;padding-left:20px;color:var(--ink-2);font-size:15.5px;line-height:1.7}
+li{margin-bottom:5px}
+strong{color:var(--ink)}
+
+/* top strip + header */
+.topbar{background:var(--navy);color:#dbe5f3;font-size:12.5px}
+.topbar .wrap{display:flex;gap:9px;align-items:center;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.topbar .dot{width:7px;height:7px;border-radius:50%;background:var(--amber);flex:none}
+.topbar p{margin:0;color:#dbe5f3;font-size:12.5px;line-height:1.45;flex:1 1 280px}
+.topbar strong{color:#fff}
+.masthead{background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.masthead .wrap{display:flex;align-items:center;gap:10px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:9px;min-width:0}
+.brand .mark{width:34px;height:34px;border-radius:10px;background:var(--navy);color:var(--amber);display:grid;place-items:center;font-weight:900;font-size:16px;flex:none}
+.brand .name{font-weight:900;font-size:15px;letter-spacing:-.02em;display:flex;flex-direction:column;line-height:1.2;white-space:nowrap}
+.brand .name small{font-weight:600;font-size:10.5px;color:var(--muted);letter-spacing:0;margin-top:2px}
+.spacer{flex:1}
+.nav{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.nav a{font-size:12.5px;font-weight:700;padding:8px 10px;border-radius:999px;white-space:nowrap;color:var(--ink-2);background:var(--surface-2);border:1px solid var(--line)}
+.nav a:hover{background:#eef2f7}
+.nav a.cta{background:var(--navy);color:#fff;border-color:var(--navy)}
+@media (max-width:700px){.brand .name small{display:none}.nav a.hidem{display:none}}
+
+/* hero */
+.hero{background:linear-gradient(140deg,#0b1220 0%,#15243d 100%);color:#fff;padding:30px 0 32px}
+.hero .eyebrow{margin:0 0 10px;font-size:11.5px;font-weight:900;letter-spacing:.13em;text-transform:uppercase;color:var(--amber)}
+.hero h1{margin:0 0 12px;font-size:clamp(26px,4.4vw,42px);line-height:1.14;letter-spacing:-.03em;font-weight:900;color:#fff;max-width:920px}
+.hero p{color:#cbd5e1;font-size:16.5px;max-width:760px;margin-bottom:14px}
+.pills{display:flex;gap:7px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.1);color:#e2e8f0;border:1px solid rgba(255,255,255,.16);white-space:nowrap}
+.pill.amber{background:var(--amber);color:#3b2600;border-color:var(--amber)}
+
+/* layout */
+main{padding:20px 0 40px}
+.calc-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:18px;align-items:start}
+@media (max-width:880px){.calc-grid{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;min-width:0}
+.card + .card{margin-top:14px}
+.card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.card-head h2,.card-head h3{margin:0}
+.kicker{font-size:11px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:var(--amber-ink);margin:0 0 4px}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.5;margin:6px 0 0}
+.tiny{font-size:11.5px;color:var(--muted);line-height:1.5}
+
+/* currency toggle */
+.cur-toggle{display:inline-flex;background:var(--surface-2);border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px}
+.cur-toggle button{border:0;background:transparent;color:var(--ink-2);font-weight:800;font-size:13px;padding:6px 12px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.cur-toggle button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.cur-note{flex-basis:100%;margin:4px 0 0;font-size:11.5px;color:var(--muted)}
+
+/* segmented control */
+.seg{display:flex;background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:3px;gap:2px;flex-wrap:wrap}
+.seg button{flex:1 1 90px;border:0;background:transparent;color:var(--ink-2);font-weight:800;font-size:13px;padding:9px 10px;border-radius:9px;cursor:pointer;white-space:nowrap}
+.seg button[aria-pressed="true"]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(15,23,42,.15);outline:1px solid var(--line-2)}
+
+/* form */
+.field-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px}
+.field-grid .full{grid-column:1 / -1}
+@media (max-width:420px){.field-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 9px}}
+label.lbl{display:block;font-size:12.5px;font-weight:800;color:var(--ink-2);margin-bottom:5px;line-height:1.35}
+label.lbl small{font-weight:600;color:var(--muted);font-size:11px}
+.inp-wrap{position:relative;display:flex;align-items:center;min-width:0}
+.inp-wrap .pre,.inp-wrap .post{position:absolute;font-size:13px;font-weight:800;color:var(--muted);pointer-events:none}
+.inp-wrap .pre{left:11px}
+.inp-wrap .post{right:11px}
+.inp-wrap.has-pre input{padding-left:26px}
+.inp-wrap.has-post input{padding-right:28px}
+input[type="number"],input[type="text"],select{width:100%;min-width:0;padding:10px 11px;border:1px solid var(--line-2);border-radius:10px;background:#fff;color:var(--ink);font-size:15px;font-weight:700;outline:none;-webkit-appearance:none;appearance:none}
+input[type="text"]{font-weight:600}
+input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid #2563eb;outline-offset:2px}
+input[type="number"]::-webkit-outer-spin-button,input[type="number"]::-webkit-inner-spin-button{opacity:.35}
+.tooltip-line{display:flex;gap:7px;align-items:flex-start;font-size:12.5px;line-height:1.5;color:var(--ink-2);background:var(--amber-soft);border:1px solid #f6dfae;border-radius:10px;padding:8px 10px;margin:8px 0 0}
+.tooltip-line .ic{flex:none;font-weight:900;color:var(--amber-ink)}
+.equiv{font-size:12.5px;color:var(--ink-2);margin:7px 0 0;font-weight:700}
+.equiv b{color:var(--ink)}
+.divider{height:1px;background:var(--line);margin:16px 0}
+
+/* results */
+.result-card{position:sticky;top:66px}
+@media (max-width:880px){.result-card{position:static}}
+.res-table{display:flex;flex-direction:column;gap:1px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--line)}
+.res-row{display:flex;justify-content:space-between;gap:10px;align-items:baseline;background:#fff;padding:8px 11px;font-size:13.5px;min-width:0}
+.res-row span:first-child{color:var(--ink-2);min-width:0}
+.res-row span:last-child{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.res-row.muted{background:var(--surface-2)}
+.res-row.sub{background:#f1f5f9;font-weight:800}
+.res-row.big{background:var(--navy);color:#fff;padding:13px 11px;font-size:15px}
+.res-row.big span:first-child,.res-row.big span:last-child{color:#fff;font-weight:900}
+.res-row.dep{background:var(--amber-soft)}
+.res-row .tag{display:inline-block;font-size:10.5px;font-weight:800;padding:1px 6px;border-radius:999px;background:#e2e8f0;color:#334155;margin-left:6px;vertical-align:middle}
+.ratio-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:10px}
+.ratio{background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:9px 11px;min-width:0}
+.ratio small{display:block;font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.ratio b{font-size:19px;font-weight:900;font-variant-numeric:tabular-nums}
+.note-flag{font-size:12px;color:var(--amber-ink);font-weight:700;margin:8px 0 0}
+
+/* CTAs */
+.cta-primary{display:block;width:100%;border:0;border-radius:14px;background:var(--amber);color:#2b1d00;font-weight:900;font-size:16px;padding:15px 14px;cursor:pointer;text-align:center;margin-top:14px;line-height:1.25;box-shadow:0 6px 16px rgba(245,158,11,.28)}
+.cta-primary:hover{filter:brightness(.97)}
+.cta-sub{text-align:center;font-size:12px;color:var(--muted);margin:6px 0 0}
+.up-card{display:block;border:1px solid var(--line);border-radius:14px;padding:12px 13px;margin-top:12px;background:var(--surface-2);transition:border-color .15s}
+.up-card:hover{border-color:var(--line-2)}
+.up-card .up-k{font-size:10.5px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--amber-ink);margin:0 0 3px}
+.up-card h3{margin:0 0 5px;font-size:15.5px;line-height:1.3}
+.up-card p{margin:0 0 9px;font-size:12.5px;line-height:1.55;color:var(--ink-2)}
+.up-card .up-btn{display:inline-block;background:var(--navy);color:#fff;font-weight:800;font-size:13px;padding:9px 13px;border-radius:10px}
+.up-card.bundle .up-btn{background:#fff;color:var(--navy);border:1px solid var(--line-2)}
+.price-now{font-weight:900}
+.small-link{color:#1d4ed8;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+
+/* content sections */
+.section{margin-top:26px}
+.content-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.example-box{background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:11px 13px;font-size:13.5px;color:var(--ink-2);margin:10px 0 4px;line-height:1.65}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 4px}
+table{border-collapse:collapse;width:100%;min-width:440px;font-size:13.5px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--surface-2);font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+details.faq{border:1px solid var(--line);border-radius:12px;background:#fff;padding:0;margin-bottom:8px;overflow:hidden}
+details.faq summary{cursor:pointer;padding:13px 14px;font-weight:800;font-size:14.5px;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";font-size:20px;font-weight:900;color:var(--amber-ink);line-height:1;flex:none}
+details.faq[open] summary::after{content:"–"}
+details.faq .ans{padding:0 14px 13px;font-size:14px;color:var(--ink-2);line-height:1.65}
+details.faq .ans p{margin:0;font-size:14px}
+.disclaimer{background:#f8fafc;border:1px dashed var(--line-2);border-radius:12px;padding:11px 13px;font-size:12.5px;color:var(--ink-2);line-height:1.6;margin-top:16px}
+.disclaimer strong{color:var(--ink)}
+footer.site{background:var(--navy);color:#94a3b8;font-size:12.5px;padding:20px 0}
+footer.site .wrap{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;align-items:center}
+footer.site a{color:#e2e8f0;font-weight:700;margin-right:10px}
+footer.site p{color:#94a3b8;margin:0;font-size:12.5px}
+
+/* print-only estimate sheet */
+#print-sheet{display:none}
+@media print{
+  @page{size:auto;margin:14mm}
+  html,body{background:#fff !important}
+  body > *{display:none !important}
+  body > #print-sheet{display:block !important}
+  #print-sheet{color:#111;font-family:Arial,"Liberation Sans",Helvetica,sans-serif;font-size:11.5pt;line-height:1.45}
+  #print-sheet .ps-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;border-bottom:2px solid #111;padding-bottom:8px;margin-bottom:12px}
+  #print-sheet .ps-title{font-size:24pt;font-weight:900;letter-spacing:.04em;margin:0}
+  #print-sheet .ps-biz{font-size:11pt;font-weight:700;text-align:right;white-space:pre-line}
+  #print-sheet .ps-meta{display:grid;grid-template-columns:1fr 1fr;gap:4px 20px;margin-bottom:14px;font-size:11pt}
+  #print-sheet .ps-meta div span{display:block;font-size:8pt;text-transform:uppercase;letter-spacing:.08em;color:#555}
+  #print-sheet table{width:100%;border-collapse:collapse;font-size:10.5pt;min-width:0}
+  #print-sheet th{border-bottom:1.5px solid #111;text-align:left;padding:5px 4px;background:transparent;font-size:8.5pt;text-transform:uppercase;letter-spacing:.06em;color:#333}
+  #print-sheet td{border-bottom:1px solid #ccc;padding:6px 4px;vertical-align:top}
+  #print-sheet td.num,#print-sheet th.num{text-align:right;white-space:nowrap}
+  #print-sheet tr.total td{font-weight:900;font-size:12.5pt;border-top:2px solid #111;border-bottom:1.5px solid #111}
+  #print-sheet tr.dep td{font-weight:700;background:#f2f2f2}
+  #print-sheet .ps-notes{margin-top:16px;font-size:9pt;color:#333;white-space:pre-line}
+  #print-sheet .ps-foot{margin-top:22px;font-size:8pt;color:#666;border-top:1px solid #ccc;padding-top:6px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar" role="note" aria-label="Disclosure">
+  <div class="wrap">
+    <span class="dot" aria-hidden="true"></span>
+    <p><strong>LocalLift Studio Tools</strong> — free English tools for US &amp; UK contractors and homeowners. We also make the spreadsheet templates linked below; no sign-up, no email, no tracking scripts.</p>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="../" aria-label="LocalLift Studio Tools">
+      <span class="mark" aria-hidden="true">L</span>
+      <span class="name">LocalLift Studio<small>Free tools · practical spreadsheets</small></span>
+    </a>
+    <span class="spacer"></span>
+    <nav class="nav" aria-label="Site navigation">
+      <a class="hidem" href="../../guides/">Guides</a>
+      <a href="../">All tools</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Free tool · US &amp; UK · No sign-up</p>
+    <h1>Contractor Estimate Calculator: Handyman Hourly Rate &amp; Day Rate (US / UK)</h1>
+    <p>A free job estimate calculator for handymen, solo contractors and trade businesses. Enter a handyman hourly rate or a contractor day rate, add materials, travel, contingency, markup or margin, tax and deposit — and print a clean PDF estimate in one click.</p>
+    <div class="pills">
+      <span class="pill amber">Print-ready PDF estimate</span>
+      <span class="pill">USD $ / GBP £ toggle</span>
+      <span class="pill">Markup vs margin split</span>
+      <span class="pill">No email · no ads</span>
+      <span class="pill">Works on mobile</span>
+    </div>
+  </div>
+</section>
+
+<main>
+  <div class="wrap">
+    <div class="calc-grid">
+
+      <!-- ============ INPUTS ============ -->
+      <div>
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <p class="kicker">Job estimate calculator</p>
+              <h2 style="font-size:20px">Your job numbers</h2>
+            </div>
+            <div class="cur-toggle" role="group" aria-label="Currency toggle">
+              <button type="button" id="curUSD" data-cur="USD" aria-pressed="true">$ USD</button>
+              <button type="button" id="curGBP" data-cur="GBP" aria-pressed="false">£ GBP</button>
+              <p class="cur-note">Switches symbols and labels only (Sales tax ↔ VAT). Numbers are not converted.</p>
+            </div>
+          </div>
+
+          <!-- Job details for the printed estimate -->
+          <h3 style="margin-top:8px">1 · Estimate details <small style="font-weight:600;color:var(--muted);font-size:12px">(shown on the PDF)</small></h3>
+          <div class="field-grid">
+            <div class="full">
+              <label class="lbl" for="custName">Customer name <small>optional</small></label>
+              <input type="text" id="custName" autocomplete="off" placeholder="e.g. Sarah Miller">
+            </div>
+            <div>
+              <label class="lbl" for="bizName">Your business name <small>optional</small></label>
+              <input type="text" id="bizName" autocomplete="off" placeholder="e.g. Miller Home Repairs">
+            </div>
+            <div>
+              <label class="lbl" for="jobName">Job / project title <small>optional</small></label>
+              <input type="text" id="jobName" autocomplete="off" placeholder="e.g. Bathroom vanity and light">
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <!-- Labor -->
+          <h3 style="margin-top:0">2 · Labor</h3>
+          <div class="seg" role="group" aria-label="Labor mode">
+            <button type="button" id="modeHourly" aria-pressed="true">Hourly rate</button>
+            <button type="button" id="modeDay" aria-pressed="false">Day rate</button>
+          </div>
+
+          <div class="field-grid" style="margin-top:10px">
+            <div id="hourlyFields" style="display:contents">
+              <div>
+                <label class="lbl" for="hourlyRate"><span class="cur-label-rate">Hourly rate</span></label>
+                <div class="inp-wrap has-pre"><span class="pre cur-symbol">$</span><input type="number" id="hourlyRate" min="0" step="0.01" value="65" inputmode="decimal"></div>
+              </div>
+              <div>
+                <label class="lbl" for="hours">Hours on the job</label>
+                <div class="inp-wrap has-post"><input type="number" id="hours" min="0" step="0.25" value="6" inputmode="decimal"><span class="post">hrs</span></div>
+              </div>
+            </div>
+            <div id="dayFields" style="display:none;grid-column:1 / -1">
+              <div class="field-grid">
+                <div>
+                  <label class="lbl" for="dayRate">Day rate</label>
+                  <div class="inp-wrap has-pre"><span class="pre cur-symbol">$</span><input type="number" id="dayRate" min="0" step="0.01" value="520" inputmode="decimal"></div>
+                </div>
+                <div>
+                  <label class="lbl" for="days">Days on the job</label>
+                  <div class="inp-wrap has-post"><input type="number" id="days" min="0" step="0.5" value="1" inputmode="decimal"><span class="post">days</span></div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <label class="lbl" for="crewSize">Crew size <small>(people on site)</small></label>
+              <div class="inp-wrap has-post"><input type="number" id="crewSize" min="1" step="1" value="1" inputmode="numeric"><span class="post">ppl</span></div>
+            </div>
+          </div>
+          <p class="hint" id="laborHint">Labor = hourly rate × hours × crew size.</p>
+
+          <div class="divider"></div>
+
+          <!-- Materials & extras -->
+          <h3 style="margin-top:0">3 · Materials &amp; extras</h3>
+          <div class="field-grid">
+            <div>
+              <label class="lbl" for="materials">Materials cost</label>
+              <div class="inp-wrap has-pre"><span class="pre cur-symbol">$</span><input type="number" id="materials" min="0" step="0.01" value="120" inputmode="decimal"></div>
+            </div>
+            <div>
+              <label class="lbl" for="travel">Travel / call-out fee</label>
+              <div class="inp-wrap has-pre"><span class="pre cur-symbol">$</span><input type="number" id="travel" min="0" step="0.01" value="25" inputmode="decimal"></div>
+            </div>
+            <div>
+              <label class="lbl" for="minCharge">Minimum charge <small>(optional)</small></label>
+              <div class="inp-wrap has-pre"><span class="pre cur-symbol">$</span><input type="number" id="minCharge" min="0" step="0.01" value="150" inputmode="decimal"></div>
+            </div>
+            <div>
+              <label class="lbl" for="contingency">Contingency <small>(% of subtotal)</small></label>
+              <div class="inp-wrap has-post"><input type="number" id="contingency" min="0" max="100" step="0.5" value="10" inputmode="decimal"><span class="post">%</span></div>
+            </div>
+            <div>
+              <label class="lbl" for="deposit">Deposit <small>(% of grand total)</small></label>
+              <div class="inp-wrap has-post"><input type="number" id="deposit" min="0" max="100" step="1" value="30" inputmode="decimal"><span class="post">%</span></div>
+            </div>
+            <div>
+              <label class="lbl" for="tax"><span id="taxLabel">Sales tax</span> <small id="taxHint">(optional · US)</small></label>
+              <div class="inp-wrap has-post"><input type="number" id="tax" min="0" max="100" step="0.1" value="0" inputmode="decimal"><span class="post">%</span></div>
+            </div>
+          </div>
+          <p class="hint">Minimum charge lifts the labor + materials + travel subtotal to at least that amount. Contingency adds a buffer for surprises on site. Tax is applied to the price after markup / margin.</p>
+
+          <div class="divider"></div>
+
+          <!-- Markup vs margin -->
+          <h3 style="margin-top:0">4 · Markup vs margin</h3>
+          <div class="seg" role="group" aria-label="Pricing method">
+            <button type="button" id="pmMarkup" aria-pressed="true">Markup %</button>
+            <button type="button" id="pmMargin" aria-pressed="false">Margin %</button>
+          </div>
+          <div class="field-grid" style="margin-top:10px">
+            <div class="full">
+              <label class="lbl" for="pct"><span id="pctLabel">Markup</span> <small id="pctHint">(added on top of cost)</small></label>
+              <div class="inp-wrap has-post"><input type="number" id="pct" min="0" max="99" step="0.5" value="20" inputmode="decimal"><span class="post">%</span></div>
+            </div>
+          </div>
+          <div class="tooltip-line"><span class="ic" aria-hidden="true">i</span><span><strong>Markup</strong> is added on top of your cost. <strong>Margin</strong> is the share of the final price that is profit. 25% margin = 33.3% markup — mix them up and you lose money.</span></div>
+          <p class="equiv" id="equivLine">Equivalent margin: <b>16.7%</b></p>
+        </div>
+      </div>
+
+      <!-- ============ RESULTS ============ -->
+      <div>
+        <div class="card result-card" aria-live="polite">
+          <div class="card-head">
+            <div>
+              <p class="kicker">Live result</p>
+              <h2 style="font-size:20px">Your estimate</h2>
+            </div>
+            <span class="pill" style="background:var(--surface-2);color:var(--ink-2);border-color:var(--line)" id="curBadge">USD ($)</span>
+          </div>
+
+          <div class="res-table" role="group" aria-label="Estimate breakdown">
+            <div class="res-row"><span>Labor <small id="laborDesc" style="color:var(--muted)">(6 hrs × $65.00 × 1)</small></span><span id="rLabor">$390.00</span></div>
+            <div class="res-row"><span>Materials</span><span id="rMaterials">$120.00</span></div>
+            <div class="res-row"><span>Travel / call-out fee</span><span id="rTravel">$25.00</span></div>
+            <div class="res-row" id="minRow" style="display:none"><span>Minimum charge adjustment</span><span id="rMin">$0.00</span></div>
+            <div class="res-row sub"><span>Subtotal</span><span id="rSubtotal">$535.00</span></div>
+            <div class="res-row"><span>Contingency <small id="contDesc" style="color:var(--muted)">(10%)</small></span><span id="rCont">$53.50</span></div>
+            <div class="res-row"><span>Price before tax</span><span id="rSell">$706.20</span></div>
+            <div class="res-row"><span>Profit <span class="tag">price − cost</span></span><span id="rProfit">$117.70</span></div>
+            <div class="res-row muted"><span>Effective margin %</span><span id="rMargin">16.7%</span></div>
+            <div class="res-row muted"><span>Effective markup %</span><span id="rMarkup">20.0%</span></div>
+            <div class="res-row"><span><span id="taxLabel2">Sales tax</span> <small id="taxDesc" style="color:var(--muted)">(0%)</small></span><span id="rTax">$0.00</span></div>
+            <div class="res-row big"><span>Grand Total</span><span id="rTotal">$706.20</span></div>
+            <div class="res-row dep"><span>Deposit due <small id="depDesc" style="color:var(--amber-ink)">(30%)</small></span><span id="rDeposit">$211.86</span></div>
+            <div class="res-row"><span>Balance on completion</span><span id="rBalance">$494.34</span></div>
+          </div>
+
+          <div class="ratio-grid">
+            <div class="ratio"><small>Effective margin %</small><b id="rMargin2">16.7%</b></div>
+            <div class="ratio"><small>Effective markup %</small><b id="rMarkup2">20.0%</b></div>
+          </div>
+          <p class="note-flag" id="minFlag" style="display:none"></p>
+
+          <!-- CTA 1: Free PDF first -->
+          <button type="button" class="cta-primary" id="printBtn">Download Free Estimate Template (PDF)</button>
+          <p class="cta-sub">Opens the print dialog — choose “Save as PDF”. No email needed.</p>
+
+          <!-- CTA 2: Gumroad Solo Contractor Ops Dashboard -->
+          <a class="up-card" href="https://locallift8.gumroad.com/l/solo-contractor-ops-dashboard?utm_source=estimate_calculator&amp;utm_medium=tool&amp;utm_campaign=ops_dashboard" target="_blank" rel="noopener">
+            <p class="up-k">Recommended next step</p>
+            <h3>Track every job, invoice and profit in one dashboard — $12.99</h3>
+            <p>Solo Contractor Ops Dashboard — Excel + Google Sheets, 6 tabs, 1,319 formulas, printable invoice + 15 client scripts. One-time purchase (list $16.99 · launch pricing through Jan 1, 2027).</p>
+            <span class="up-btn">Get the Ops Dashboard · $12.99 →</span>
+          </a>
+
+          <!-- CTA 3: Bundle -->
+          <a class="up-card bundle" href="https://locallift8.gumroad.com/l/contractor-renovation-bundle?utm_source=estimate_calculator&amp;utm_medium=tool&amp;utm_campaign=bundle" target="_blank" rel="noopener">
+            <p class="up-k">Secondary · 2-sheet bundle</p>
+            <h3>Need the Home Renovation Budget too? Get the 2-Sheet Bundle — $19.99</h3>
+            <p>Solo Contractor Ops Dashboard + Home Renovation Budget &amp; Timeline Tracker. Launch pricing through Jan 1, 2027 (list $24.99).</p>
+            <span class="up-btn">Get the 2-Sheet Bundle · $19.99 →</span>
+          </a>
+
+          <p class="tiny" style="margin-top:12px">Estimate only, not tax, legal, or accounting advice.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ CONTENT ============ -->
+    <section class="section">
+      <div class="content-card">
+        <p class="kicker">How the math works</p>
+        <h2>Job Estimate Calculator: how each number is built</h2>
+        <ol>
+          <li><strong>Labor</strong> = hourly rate × hours × crew size, or day rate × days × crew size.</li>
+          <li><strong>Base cost</strong> = labor + materials + travel / call-out fee. If a minimum charge is set and the base is lower, the subtotal is raised to the minimum charge.</li>
+          <li><strong>Contingency</strong> = subtotal × contingency %. It becomes part of your cost so you do not eat surprises on site.</li>
+          <li><strong>Price before tax</strong> = cost (subtotal + contingency) × (1 + markup %) in Markup mode, or cost ÷ (1 − margin %) in Margin mode.</li>
+          <li><strong>Profit</strong> = price before tax − (subtotal + contingency). Effective margin % = profit ÷ price before tax. Effective markup % = profit ÷ (subtotal + contingency).</li>
+          <li><strong>Tax, Grand Total, Deposit, Balance</strong> = price before tax × sales tax / VAT %, added to the price; deposit = grand total × deposit %; balance = grand total − deposit.</li>
+        </ol>
+        <div class="example-box"><strong>Worked example (USD):</strong> $65/hr × 6 hrs × 1 crew = $390 labor + $120 materials + $25 travel = $535 subtotal. 10% contingency = $53.50 → cost $588.50. 20% markup → $706.20 price before tax. Profit $117.70 → effective margin 16.7%, effective markup 20%. With 30% deposit: $211.86 due now, $494.34 on completion.</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="content-card">
+        <p class="kicker">Handyman hourly rate</p>
+        <h2>Handyman Hourly Rate — how to set a rate that actually pays you</h2>
+        <p>Most solo trades pick an hourly rate by copying a local competitor. A better starting point is your own cost of doing business:</p>
+        <ol>
+          <li><strong>Target annual pay</strong> — what you need to take home before tax.</li>
+          <li><strong>Overhead</strong> — insurance, tools, vehicle, fuel, phone, software, accounting and the fees on every invoice.</li>
+          <li><strong>Billable hours</strong> — realistic hours you can sell in a year, not 40 × 52. Quotes, travel, shopping for materials and admin are unpaid.</li>
+          <li><strong>Divide</strong> (target pay + overhead) by billable hours, then add room for slow weeks, holiday and warranty work.</li>
+        </ol>
+        <div class="example-box"><strong>Example:</strong> you need $55,000 pay + $15,000 overhead = $70,000 per year. If you can sell 1,100 billable hours, your break-even handyman hourly rate is about $63.60/hr. Add a buffer for slow weeks, then test the final rate with the calculator above and check the effective margin on a full job.</div>
+        <p class="tiny" style="margin-top:8px">This is the same rate you enter in the calculator. There is no single “correct” rate — local demand, trade, location and what your market charges all matter.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="content-card">
+        <p class="kicker">Contractor day rate calculator (US / UK)</p>
+        <h2>Contractor Day Rate Calculator (US / UK)</h2>
+        <p>Many jobs are easier to quote by the day. A day rate is simply what one full working day of your time is worth — billable hours per day × your hourly rate, plus a small premium for the commitment of holding the day for one client.</p>
+        <ul>
+          <li><strong>US ($):</strong> enter your day rate and days, then add local sales tax if your state and county charge it on services and materials.</li>
+          <li><strong>UK (£):</strong> switch the toggle to GBP — the tax field becomes <strong>VAT</strong> (standard rate 20%). If you are not VAT-registered, leave it at 0.</li>
+          <li><strong>Crew:</strong> crew size multiplies the labor line, so a 2-person crew on a 2-day job is day rate × 2 days × 2 people.</li>
+        </ul>
+        <p>Switch between <strong>Hourly rate</strong> and <strong>Day rate</strong> at the top of the calculator — the rest of the estimate (materials, travel, minimum charge, contingency, markup or margin, tax, deposit) works the same way.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="content-card">
+        <p class="kicker">Markup vs margin</p>
+        <h2>Markup vs margin — the one line most estimates get wrong</h2>
+        <p>Both describe profit, but they are calculated from different numbers. Markup is measured against your <strong>cost</strong>. Margin is measured against your <strong>selling price</strong>.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>On a $1,000 cost</th><th class="num">Price</th><th class="num">Profit</th><th class="num">Effective margin</th><th class="num">Effective markup</th></tr></thead>
+            <tbody>
+              <tr><td>20% markup</td><td class="num">$1,200.00</td><td class="num">$200.00</td><td class="num">16.7%</td><td class="num">20.0%</td></tr>
+              <tr><td>20% margin</td><td class="num">$1,250.00</td><td class="num">$250.00</td><td class="num">20.0%</td><td class="num">25.0%</td></tr>
+              <tr><td>30% margin</td><td class="num">$1,428.57</td><td class="num">$428.57</td><td class="num">30.0%</td><td class="num">42.9%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:10px">Pick whichever you use in your own quotes — the calculator always shows <strong>both</strong> effective markup and effective margin on the real job, so you can see what you actually keep.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="content-card">
+        <p class="kicker">FAQ</p>
+        <h2>Frequently asked questions</h2>
+
+        <details class="faq" open>
+          <summary>How do I calculate a handyman hourly rate?</summary>
+          <div class="ans"><p>Add up what one billable hour really costs you — your target annual pay, insurance, tools, vehicle, phone and software — then divide by the billable hours you can actually sell in a year, and add room for slow weeks and unpaid admin time. This calculator starts from the hourly rate you enter and shows the profit, effective margin and effective markup on the whole job so you can see whether that rate is high enough.</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>What is the difference between markup and margin in a contractor estimate?</summary>
+          <div class="ans"><p>Markup is added on top of your cost. Margin is the share of the selling price that is profit. A 20% markup on a $1,000 cost gives a $1,200 price and a 16.7% margin; a 20% margin needs a $1,250 price, which is a 25% markup. This calculator shows both effective markup and effective margin so they are never mixed up.</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>How does a contractor day rate calculator work in the US and UK?</summary>
+          <div class="ans"><p>Choose Day rate mode, enter your day rate, the number of days and crew size. The calculator multiplies them for the labor total, then adds materials, travel fee, minimum charge, contingency, tax and your chosen markup or margin. Use the USD ($) or GBP (£) toggle to change the currency symbol and labels; in GBP mode the tax field is labelled VAT.</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>What deposit should a contractor ask for?</summary>
+          <div class="ans"><p>Deposits are commonly 10–50% of the total. Many solo contractors ask for 25–30% up front or the cost of materials before ordering. Enter your Deposit % and the calculator shows the deposit due and the balance on completion.</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>Does this job estimate calculator include sales tax or VAT?</summary>
+          <div class="ans"><p>Yes, optionally. Enter your sales tax % (US) or VAT % (UK) and it is applied to the price before tax. Sales tax rates depend on state, county and city; the UK standard VAT rate is 20%. Leave the field at 0 if tax does not apply.</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>Is this contractor estimate calculator free? Do I need an email?</summary>
+          <div class="ans"><p>It is free and needs no sign-up or email. Enter your job details and press Download Free Estimate Template (PDF) to print a clean estimate sheet or save it as a PDF. The optional Gumroad templates are paid one-time products and are not required to use the calculator.</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>Can I use this calculator for a crew and for hourly or day-rate jobs?</summary>
+          <div class="ans"><p>Yes. Choose Hourly rate or Day rate, enter the hours or days and the crew size. Labor is rate × quantity × crew; materials, travel, minimum charge, contingency, tax, deposit and balance are calculated from that starting point.</p></div>
+        </details>
+
+        <div class="disclaimer">
+          <strong>Estimate only, not tax, legal, or accounting advice.</strong> All figures are calculated from the numbers you type in and are for planning your own quotes. Sales tax, VAT and other rules differ by country, state, county and trade — confirm current rates and whether tax applies with your local tax authority or accountant. Product links go to our own Gumroad store; we do not receive affiliate commission on them.
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>© 2026 LocalLift Studio — free English tools &amp; one-time spreadsheets.</p>
+    <span><a href="../">All tools</a><a href="../../guides/">Guides</a><a href="https://www.youtube.com/@LocalLiftStudioHQ" target="_blank" rel="noopener">YouTube</a></span>
+  </div>
+</footer>
+
+<!-- ============ PRINT-ONLY ESTIMATE SHEET ============ -->
+<div id="print-sheet" aria-hidden="true">
+  <div class="ps-head">
+    <div>
+      <p class="ps-title">ESTIMATE</p>
+      <div style="font-size:10pt;color:#444" id="psDate"></div>
+    </div>
+    <div class="ps-biz" id="psBiz">Your Business Name</div>
+  </div>
+  <div class="ps-meta">
+    <div><span>Prepared for</span><b id="psCustomer">—</b></div>
+    <div><span>Job / project</span><b id="psJob">—</b></div>
+  </div>
+  <table>
+    <thead>
+      <tr><th>Description</th><th class="num">Amount</th></tr>
+    </thead>
+    <tbody>
+      <tr><td id="psLaborDesc">Labor</td><td class="num" id="psLabor">—</td></tr>
+      <tr><td>Materials</td><td class="num" id="psMaterials">—</td></tr>
+      <tr><td>Travel / call-out fee</td><td class="num" id="psTravel">—</td></tr>
+      <tr id="psMinRow" style="display:none"><td>Minimum charge adjustment</td><td class="num" id="psMin">—</td></tr>
+      <tr><td><b>Subtotal</b></td><td class="num" id="psSubtotal">—</td></tr>
+      <tr><td id="psContDesc">Contingency</td><td class="num" id="psCont">—</td></tr>
+      <tr><td>Subtotal before tax</td><td class="num" id="psSell">—</td></tr>
+      <tr><td id="psTaxDesc">Sales tax</td><td class="num" id="psTax">—</td></tr>
+      <tr class="total"><td>TOTAL</td><td class="num" id="psTotal">—</td></tr>
+      <tr class="dep"><td id="psDepDesc">Deposit due</td><td class="num" id="psDeposit">—</td></tr>
+      <tr><td>Balance on completion</td><td class="num" id="psBalance">—</td></tr>
+    </tbody>
+  </table>
+  <div class="ps-notes">Notes
+• Estimate valid for 30 days from the date above.
+• Final price may vary after on-site inspection or if the scope of work changes.
+• Estimate only — not tax, legal, or accounting advice.</div>
+  <div class="ps-foot">Prepared with the free LocalLift Studio Contractor Estimate Calculator · locallift80webstudio-lang.github.io/Home-diy-notes/tools/contractor-estimate-calculator/</div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var BASE_TITLE = document.title;
+  var cur = "USD";
+  var laborMode = "hourly";
+  var pricingMode = "markup";
+
+  var $ = function(id){ return document.getElementById(id); };
+  var fmt = function(n){
+    try{
+      return new Intl.NumberFormat(cur === "GBP" ? "en-GB" : "en-US",
+        {style:"currency", currency:cur, minimumFractionDigits:2, maximumFractionDigits:2}).format(n);
+    }catch(e){
+      return (cur === "GBP" ? "£" : "$") + n.toFixed(2);
+    }
+  };
+  var pct1 = function(n){ return (isFinite(n) ? n : 0).toFixed(1) + "%"; };
+  var num = function(id, fallback, min, max){
+    var v = parseFloat($(id).value);
+    if(!isFinite(v)) v = fallback;
+    if(typeof min === "number" && v < min) v = min;
+    if(typeof max === "number" && v > max) v = max;
+    return v;
+  };
+
+  function setCurrency(next){
+    cur = next;
+    $("curUSD").setAttribute("aria-pressed", next === "USD" ? "true" : "false");
+    $("curGBP").setAttribute("aria-pressed", next === "GBP" ? "true" : "false");
+    $("curBadge").textContent = next === "USD" ? "USD ($)" : "GBP (£)";
+    var syms = document.querySelectorAll(".cur-symbol");
+    for(var i=0;i<syms.length;i++) syms[i].textContent = next === "USD" ? "$" : "£";
+    $("taxLabel").textContent = next === "USD" ? "Sales tax" : "VAT";
+    $("taxLabel2").textContent = next === "USD" ? "Sales tax" : "VAT";
+    $("taxHint").textContent = next === "USD" ? "(optional · US)" : "(optional · UK 20%)";
+    $("tax").placeholder = next === "USD" ? "0" : "20";
+    calc();
+  }
+
+  function setLaborMode(next){
+    laborMode = next;
+    $("modeHourly").setAttribute("aria-pressed", next === "hourly" ? "true" : "false");
+    $("modeDay").setAttribute("aria-pressed", next === "day" ? "true" : "false");
+    $("hourlyFields").style.display = next === "hourly" ? "contents" : "none";
+    $("dayFields").style.display = next === "day" ? "block" : "none";
+    $("laborHint").textContent = next === "hourly"
+      ? "Labor = hourly rate × hours × crew size."
+      : "Labor = day rate × days × crew size.";
+    calc();
+  }
+
+  function setPricingMode(next){
+    pricingMode = next;
+    $("pmMarkup").setAttribute("aria-pressed", next === "markup" ? "true" : "false");
+    $("pmMargin").setAttribute("aria-pressed", next === "margin" ? "true" : "false");
+    $("pctLabel").textContent = next === "markup" ? "Markup" : "Margin";
+    $("pctHint").textContent = next === "markup" ? "(added on top of cost)" : "(share of final price that is profit)";
+    if(next === "margin"){
+      var curVal = parseFloat($("pct").value) || 0;
+      $("pct").max = "99";
+      if(curVal === 20) $("pct").value = "16.7";
+    }else{
+      var curVal2 = parseFloat($("pct").value) || 0;
+      if(curVal2 === 16.7) $("pct").value = "20";
+    }
+    calc();
+  }
+
+  function calc(){
+    var crew = Math.max(1, Math.round(num("crewSize", 1, 1)));
+    var labor, laborDesc;
+    if(laborMode === "hourly"){
+      var rate = num("hourlyRate", 0, 0);
+      var hrs = num("hours", 0, 0);
+      labor = rate * hrs * crew;
+      laborDesc = hrs + (hrs === 1 ? " hr" : " hrs") + " × " + fmt(rate) + " × " + crew;
+      $("psLaborDesc").textContent = "Labor — " + hrs + (hrs === 1 ? " hour" : " hours") + " × " + fmt(rate) + "/hr × " + crew + (crew === 1 ? " person" : " people");
+    }else{
+      var drate = num("dayRate", 0, 0);
+      var days = num("days", 0, 0);
+      labor = drate * days * crew;
+      laborDesc = days + (days === 1 ? " day" : " days") + " × " + fmt(drate) + " × " + crew;
+      $("psLaborDesc").textContent = "Labor — " + days + (days === 1 ? " day" : " days") + " × " + fmt(drate) + "/day × " + crew + (crew === 1 ? " person" : " people");
+    }
+    var materials = num("materials", 0, 0);
+    var travel = num("travel", 0, 0);
+    var minCharge = num("minCharge", 0, 0);
+    var contingencyPct = num("contingency", 0, 0, 100);
+    var depositPct = num("deposit", 0, 0, 100);
+    var taxPct = num("tax", 0, 0, 100);
+    var pct = num("pct", 0, 0, 99);
+    if(pricingMode === "margin" && pct >= 100) pct = 99;
+
+    var base = labor + materials + travel;
+    var subtotal = Math.max(base, minCharge);
+    var minAdj = subtotal - base;
+    var contingency = subtotal * contingencyPct / 100;
+    var cost = subtotal + contingency;
+    var sell, profit;
+    if(pricingMode === "markup"){
+      sell = cost * (1 + pct / 100);
+    }else{
+      sell = cost / (1 - pct / 100);
+    }
+    profit = sell - cost;
+    var effMarkup = cost > 0 ? (profit / cost * 100) : 0;
+    var effMargin = sell > 0 ? (profit / sell * 100) : 0;
+    var tax = sell * taxPct / 100;
+    var total = sell + tax;
+    var deposit = total * depositPct / 100;
+    var balance = total - deposit;
+
+    // results
+    $("laborDesc").textContent = "(" + laborDesc + ")";
+    $("rLabor").textContent = fmt(labor);
+    $("rMaterials").textContent = fmt(materials);
+    $("rTravel").textContent = fmt(travel);
+    if(minAdj > 0.005){
+      $("minRow").style.display = "flex";
+      $("rMin").textContent = "+" + fmt(minAdj);
+      $("minFlag").style.display = "block";
+      $("minFlag").textContent = "Minimum charge applied: the subtotal was raised by " + fmt(minAdj) + " to reach the " + fmt(minCharge) + " minimum.";
+    }else{
+      $("minRow").style.display = "none";
+      $("minFlag").style.display = "none";
+    }
+    $("rSubtotal").textContent = fmt(subtotal);
+    $("contDesc").textContent = "(" + contingencyPct + "%)";
+    $("rCont").textContent = fmt(contingency);
+    $("rSell").textContent = fmt(sell);
+    $("rProfit").textContent = fmt(profit);
+    $("rMargin").textContent = pct1(effMargin);
+    $("rMarkup").textContent = pct1(effMarkup);
+    $("rMargin2").textContent = pct1(effMargin);
+    $("rMarkup2").textContent = pct1(effMarkup);
+    $("taxDesc").textContent = "(" + taxPct + "%)";
+    $("rTax").textContent = fmt(tax);
+    $("rTotal").textContent = fmt(total);
+    $("depDesc").textContent = "(" + depositPct + "%)";
+    $("rDeposit").textContent = fmt(deposit);
+    $("rBalance").textContent = fmt(balance);
+
+    // equivalence line near the pricing input
+    if(pricingMode === "markup"){
+      $("equivLine").innerHTML = "Equivalent margin: <b>" + pct1(effMargin) + "</b> · Effective markup: <b>" + pct1(effMarkup) + "</b>";
+    }else{
+      $("equivLine").innerHTML = "Equivalent markup: <b>" + pct1(effMarkup) + "</b> · Effective margin: <b>" + pct1(effMargin) + "</b>";
+    }
+
+    // print sheet
+    var today = new Date();
+    try{
+      $("psDate").textContent = today.toLocaleDateString(cur === "GBP" ? "en-GB" : "en-US", {year:"numeric", month:"long", day:"numeric"});
+    }catch(e){ $("psDate").textContent = ""; }
+    var biz = $("bizName").value.trim();
+    $("psBiz").textContent = biz || "Your Business Name";
+    var cust = $("custName").value.trim();
+    $("psCustomer").textContent = cust || "—";
+    var job = $("jobName").value.trim();
+    $("psJob").textContent = job || "—";
+    $("psLabor").textContent = fmt(labor);
+    $("psMaterials").textContent = fmt(materials);
+    $("psTravel").textContent = fmt(travel);
+    if(minAdj > 0.005){
+      $("psMinRow").style.display = "table-row";
+      $("psMin").textContent = fmt(minAdj);
+    }else{
+      $("psMinRow").style.display = "none";
+    }
+    $("psSubtotal").textContent = fmt(subtotal);
+    $("psContDesc").textContent = "Contingency (" + contingencyPct + "%)";
+    $("psCont").textContent = fmt(contingency);
+    $("psSell").textContent = fmt(sell);
+    $("psTaxDesc").textContent = (cur === "USD" ? "Sales tax" : "VAT") + " (" + taxPct + "%)";
+    $("psTax").textContent = fmt(tax);
+    $("psTotal").textContent = fmt(total);
+    $("psDepDesc").textContent = "Deposit due (" + depositPct + "%)";
+    $("psDeposit").textContent = fmt(deposit);
+    $("psBalance").textContent = fmt(balance);
+  }
+
+  function bind(id, evt){
+    var el = $(id);
+    if(!el) return;
+    el.addEventListener(evt || "input", calc);
+  }
+
+  ["hourlyRate","hours","dayRate","days","crewSize","materials","travel","minCharge","contingency","deposit","tax","pct","custName","bizName","jobName"].forEach(function(id){ bind(id); });
+
+  $("curUSD").addEventListener("click", function(){ setCurrency("USD"); });
+  $("curGBP").addEventListener("click", function(){ setCurrency("GBP"); });
+  $("modeHourly").addEventListener("click", function(){ setLaborMode("hourly"); });
+  $("modeDay").addEventListener("click", function(){ setLaborMode("day"); });
+  $("pmMarkup").addEventListener("click", function(){ setPricingMode("markup"); });
+  $("pmMargin").addEventListener("click", function(){ setPricingMode("margin"); });
+
+  $("printBtn").addEventListener("click", function(){
+    var job = $("jobName").value.trim();
+    var cust = $("custName").value.trim();
+    var bits = [];
+    if(job) bits.push(job);
+    if(cust) bits.push(cust);
+    if(bits.length){
+      document.title = "Estimate - " + bits.join(" - ").replace(/[\\/:*?"<>|]+/g, "") + " | LocalLift Studio";
+    }else{
+      document.title = "Job Estimate | LocalLift Studio";
+    }
+    window.print();
+  });
+  window.addEventListener("afterprint", function(){ document.title = BASE_TITLE; });
+
+  // initial render
+  setCurrency("USD");
+  calc();
+})();
+</script>
+</body>
+</html>
