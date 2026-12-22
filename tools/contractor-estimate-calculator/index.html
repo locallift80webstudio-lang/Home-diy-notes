@@ -202,6 +202,20 @@ table{border-collapse:collapse;width:100%;min-width:440px;font-size:13.5px}
 th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{background:var(--surface-2);font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+/* markup vs margin comparison: stack into cards on narrow screens so the first column never collapses vertically */
+@media (max-width:600px){
+  .table-compare{display:block;min-width:0;width:100%}
+  .table-compare thead,.table-compare tbody{display:block}
+  .table-compare thead tr{display:block}
+  .table-compare thead th{display:block;background:transparent;border:0;padding:0 2px 8px;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .table-compare thead th:not(:first-child){display:none}
+  .table-compare tbody tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2);padding:11px 13px;margin-bottom:8px}
+  .table-compare tbody tr:last-child{margin-bottom:0}
+  .table-compare tbody td{display:block;padding:0;border:0;text-align:left;min-width:0}
+  .table-compare tbody td:first-child{grid-column:1/-1;font-weight:900;font-size:14.5px;color:var(--ink);padding-bottom:7px;border-bottom:1px solid var(--line)}
+  .table-compare tbody td[data-label]::before{content:attr(data-label);display:block;font-size:10.5px;line-height:1.35;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);white-space:normal;margin-bottom:1px}
+  .table-compare tbody td.num{text-align:left;font-weight:700;color:var(--ink)}
+}
 details.faq{border:1px solid var(--line);border-radius:12px;background:#fff;padding:0;margin-bottom:8px;overflow:hidden}
 details.faq summary{cursor:pointer;padding:13px 14px;font-weight:800;font-size:14.5px;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center}
 details.faq summary::-webkit-details-marker{display:none}
@@ -516,12 +530,12 @@ footer.site p{color:#94a3b8;margin:0;font-size:12.5px}
         <h2>Markup vs margin — the one line most estimates get wrong</h2>
         <p>Both describe profit, but they are calculated from different numbers. Markup is measured against your <strong>cost</strong>. Margin is measured against your <strong>selling price</strong>.</p>
         <div class="table-scroll">
-          <table>
+          <table class="table-compare">
             <thead><tr><th>On a $1,000 cost</th><th class="num">Price</th><th class="num">Profit</th><th class="num">Effective margin</th><th class="num">Effective markup</th></tr></thead>
             <tbody>
-              <tr><td>20% markup</td><td class="num">$1,200.00</td><td class="num">$200.00</td><td class="num">16.7%</td><td class="num">20.0%</td></tr>
-              <tr><td>20% margin</td><td class="num">$1,250.00</td><td class="num">$250.00</td><td class="num">20.0%</td><td class="num">25.0%</td></tr>
-              <tr><td>30% margin</td><td class="num">$1,428.57</td><td class="num">$428.57</td><td class="num">30.0%</td><td class="num">42.9%</td></tr>
+              <tr><td>20% markup</td><td class="num" data-label="Price">$1,200.00</td><td class="num" data-label="Profit">$200.00</td><td class="num" data-label="Effective margin">16.7%</td><td class="num" data-label="Effective markup">20.0%</td></tr>
+              <tr><td>20% margin</td><td class="num" data-label="Price">$1,250.00</td><td class="num" data-label="Profit">$250.00</td><td class="num" data-label="Effective margin">20.0%</td><td class="num" data-label="Effective markup">25.0%</td></tr>
+              <tr><td>30% margin</td><td class="num" data-label="Price">$1,428.57</td><td class="num" data-label="Profit">$428.57</td><td class="num" data-label="Effective margin">30.0%</td><td class="num" data-label="Effective markup">42.9%</td></tr>
             </tbody>
           </table>
         </div>
