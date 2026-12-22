@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>입주 하자 체크 + 집주인 통보문 자동 작성기 — 전세·월세 7개 공간 점검 | 홈DIY 노트</title>
+<meta name="description" content="전세·월세 입주·이사를 앞둔 세입자를 위한 무료 입주 하자 체크. 현관·거실·주방·욕실·침실·베란다·설비 7개 공간 42개 항목을 이상 없음 / 경미 / 수리·확인 필요로 기록하고, 발견한 하자만 골라 집주인·공인중개사에게 보낼 정중한 상태 기록·협조 요청 통보문을 자동으로 만듭니다. 원클릭 복사, 인쇄/PDF 저장, 입력 내용은 기기 브라우저에만 저장됩니다.">
+<meta name="theme-color" content="#0b2239">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://locallift80webstudio-lang.github.io/Home-diy-notes/tools/move-in-check/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="홈DIY 노트">
+<meta property="og:title" content="입주 하자 체크 + 집주인 통보문 자동 작성기 — 전세·월세 7개 공간 점검">
+<meta property="og:description" content="7개 공간 42개 항목을 확인하고, 발견한 하자만 골라 집주인·공인중개사에게 보낼 정중한 통보문을 자동으로 만드세요. 원클릭 복사 · 인쇄/PDF · 서버 저장 없음.">
+<meta property="og:url" content="https://locallift80webstudio-lang.github.io/Home-diy-notes/tools/move-in-check/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="입주 하자 체크 + 집주인 통보문 자동 작성기">
+<meta name="twitter:description" content="전세·월세 입주·이사 전 세입자용 무료 입주 하자 체크 — 7개 공간 42개 항목, 통보문 자동 작성, 인쇄/PDF.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b2239'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='15' font-weight='900' fill='%2359b8f0' font-family='Arial'%3E%EC%9E%85%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebApplication",
+      "name":"입주 하자 체크 + 집주인 통보문 자동 작성기",
+      "url":"https://locallift80webstudio-lang.github.io/Home-diy-notes/tools/move-in-check/",
+      "description":"전세·월세 입주·이사를 앞둔 세입자를 위한 무료 입주 하자 체크 도구. 7개 공간 42개 항목을 이상 없음·경미·수리·확인 필요로 기록하고, 발견한 하자만 골라 집주인·공인중개사에게 보낼 정중한 상태 기록·협조 요청 통보문을 자동으로 만듭니다. 입력 내용과 메모는 브라우저에만 저장됩니다.",
+      "applicationCategory":"LifestyleApplication",
+      "operatingSystem":"Any web browser",
+      "isAccessibleForFree":true,
+      "inLanguage":"ko-KR",
+      "offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},
+      "publisher":{"@type":"Organization","name":"홈DIY 노트"},
+      "featureList":[
+        "7개 공간 42개 항목 입주 하자 체크리스트 (현관·복도, 거실, 주방, 욕실, 침실/방, 베란다·다용도실, 보일러·전기·수도 설비)",
+        "항목별 상태 선택: 이상 없음 / 경미 / 수리·확인 필요",
+        "항목별 메모(위치·사진 파일명)와 사진 촬영 체크",
+        "진행률 바와 확인 완료·발견 하자 요약",
+        "발견 하자만 골라 집주인·공인중개사 통보문 자동 작성 + 원클릭 복사",
+        "인쇄 / PDF 저장용 입주 검수 기록표",
+        "입력 내용 localStorage 저장 (서버 전송 없음)"
+      ]
+    },
+    {
+      "@type":"BreadcrumbList",
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"도구","item":"https://locallift80webstudio-lang.github.io/Home-diy-notes/tools/"},
+        {"@type":"ListItem","position":2,"name":"입주 하자 체크 + 집주인 통보문 자동 작성기","item":"https://locallift80webstudio-lang.github.io/Home-diy-notes/tools/move-in-check/"}
+      ]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"입주 하자 체크는 언제 하나요?","acceptedAnswer":{"@type":"Answer","text":"입주일 전에 집을 볼 수 있으면 미리, 어렵다면 입주 직후 최대한 빨리 확인하는 것이 좋습니다. 발견한 하자는 사진과 함께 날짜·위치를 기록해 두면 나중에 상태를 확인할 때 도움이 됩니다. 계약 조건에 따른 입주 전 수리 범위는 계약서와 임대인·공인중개사에게 확인해 주세요."}},
+        {"@type":"Question","name":"발견한 하자는 집주인에게 어떻게 알리면 좋나요?","acceptedAnswer":{"@type":"Answer","text":"발견한 하자만 골라 날짜·위치·사진 파일명과 함께 정리해 문자·메시지·이메일 등 기록이 남는 방법으로 공유하는 것이 좋습니다. 이 도구의 통보문은 상태 기록과 협조 요청 톤으로 문안을 만들어 주며, 보내기 전에 계약서 내용과 함께 확인해 주세요."}},
+        {"@type":"Question","name":"이 통보문은 법적 효력이 있나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 이 도구는 일반 정보 및 입주 상태 기록용이며 법률 자문이 아닙니다. 통보문은 법적 판단이나 권리 주장을 위한 문서가 아니며, 실제 계약 조건·수선 범위는 임대차 계약서 및 전문가와 확인해 주세요."}},
+        {"@type":"Question","name":"입주 하자 사진은 어떻게 남겨 두나요?","acceptedAnswer":{"@type":"Answer","text":"각 항목의 ‘사진’ 체크와 메모 칸에 촬영 여부와 사진 파일명을 적어 두세요. 촬영 날짜가 드러나도록 시간 설정을 켜고, 하자 부위와 전체 모습을 함께 찍으면 확인할 때 유용합니다."}},
+        {"@type":"Question","name":"입력한 내용은 어디에 저장되나요?","acceptedAnswer":{"@type":"Answer","text":"모든 입력과 체크는 서버로 전송되지 않고 이 기기 브라우저(localStorage)에만 저장됩니다. 인쇄하거나 PDF로 저장해 따로 보관할 수 있습니다."}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#eef3f9; --surface:#fff; --surface-2:#f6f9fc; --ink:#0f1c2e; --ink-2:#33465c; --muted:#6b7c90;
+  --line:#dfe7f0; --line-2:#c3d0df; --navy:#0b2239; --navy-2:#123a5c; --blue:#1b6ca8; --blue-2:#2b8bd0;
+  --ice:#e8f3fc; --amber:#f59e0b; --amber-ink:#7a4a00; --amber-soft:#fff6e5; --amber-line:#f6dfae;
+  --green:#0e7a4b; --green-soft:#e7f7ef; --red:#b42318; --red-soft:#fef1f0; --red-line:#f6c4bd;
+  --radius:18px; --shadow:0 1px 2px rgba(15,28,46,.05),0 10px 24px rgba(15,28,46,.07);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:18px}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.6;font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere;word-break:keep-all}
+img,svg{max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+.wrap{width:100%;max-width:820px;margin:0 auto;padding:0 16px}
+h1,h2,h3{line-height:1.25;letter-spacing:-.02em;color:var(--ink);margin:0}
+h1{font-size:clamp(25px,6.4vw,36px);font-weight:900}
+h2{font-size:clamp(20px,4.6vw,26px);font-weight:900;margin-bottom:10px}
+h3{font-size:17px;font-weight:800;margin:18px 0 8px}
+p{margin:0 0 12px;color:var(--ink-2);font-size:15.5px;line-height:1.72}
+ul,ol{margin:0 0 12px;padding-left:20px;color:var(--ink-2);font-size:15px;line-height:1.7}
+li{margin-bottom:5px}
+strong{color:var(--ink)}
+small{font-size:12px;color:var(--muted)}
+
+.topbar{background:var(--navy);color:#cfe1f2;font-size:12.5px}
+.topbar .wrap{display:flex;gap:9px;align-items:center;padding:9px 16px;flex-wrap:wrap}
+.topbar .dot{width:7px;height:7px;border-radius:50%;background:#59b8f0;flex:none}
+.topbar p{margin:0;color:#cfe1f2;font-size:12.5px;line-height:1.45;flex:1 1 260px}
+.topbar strong{color:#fff}
+.masthead{background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.masthead .wrap{display:flex;align-items:center;gap:10px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:9px;min-width:0}
+.brand .mark{width:34px;height:34px;border-radius:10px;background:var(--navy);color:#8fd0f8;display:grid;place-items:center;font-weight:900;font-size:14px;flex:none}
+.brand .name{font-weight:900;font-size:15px;letter-spacing:-.02em;display:flex;flex-direction:column;line-height:1.2;white-space:nowrap}
+.brand .name small{font-weight:600;font-size:10.5px;color:var(--muted);margin-top:2px}
+.spacer{flex:1}
+.nav{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.nav a{font-size:12.5px;font-weight:800;padding:8px 10px;border-radius:999px;white-space:nowrap;color:var(--ink-2);background:var(--surface-2);border:1px solid var(--line)}
+.nav a:hover{background:#eaf1f8}
+@media (max-width:640px){.brand .name small{display:none}.nav a.hidem{display:none}}
+
+.hero{background:linear-gradient(140deg,#0b2239 0%,#15466f 100%);color:#fff;padding:28px 0 30px}
+.hero .eyebrow{margin:0 0 10px;font-size:11.5px;font-weight:900;letter-spacing:.1em;color:#8fd0f8}
+.hero h1{margin:0 0 10px;color:#fff}
+.hero p{color:#cfe1f2;font-size:15.5px;max-width:700px;margin-bottom:13px}
+.pills{display:flex;gap:7px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:800;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.1);color:#e6f2fc;border:1px solid rgba(255,255,255,.18);white-space:nowrap}
+.pill.ice{background:#8fd0f8;color:#08243c;border-color:#8fd0f8}
+
+main{padding:18px 0 36px}
+main section[id]{scroll-margin-top:74px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;margin-bottom:14px;min-width:0}
+.kicker{font-size:11px;font-weight:900;letter-spacing:.1em;color:var(--blue);margin:0 0 4px}
+.disclaimer-top{display:flex;gap:8px;align-items:flex-start;background:var(--amber-soft);border:1px solid var(--amber-line);border-radius:12px;padding:10px 12px;font-size:13px;line-height:1.55;color:var(--amber-ink);font-weight:700;margin:0 0 14px}
+.disclaimer-top .ic{flex:none;font-weight:900}
+.card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.card-head h2{margin:0}
+.hint-line{font-size:13px;color:var(--muted);line-height:1.62;margin:0 0 12px}
+.tiny{font-size:12px;color:var(--muted);line-height:1.55}
+
+/* info form */
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (max-width:560px){.form-grid{grid-template-columns:minmax(0,1fr)}}
+.field{min-width:0}
+.field label{display:block;font-size:12.5px;font-weight:800;color:var(--ink-2);margin-bottom:5px}
+.field label small{font-weight:600}
+.field input{width:100%;padding:11px 12px;border:1px solid var(--line-2);border-radius:11px;font-size:15px;font-weight:600;background:#fff;color:var(--ink);outline:none;-webkit-appearance:none;appearance:none}
+.field input:focus-visible,.seg-btn:focus-visible,.status-seg button:focus-visible,.btn-ghost:focus-visible,.btn-primary:focus-visible,.seg-btn:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.seg-row{display:flex;gap:6px}
+.seg-btn{flex:1 1 0;min-height:44px;border:1px solid var(--line-2);background:#fff;border-radius:11px;font-weight:800;font-size:14px;color:var(--ink-2);padding:8px 10px}
+.seg-btn[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy);box-shadow:0 4px 12px rgba(11,34,57,.2)}
+
+/* progress + summary */
+.progress-wrap{margin:2px 0 12px}
+.progress-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:7px}
+.progress-top .step{font-size:13.5px;font-weight:900;color:var(--blue)}
+.progress-top .pct{font-size:12.5px;font-weight:800;color:var(--muted)}
+.progress{height:10px;background:#e3edf7;border-radius:999px;overflow:hidden;margin-bottom:9px}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,#2b8bd0,#59b8f0);border-radius:999px;transition:width .25s ease}
+.sum-row{display:flex;gap:6px;flex-wrap:wrap}
+.sum-chip{display:inline-flex;align-items:baseline;gap:4px;font-size:12px;font-weight:800;padding:5px 10px;border-radius:999px;background:var(--surface-2);border:1px solid var(--line);color:var(--ink-2);white-space:nowrap}
+.sum-chip b{font-size:14px;font-variant-numeric:tabular-nums;color:var(--ink)}
+.sum-chip.minor{background:var(--amber-soft);border-color:var(--amber-line);color:var(--amber-ink)}
+.sum-chip.minor b{color:var(--amber-ink)}
+.sum-chip.fix{background:var(--red-soft);border-color:var(--red-line);color:var(--red)}
+.sum-chip.fix b{color:var(--red)}
+.status-legend{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:12px;color:var(--ink-2);margin:0 0 12px;font-weight:700}
+.status-legend small{color:var(--muted);font-weight:600}
+.status-legend .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
+.status-legend .dot.ok{background:var(--green)}
+.status-legend .dot.minor{background:#d98a00}
+.status-legend .dot.fix{background:var(--red)}
+
+/* spaces + items */
+.space-group{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+.space-group:first-child{border-top:0;padding-top:0;margin-top:0}
+.space-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.space-title{margin:0;font-size:16px;font-weight:900}
+.space-count{font-size:12px;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums}
+.space-items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media (max-width:700px){.space-items{grid-template-columns:minmax(0,1fr)}}
+.defect-item{border:1px solid var(--line);border-radius:12px;background:var(--surface-2);padding:10px 11px;min-width:0}
+.di-head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:7px}
+.di-title{font-size:13.5px;font-weight:800;line-height:1.4;color:var(--ink);min-width:0}
+.photo-chk{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:800;color:var(--ink-2);white-space:nowrap;cursor:pointer;flex:none;padding:2px 0}
+.photo-chk input{width:16px;height:16px;accent-color:var(--blue);margin:0}
+.status-seg{display:flex;gap:3px;background:#fff;border:1px solid var(--line-2);border-radius:10px;padding:3px;margin-bottom:7px}
+.status-seg button{flex:1 1 0;border:0;background:transparent;border-radius:7px;min-height:34px;font-size:12px;font-weight:800;color:var(--ink-2);padding:4px 3px;line-height:1.2;white-space:nowrap}
+.status-seg button:hover{background:#f1f7fd}
+.status-seg button[aria-pressed="true"][data-status="ok"]{background:var(--green);color:#fff}
+.status-seg button[aria-pressed="true"][data-status="minor"]{background:var(--amber);color:#3b2600}
+.status-seg button[aria-pressed="true"][data-status="fix"]{background:var(--red);color:#fff}
+.memo-inp{width:100%;padding:9px 10px;border:1px solid var(--line-2);border-radius:9px;background:#fff;color:var(--ink);font-size:13px;outline:none}
+.memo-inp::placeholder{color:#94a3b8;font-size:12px}
+.memo-inp:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+
+/* notice */
+.notice-text{width:100%;min-height:280px;padding:12px 13px;border:1px solid var(--line-2);border-radius:12px;background:var(--surface-2);font:inherit;font-size:13.5px;line-height:1.65;color:var(--ink);resize:vertical;outline:none}
+.notice-text:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+.btn-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.btn-primary{flex:1 1 200px;border:0;border-radius:13px;background:var(--blue);color:#fff;font-weight:900;font-size:15px;padding:14px;min-height:50px}
+.btn-primary:hover{filter:brightness(.96)}
+.btn-primary:disabled{background:#c8d5e3;color:#607489;cursor:default}
+.btn-ghost{flex:1 1 200px;border:1px solid var(--line-2);background:#fff;border-radius:13px;padding:12px 14px;font-weight:800;font-size:14px;color:var(--ink-2);min-height:48px}
+.btn-ghost:hover{background:var(--surface-2)}
+.btn-ghost:disabled{opacity:.55;cursor:default}
+.notice-foot{font-size:12px;color:var(--muted);line-height:1.62;margin:8px 0 0}
+
+/* supplies */
+.supply-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:10px 0}
+@media (max-width:560px){.supply-grid{grid-template-columns:minmax(0,1fr)}}
+.supply{border:1px solid var(--line-2);border-radius:13px;background:var(--surface-2);padding:12px 13px;min-width:0}
+.supply h3{margin:0 0 4px;font-size:15px}
+.supply p{font-size:13px;margin:0 0 8px;line-height:1.55}
+.supply-link{display:inline-block;font-size:12.5px;font-weight:800;color:var(--blue);text-decoration:underline;text-underline-offset:2px}
+.aff-note{display:flex;gap:8px;align-items:flex-start;background:var(--amber-soft);border:1px solid var(--amber-line);border-radius:11px;padding:9px 11px;font-size:12.5px;line-height:1.6;color:var(--amber-ink);font-weight:700;margin:8px 0 0}
+.aff-note .ic{flex:none;font-weight:900}
+
+/* pair link */
+.pair-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:8px}
+@media (max-width:560px){.pair-grid{grid-template-columns:minmax(0,1fr)}}
+.pair-now,.pair-link{border:1px solid var(--line-2);border-radius:13px;padding:12px 13px;background:var(--surface-2);display:block;min-width:0}
+.pair-link{background:var(--ice);border-color:#bfdcf2}
+.pair-link:hover{border-color:var(--blue-2)}
+.pair-grid b{display:block;font-size:14px;margin-bottom:3px;color:var(--ink);line-height:1.4}
+.pair-grid span{font-size:12.5px;color:var(--muted);font-weight:700;line-height:1.5}
+
+.pkg-list{margin:4px 0 12px;padding-left:20px;font-size:14px;color:var(--ink-2)}
+.pkg-list li{margin-bottom:3px}
+.pkg-cta{display:inline-flex;align-items:center;justify-content:center;min-height:46px;border:1px dashed var(--line-2);border-radius:12px;background:var(--surface-2);color:var(--muted);font-weight:800;font-size:13.5px;padding:10px 14px}
+
+/* faq + disclaimer + footer */
+details.faq{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:8px;overflow:hidden}
+details.faq summary{cursor:pointer;padding:12px 14px;font-weight:800;font-size:14px;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";font-size:19px;font-weight:900;color:var(--blue);line-height:1}
+details.faq[open] summary::after{content:"–"}
+details.faq .ans{padding:0 14px 12px;font-size:13.8px;color:var(--ink-2);line-height:1.68}
+details.faq .ans p{margin:0;font-size:13.8px}
+.disclaimer-bot{background:var(--amber-soft);border:1px solid var(--amber-line);border-radius:12px;padding:11px 13px;font-size:12.5px;line-height:1.62;color:var(--amber-ink);font-weight:700;margin-top:14px}
+footer.site{background:var(--navy);color:#9db6cd;font-size:12.5px;padding:20px 0}
+footer.site .wrap{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;align-items:center}
+footer.site a{color:#e2eef8;font-weight:700;margin-right:10px}
+footer.site p{color:#9db6cd;margin:0;font-size:12.5px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);background:var(--navy);color:#fff;font-size:13.5px;font-weight:700;padding:11px 16px;border-radius:999px;box-shadow:0 10px 24px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:60;max-width:calc(100vw - 32px);text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+[hidden]{display:none !important}
+
+/* print-only sheet */
+#print-sheet{display:none}
+@media print{
+  @page{size:A4;margin:11mm}
+  html,body{background:#fff !important}
+  body > *{display:none !important}
+  body > #print-sheet{display:block !important}
+  #print-sheet{color:#111;font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",Arial,sans-serif;font-size:9pt;line-height:1.4}
+  #print-sheet .ps-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;border-bottom:2px solid #111;padding-bottom:5px;margin-bottom:6px}
+  #print-sheet .ps-title{font-size:16pt;font-weight:900;letter-spacing:.02em;margin:0}
+  #print-sheet .ps-sub{font-size:8.4pt;color:#444}
+  #print-sheet .ps-meta{font-size:8.4pt;text-align:right;line-height:1.5}
+  #print-sheet .ps-summary{display:grid;grid-template-columns:repeat(4,1fr);gap:3px 10px;border:1px solid #999;border-radius:4px;padding:5px 8px;margin-bottom:7px}
+  #print-sheet .ps-summary div span{display:block;font-size:7pt;color:#555}
+  #print-sheet .ps-summary div b{font-size:11pt}
+  #print-sheet .ps-h2{font-size:10.5pt;font-weight:900;margin:6px 0 4px;padding-top:4px;border-top:2px solid #111}
+  #print-sheet .ps-legend{font-size:7.4pt;color:#555;margin:0 0 4px}
+  #print-sheet .ps-def{font-size:8.6pt;padding:2px 0;border-bottom:1px solid #ddd}
+  #print-sheet .ps-tag{display:inline-block;font-size:7pt;font-weight:900;padding:1px 5px;border-radius:4px;border:1px solid #333}
+  #print-sheet .ps-tag.minor{background:#fff3d6}
+  #print-sheet .ps-tag.fix{background:#fde4e1}
+  #print-sheet .ps-memo{font-size:7.8pt;color:#444}
+  #print-sheet .ps-empty{font-size:8.6pt;color:#444;margin:2px 0}
+  #print-sheet .ps-cols{column-count:2;column-gap:12px;font-size:7.8pt;line-height:1.42}
+  #print-sheet .ps-grp{break-inside:avoid;margin-bottom:5px}
+  #print-sheet .ps-grp-title{font-weight:900;font-size:8.4pt;border-bottom:1px solid #999;margin-bottom:2px}
+  #print-sheet .ps-it{display:flex;gap:3px;padding:0.5px 0}
+  #print-sheet .ps-mk{flex:none;width:9px;text-align:center;font-weight:900}
+  #print-sheet .ps-mk.ok{color:#0e7a4b}
+  #print-sheet .ps-mk.minor{color:#a86500}
+  #print-sheet .ps-mk.fix{color:#b42318}
+  #print-sheet .ps-mk.unset{color:#999}
+  #print-sheet .ps-it em{font-style:normal;color:#555;font-size:7pt}
+  #print-sheet .ps-foot{margin-top:6px;font-size:6.6pt;color:#555;border-top:1px solid #bbb;padding-top:3px;line-height:1.45}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar" role="note">
+  <div class="wrap">
+    <span class="dot" aria-hidden="true"></span>
+    <p><strong>홈DIY 노트 도구</strong> — 무료 · 로그인 없음 · 입력한 내용과 메모는 서버로 전송되지 않고 이 기기 브라우저에만 저장됩니다.</p>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="../" aria-label="홈DIY 노트 도구 전체">
+      <span class="mark" aria-hidden="true">홈</span>
+      <span class="name">홈DIY 노트<small>생활 도구 · 무료 셀프 체크</small></span>
+    </a>
+    <span class="spacer"></span>
+    <nav class="nav" aria-label="도구 이동">
+      <a class="hidem" href="../../">블로그</a>
+      <a href="../">전체 도구</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">무료 셀프 체크 · 7개 공간 · 약 5분</p>
+    <h1>입주 하자 체크 + 집주인 통보문 자동 작성기</h1>
+    <p>전세·월세 입주 전후로 7개 공간의 하자를 하나씩 확인하고, 발견한 하자만 골라 <strong style="color:#fff">집주인·공인중개사에게 보낼 정중한 상태 기록·협조 요청 문안</strong>을 바로 만들어 보세요. 인쇄하거나 PDF로 저장해 입주 기록으로 남길 수 있습니다.</p>
+    <div class="pills">
+      <span class="pill ice">전세·월세 입주·이사</span>
+      <span class="pill">7개 공간 · 42개 항목</span>
+      <span class="pill">통보문 자동 작성 · 원클릭 복사</span>
+      <span class="pill">인쇄 / PDF 저장</span>
+      <span class="pill">서버 저장 없음</span>
+    </div>
+  </div>
+</section>
+
+<main>
+  <div class="wrap">
+
+    <div class="disclaimer-top"><span class="ic" aria-hidden="true">!</span><span>일반 정보 및 입주 상태 기록용이며 법률 자문이 아닙니다. 실제 계약 조건·수선 범위는 임대차 계약서 및 전문가와 확인해 주세요.</span></div>
+
+    <!-- ===== STEP 1 · 기본 정보 ===== -->
+    <section class="card" aria-labelledby="infoTitle">
+      <p class="kicker">Step 1 · 기본 정보</p>
+      <h2 id="infoTitle" style="font-size:19px;margin-bottom:10px">통보문에 들어갈 정보</h2>
+      <div class="form-grid">
+        <div class="field">
+          <label for="moveInDate">입주일</label>
+          <input type="date" id="moveInDate">
+        </div>
+        <div class="field">
+          <label for="unitAddr">호수 / 주소 <small>(선택)</small></label>
+          <input type="text" id="unitAddr" placeholder="예: 101동 1203호" maxlength="60" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="senderName">보내는 사람</label>
+          <input type="text" id="senderName" placeholder="예: 김하늘 (세입자)" maxlength="40" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="receiverName">받는 사람 <small>(선택)</small></label>
+          <input type="text" id="receiverName" placeholder="성함 (모르면 비워 두세요)" maxlength="40" autocomplete="off">
+        </div>
+      </div>
+      <div class="field" style="margin-top:10px">
+        <label id="roleLabel">받는 분</label>
+        <div class="seg-row" role="group" aria-labelledby="roleLabel">
+          <button type="button" class="seg-btn" data-role="임대인" aria-pressed="true">임대인</button>
+          <button type="button" class="seg-btn" data-role="공인중개사" aria-pressed="false">공인중개사</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== STEP 2 · 하자 체크 ===== -->
+    <section class="card" aria-labelledby="chkTitle" id="chkSection">
+      <div class="card-head">
+        <div>
+          <p class="kicker">Step 2 · 7개 공간 하자 체크</p>
+          <h2 id="chkTitle">입주 하자 체크리스트</h2>
+        </div>
+        <button type="button" class="btn-ghost" id="resetBtn" style="flex:0 0 auto">전체 초기화</button>
+      </div>
+      <p class="hint-line">각 항목을 확인하고 <b>이상 없음 / 경미 / 수리·확인 필요</b> 중 하나를 골라 주세요. 메모에는 위치와 사진 파일명을 적어 두면 나중에 확인할 때 좋습니다. 체크와 메모는 이 브라우저에 자동 저장됩니다.</p>
+
+      <div class="progress-wrap">
+        <div class="progress-top">
+          <span class="step" id="progressLabel">확인 완료 0 / 42</span>
+          <span class="pct" id="progressPct">0%</span>
+        </div>
+        <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="42" aria-valuenow="0" aria-label="입주 하자 체크 진행률" id="progressBar"><i id="progressFill"></i></div>
+        <div class="sum-row">
+          <span class="sum-chip">발견 하자 <b id="sumDefects">0</b>건</span>
+          <span class="sum-chip minor">경미 <b id="sumMinor">0</b></span>
+          <span class="sum-chip fix">수리·확인 필요 <b id="sumFix">0</b></span>
+          <span class="sum-chip">📷 사진 <b id="sumPhotos">0</b></span>
+        </div>
+      </div>
+
+      <div class="status-legend">
+        <span><i class="dot ok" aria-hidden="true"></i>이상 없음</span>
+        <span><i class="dot minor" aria-hidden="true"></i>경미 <small>사용에 지장 없는 흠집·오염</small></span>
+        <span><i class="dot fix" aria-hidden="true"></i>수리·확인 필요 <small>누수·파손·작동 불량</small></span>
+      </div>
+
+      <div id="checklist"></div>
+    </section>
+
+    <!-- ===== STEP 3 · 통보문 ===== -->
+    <section class="card" aria-labelledby="noticeTitle" id="noticeSection">
+      <p class="kicker">Step 3 · 집주인·공인중개사 통보문</p>
+      <h2 id="noticeTitle">통보문 자동 작성기</h2>
+      <p class="hint-line" id="noticeHint">발견한 하자(경미 / 수리·확인 필요)를 체크하면 여기에 정중한 상태 기록·협조 요청 문안이 자동으로 만들어집니다.</p>
+      <textarea id="noticeText" class="notice-text" rows="14" readonly aria-label="자동 작성된 통보문" placeholder="발견한 하자(경미 / 수리·확인 필요)를 체크하면 여기에 통보문이 자동으로 만들어집니다."></textarea>
+      <div class="btn-row">
+        <button type="button" class="btn-primary" id="copyBtn" disabled>통보문 복사하기</button>
+        <button type="button" class="btn-ghost" id="printBtn">인쇄 / PDF 저장 — 입주 검수 기록표</button>
+      </div>
+      <p class="notice-foot">문안은 <b>입주 시점 상태 기록·협조 요청</b> 톤으로만 작성됩니다. 계약 조건에 따른 권리 주장이나 법적 판단은 계약서와 전문가를 통해 확인해 주세요. ‘인쇄 / PDF 저장’은 인쇄 대화상자를 엽니다 — PDF로 저장을 선택하세요.</p>
+    </section>
+
+    <!-- ===== 검수용품 안내 ===== -->
+    <section class="card" id="supplies" aria-labelledby="suppliesTitle">
+      <p class="kicker">검수용품 안내 · 실측·구매 전 확인</p>
+      <h2 id="suppliesTitle">점검할 때 있으면 좋은 4가지</h2>
+      <p>아래 4종은 입주 점검에 자주 쓰이는 도구입니다. 가격·재고·규격은 판매처에서 직접 실측·확인한 뒤 구매해 주세요. 이 페이지는 특정 상품을 보증하거나 구매를 권유하지 않습니다.</p>
+      <div class="supply-grid">
+        <div class="supply">
+          <h3>① 수평계</h3>
+          <p>창틀·문틀·바닥의 기울기와 들뜸을 확인할 때 씁니다.</p>
+          <a class="supply-link" href="../../deals/power-tools/">공구 최저가 픽 보기 →</a>
+        </div>
+        <div class="supply">
+          <h3>② 온습도계</h3>
+          <p>결로·곰팡이가 의심되는 벽과 창가의 습도를 기록할 때 씁니다.</p>
+          <a class="supply-link" href="../../deals/winter/">겨울용품 최저가 픽 보기 →</a>
+        </div>
+        <div class="supply">
+          <h3>③ 콘센트 테스터</h3>
+          <p>콘센트 접지·누전 여부를 간단히 확인할 때 씁니다.</p>
+          <a class="supply-link" href="../../deals/power-tools/">공구 최저가 픽 보기 →</a>
+        </div>
+        <div class="supply">
+          <h3>④ 틈새 실링</h3>
+          <p>창호·문틈의 찬바람과 벌레를 막을 때 씁니다.</p>
+          <a class="supply-link" href="../../deals/sash-seals/">샷시 바람막이·문풍지 20종 보기 →</a>
+        </div>
+      </div>
+      <div class="aff-note"><span class="ic" aria-hidden="true">ⓘ</span><span><b>제휴·중개 안내:</b> 링크는 홈DIY 노트의 내부 ‘최저가 픽’ 페이지로 이동합니다. 최저가 픽은 쿠팡 파트너스·알리 어필리에이트 등 제휴 링크를 포함하며 이에 따라 일정 수수료를 받을 수 있습니다. 정보 제공 중개이며 결제·배송·하자·분실 책임은 판매자에 있습니다. 이 페이지 자체에는 외부 제휴 링크가 없습니다.</span></div>
+    </section>
+
+    <!-- ===== 겨울 이사·입주 체크 2종 ===== -->
+    <section class="card" id="pair" aria-labelledby="pairTitle">
+      <p class="kicker">겨울 이사·입주 체크 2종</p>
+      <h2 id="pairTitle">한파 철 이사라면, 동파 체크도 함께</h2>
+      <p>이사·입주 시기는 한파와 겹치기 쉽습니다. 입주 전에 배관·계량기 동파 위험도 1분 셀프 체크로 함께 확인해 보세요.</p>
+      <div class="pair-grid">
+        <div class="pair-now">
+          <b>지금 보고 있는 도구</b>
+          <span>입주 하자 체크 + 집주인 통보문 자동 작성기</span>
+        </div>
+        <a class="pair-link" href="../freeze-check/">
+          <b>동파 위험 1분 셀프 체크 →</b>
+          <span>아파트 동파 위험 셀프 체크 (7문항) · 용인 기흥·수지 / 수원 광교·영통</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== 유료 패키지 안내 ===== -->
+    <section class="card" id="package" aria-labelledby="pkgTitle">
+      <p class="kicker">인쇄용 검수 패키지 · 준비 중</p>
+      <h2 id="pkgTitle">더 자세한 인쇄용 입주 검수 패키지 PDF</h2>
+      <p>방별 상세표, 사진 대지(촬영 위치 정리표), 상황별 통보문 5종, 퇴거 정산표·분쟁 예방 기록표를 묶은 인쇄용 PDF를 준비하고 있습니다. 얼리버드 <b>4,900~6,900원</b> 일회성 구매 예정이며, 구독 없음 · 이메일 수집 없음 · 외부 결제 연결 없음(현재 판매하지 않음)입니다.</p>
+      <ul class="pkg-list">
+        <li>방별 상세표 + 사진 대지</li>
+        <li>상황별 통보문 5종</li>
+        <li>퇴거 정산표 · 분쟁 예방 기록표</li>
+      </ul>
+      <span class="pkg-cta">패키지 준비 중 — 판매 전 안내 예정</span>
+      <p class="tiny" style="margin-top:8px">현재는 판매하지 않으며 결제·이메일 입력을 받지 않습니다.</p>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="card" aria-labelledby="faqTitle">
+      <p class="kicker">자주 묻는 질문</p>
+      <h2 id="faqTitle">입주 하자 체크, 이것만은 알아 두세요</h2>
+
+      <details class="faq" open>
+        <summary>입주 하자 체크는 언제 하나요?</summary>
+        <div class="ans"><p>입주일 전에 집을 볼 수 있으면 미리, 어렵다면 입주 직후 최대한 빨리 확인하는 것이 좋습니다. 발견한 하자는 사진과 함께 날짜·위치를 기록해 두면 나중에 상태를 확인할 때 도움이 됩니다. 계약 조건에 따른 입주 전 수리 범위는 계약서와 임대인·공인중개사에게 확인해 주세요.</p></div>
+      </details>
+      <details class="faq">
+        <summary>발견한 하자는 집주인에게 어떻게 알리면 좋나요?</summary>
+        <div class="ans"><p>발견한 하자만 골라 날짜·위치·사진 파일명과 함께 정리해 문자·메시지·이메일 등 기록이 남는 방법으로 공유하는 것이 좋습니다. 이 도구의 통보문은 상태 기록과 협조 요청 톤으로 문안을 만들어 주며, 보내기 전에 계약서 내용과 함께 확인해 주세요.</p></div>
+      </details>
+      <details class="faq">
+        <summary>이 통보문은 법적 효력이 있나요?</summary>
+        <div class="ans"><p>아니요. 이 도구는 일반 정보 및 입주 상태 기록용이며 법률 자문이 아닙니다. 통보문은 법적 판단이나 권리 주장을 위한 문서가 아니며, 실제 계약 조건·수선 범위는 임대차 계약서 및 전문가와 확인해 주세요.</p></div>
+      </details>
+      <details class="faq">
+        <summary>입주 하자 사진은 어떻게 남겨 두나요?</summary>
+        <div class="ans"><p>각 항목의 ‘사진’ 체크와 메모 칸에 촬영 여부와 사진 파일명을 적어 두세요. 촬영 날짜가 드러나도록 시간 설정을 켜고, 하자 부위와 전체 모습을 함께 찍으면 확인할 때 유용합니다.</p></div>
+      </details>
+      <details class="faq">
+        <summary>입력한 내용은 어디에 저장되나요?</summary>
+        <div class="ans"><p>모든 입력과 체크는 서버로 전송되지 않고 이 기기 브라우저(localStorage)에만 저장됩니다. 인쇄하거나 PDF로 저장해 따로 보관할 수 있습니다.</p></div>
+      </details>
+
+      <div class="disclaimer-bot" id="disclaimerBot">일반 정보 및 입주 상태 기록용이며 법률 자문이 아닙니다. 실제 계약 조건·수선 범위는 임대차 계약서 및 전문가와 확인해 주세요. 입력한 내용과 메모는 서버로 전송되지 않고 기기 브라우저에만 저장됩니다.</div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>© 2026 홈DIY 노트 — 직접 시공 기록과 생활 도구.</p>
+    <span><a href="../">전체 도구</a><a href="../../">블로그</a><a href="../../deals/">최저가 픽</a></span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ============ PRINT-ONLY SHEET ============ -->
+<div id="print-sheet" aria-hidden="true">
+  <div class="ps-head">
+    <div>
+      <p class="ps-title">입주 하자 검수 기록표</p>
+      <div class="ps-sub" id="psDate"></div>
+    </div>
+    <div class="ps-meta" id="psMeta"></div>
+  </div>
+  <div class="ps-summary">
+    <div><span>확인 완료</span><b id="psConfirmed">—</b></div>
+    <div><span>발견 하자</span><b id="psDefects">—</b></div>
+    <div><span>경미</span><b id="psMinor">—</b></div>
+    <div><span>수리·확인 필요</span><b id="psFix">—</b></div>
+  </div>
+  <div class="ps-h2">발견 하자 목록</div>
+  <div id="psDefectList"></div>
+  <div class="ps-h2">7개 공간 전체 점검 기록</div>
+  <p class="ps-legend">표기: ✓ 이상 없음 · △ 경미 · ✕ 수리·확인 필요 · □ 미확인</p>
+  <div class="ps-cols" id="psAllItems"></div>
+  <div class="ps-foot">
+    일반 정보 및 입주 상태 기록용이며 법률 자문이 아닙니다. 실제 계약 조건·수선 범위는 임대차 계약서 및 전문가와 확인해 주세요. 입력한 내용과 메모는 서버로 전송되지 않고 기기 브라우저에만 저장됩니다.<br>
+    홈DIY 노트 · 입주 하자 체크 + 집주인 통보문 자동 작성기 · locallift80webstudio-lang.github.io/Home-diy-notes/tools/move-in-check/
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var LS_KEY = "hdi_movein_check_v1";
+  var STATUS = { ok: "이상 없음", minor: "경미", fix: "수리·확인 필요" };
+
+  var SPACES = [
+    {id:"entry", num:"①", title:"현관·복도", items:[
+      {id:"entry-wall", name:"벽지·도배 (들뜸·오염·찢김)"},
+      {id:"entry-floor", name:"바닥·타일 (긁힘·들뜸·줄눈)"},
+      {id:"entry-door", name:"현관문·도어락 (잠김·소음·작동)"},
+      {id:"entry-frame", name:"문틀·손잡이·경첩 (틈새·흔들림)"},
+      {id:"entry-light", name:"현관 등·스위치·인터폰 (점등·작동)"},
+      {id:"entry-cond", name:"벽 모서리 결로·곰팡이·냄새"}
+    ]},
+    {id:"living", num:"②", title:"거실", items:[
+      {id:"living-wall", name:"벽지·도배 (들뜸·오염·찢김)"},
+      {id:"living-floor", name:"마루·장판·타일 (긁힘·들뜸·소음)"},
+      {id:"living-window", name:"창호·발코니 창 (틈새·파손·방충망)"},
+      {id:"living-cond", name:"창가 결로·곰팡이"},
+      {id:"living-outlet", name:"콘센트·스위치·조명 (작동)"},
+      {id:"living-fix", name:"못 자국·벽면 손상·환기구"}
+    ]},
+    {id:"kitchen", num:"③", title:"주방", items:[
+      {id:"kitchen-sink", name:"싱크대·수전 (누수·마감·냄새)"},
+      {id:"kitchen-drain", name:"배수구·하수구 (막힘·악취)"},
+      {id:"kitchen-cabinet", name:"상·하부장·서랍 (경첩·레일·문짝)"},
+      {id:"kitchen-stove", name:"가스레인지·인덕션·후드 (점화·배기)"},
+      {id:"kitchen-wall", name:"벽·타일·싱크대 뒤 곰팡이"},
+      {id:"kitchen-outlet", name:"콘센트 접지·누전 (테스터 확인)"}
+    ]},
+    {id:"bath", num:"④", title:"욕실", items:[
+      {id:"bath-door", name:"욕실문·문틀 (부식·틈새)"},
+      {id:"bath-floor", name:"바닥 타일·줄눈 (갈라짐·들뜸·미끄럼)"},
+      {id:"bath-drain", name:"배수구·트랩 (막힘·악취·역류)"},
+      {id:"bath-toilet", name:"변기·비데 (수압·누수·물내림)"},
+      {id:"bath-sink", name:"세면대·수전 (누수·코킹·마감)"},
+      {id:"bath-mold", name:"천장·벽·실리콘 곰팡이·결로"}
+    ]},
+    {id:"room", num:"⑤", title:"침실/방", items:[
+      {id:"room-wall", name:"벽지·도배 (들뜸·오염·찢김)"},
+      {id:"room-floor", name:"바닥 (긁힘·들뜸·소음)"},
+      {id:"room-window", name:"창호·방충망 (틈새·파손·여닫힘)"},
+      {id:"room-door", name:"방문·손잡이·경첩 (잠김·틈새)"},
+      {id:"room-outlet", name:"콘센트·스위치·등 (작동)"}
+    ]},
+    {id:"balcony", num:"⑥", title:"베란다·다용도실", items:[
+      {id:"bal-floor", name:"베란다 바닥·배수구 (물고임·막힘)"},
+      {id:"bal-window", name:"창틀·방충망·틈새 (결로·파손)"},
+      {id:"bal-laundry", name:"세탁기 급수·배수 호스 (누수·연결)"},
+      {id:"bal-boiler", name:"보일러실·배관·계량기 (누수·보온)"},
+      {id:"bal-seal", name:"창틀·문틈 실링 (찬바람·빗물)"},
+      {id:"bal-mold", name:"곰팡이·결로·방수 상태"}
+    ]},
+    {id:"sys", num:"⑦", title:"보일러·전기·수도 설비", items:[
+      {id:"sys-boiler", name:"보일러·온수 (작동·수압·온도)"},
+      {id:"sys-heat", name:"각방 난방·분배기 밸브 (작동·누수)"},
+      {id:"sys-power", name:"분전함·누전차단기 (시험 버튼·표시)"},
+      {id:"sys-water", name:"수도·계량기 (수압·누수·수질)"},
+      {id:"sys-gas", name:"가스 밸브·차단기 (작동·냄새)"},
+      {id:"sys-intercom", name:"인터폰·초인종·TV/인터넷 단자 (작동)"},
+      {id:"sys-drain", name:"하수구·배관 (악취·누수)"}
+    ]}
+  ];
+
+  var TOTAL_ITEMS = SPACES.reduce(function(n, sp){ return n + sp.items.length; }, 0);
+
+  var state = {
+    meta: { moveInDate: "", unitAddr: "", senderName: "", receiverName: "", receiverRole: "임대인" },
+    items: {}
+  };
+
+  var $ = function(id){ return document.getElementById(id); };
+  var escHtml = function(s){
+    return String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+  };
+  var toastTimer = null;
+  function toast(msg){
+    var t = $("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove("show"); }, 2800);
+  }
+
+  /* ---------- storage ---------- */
+  function save(){
+    try{ localStorage.setItem(LS_KEY, JSON.stringify(state)); }catch(e){}
+  }
+  function load(){
+    try{
+      var raw = localStorage.getItem(LS_KEY);
+      if(!raw) return false;
+      var o = JSON.parse(raw);
+      if(!o || typeof o !== "object") return false;
+      if(o.meta && typeof o.meta === "object"){
+        var m = o.meta;
+        state.meta.moveInDate = typeof m.moveInDate === "string" ? m.moveInDate : "";
+        state.meta.unitAddr = typeof m.unitAddr === "string" ? m.unitAddr : "";
+        state.meta.senderName = typeof m.senderName === "string" ? m.senderName : "";
+        state.meta.receiverName = typeof m.receiverName === "string" ? m.receiverName : "";
+        state.meta.receiverRole = m.receiverRole === "공인중개사" ? "공인중개사" : "임대인";
+      }
+      if(o.items && typeof o.items === "object"){
+        Object.keys(o.items).forEach(function(k){
+          var v = o.items[k];
+          if(!v || typeof v !== "object") return;
+          state.items[k] = {
+            status: (v.status === "ok" || v.status === "minor" || v.status === "fix") ? v.status : "",
+            memo: typeof v.memo === "string" ? v.memo.slice(0, 120) : "",
+            photo: !!v.photo
+          };
+        });
+      }
+      return true;
+    }catch(e){ return false; }
+  }
+
+  function getItem(id){
+    var o = state.items[id];
+    return o ? o : { status: "", memo: "", photo: false };
+  }
+  function setItem(id, patch){
+    var o = state.items[id];
+    if(!o){ o = state.items[id] = { status: "", memo: "", photo: false }; }
+    for(var k in patch){ if(Object.prototype.hasOwnProperty.call(patch, k)) o[k] = patch[k]; }
+  }
+
+  /* ---------- helpers ---------- */
+  function todayISO(){
+    var d = new Date();
+    return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  }
+  function fmtKrDate(iso){
+    if(!iso) return "";
+    var p = String(iso).split("-");
+    if(p.length !== 3) return iso;
+    return p[0] + "년 " + parseInt(p[1], 10) + "월 " + parseInt(p[2], 10) + "일";
+  }
+  function todayKr(){
+    var d = new Date();
+    return d.getFullYear() + "년 " + (d.getMonth() + 1) + "월 " + d.getDate() + "일";
+  }
+  function statusLabel(s){ return s === "minor" ? "경미" : (s === "fix" ? "수리·확인 필요" : (s === "ok" ? "이상 없음" : "미확인")); }
+
+  /* ---------- checklist render ---------- */
+  function renderChecklist(){
+    var html = "";
+    SPACES.forEach(function(sp){
+      html += '<div class="space-group" data-space="' + sp.id + '">'
+        + '<div class="space-head"><h3 class="space-title">' + sp.num + ' ' + sp.title + '</h3><span class="space-count" data-spcount="' + sp.id + '"></span></div>'
+        + '<div class="space-items">';
+      sp.items.forEach(function(it){
+        html += '<div class="defect-item" data-id="' + it.id + '">'
+          + '<div class="di-head"><span class="di-title">' + escHtml(it.name) + '</span>'
+          + '<label class="photo-chk"><input type="checkbox" data-photo> 📷 사진</label></div>'
+          + '<div class="status-seg" role="group" aria-label="' + escHtml(it.name) + ' 상태 선택">'
+          + '<button type="button" data-status="ok" aria-pressed="false">이상 없음</button>'
+          + '<button type="button" data-status="minor" aria-pressed="false">경미</button>'
+          + '<button type="button" data-status="fix" aria-pressed="false">수리·확인 필요</button>'
+          + '</div>'
+          + '<input type="text" class="memo-inp" data-memo maxlength="120" placeholder="위치·사진 파일명 메모 (예: 현관 왼쪽 벽지 들뜸, IMG_1042.jpg)">'
+          + '</div>';
+      });
+      html += '</div></div>';
+    });
+    $("checklist").innerHTML = html;
+  }
+  function syncChecklistUI(){
+    var items = document.querySelectorAll("#checklist .defect-item");
+    for(var i = 0; i < items.length; i++){
+      var el = items[i], id = el.getAttribute("data-id");
+      var s = getItem(id);
+      var btns = el.querySelectorAll("[data-status]");
+      for(var j = 0; j < btns.length; j++){
+        btns[j].setAttribute("aria-pressed", btns[j].getAttribute("data-status") === s.status ? "true" : "false");
+      }
+      el.querySelector("[data-memo]").value = s.memo || "";
+      el.querySelector("[data-photo]").checked = !!s.photo;
+    }
+  }
+
+  /* ---------- counts / summary ---------- */
+  function calcCounts(){
+    var confirmed = 0, minor = 0, fix = 0, photos = 0;
+    SPACES.forEach(function(sp){
+      sp.items.forEach(function(it){
+        var s = getItem(it.id);
+        if(s.status === "ok" || s.status === "minor" || s.status === "fix") confirmed++;
+        if(s.status === "minor") minor++;
+        if(s.status === "fix") fix++;
+        if(s.photo) photos++;
+      });
+    });
+    return { total: TOTAL_ITEMS, confirmed: confirmed, minor: minor, fix: fix, defects: minor + fix, photos: photos };
+  }
+
+  function collectDefects(){
+    var out = [];
+    SPACES.forEach(function(sp){
+      sp.items.forEach(function(it){
+        var s = getItem(it.id);
+        if(s.status === "minor" || s.status === "fix"){
+          out.push({ space: sp.num + " " + sp.title, name: it.name, status: s.status, memo: (s.memo || "").trim(), photo: !!s.photo });
+        }
+      });
+    });
+    return out;
+  }
+
+  function updateSummary(){
+    var c = calcCounts();
+    var pct = c.total ? Math.round(c.confirmed / c.total * 100) : 0;
+    $("progressLabel").textContent = "확인 완료 " + c.confirmed + " / " + c.total;
+    $("progressPct").textContent = pct + "%";
+    $("progressFill").style.width = pct + "%";
+    $("progressBar").setAttribute("aria-valuenow", String(c.confirmed));
+    $("sumDefects").textContent = String(c.defects);
+    $("sumMinor").textContent = String(c.minor);
+    $("sumFix").textContent = String(c.fix);
+    $("sumPhotos").textContent = String(c.photos);
+    SPACES.forEach(function(sp){
+      var cs = 0, cd = 0;
+      sp.items.forEach(function(it){
+        var s = getItem(it.id);
+        if(s.status) cs++;
+        if(s.status === "minor" || s.status === "fix") cd++;
+      });
+      var el = document.querySelector('[data-spcount="' + sp.id + '"]');
+      if(el) el.textContent = "확인 " + cs + "/" + sp.items.length + (cd ? " · 하자 " + cd : "");
+    });
+    updateNotice(c);
+  }
+
+  /* ---------- notice ---------- */
+  function buildNotice(defects){
+    var m = state.meta;
+    var addr = (m.unitAddr || "").trim();
+    var sender = (m.senderName || "").trim() || "세입자";
+    var recvName = (m.receiverName || "").trim();
+    var role = m.receiverRole === "공인중개사" ? "공인중개사" : "임대인";
+    var toLine = (recvName ? recvName + " " : "") + role + "님";
+    var dateKr = fmtKrDate(m.moveInDate);
+
+    var lines = [];
+    lines.push("[입주 하자 상태 기록 공유]" + (addr ? " " + addr + " 입주 점검 결과" : " 입주 점검 결과"));
+    lines.push("");
+    lines.push(toLine + ", 안녕하세요.");
+    lines.push((addr ? addr + "에" : "이번에") + " 입주하는 " + sender + "입니다.");
+    lines.push("");
+    lines.push((dateKr ? "입주일(" + dateKr + ")에" : "입주 전 점검에서") + " 실내 7개 공간의 상태를 확인했습니다. 확인 중 발견된 사항은 아래와 같습니다.");
+    lines.push("");
+    lines.push("■ 확인된 하자 (" + defects.length + "건)");
+    defects.forEach(function(d, i){
+      var tail = "";
+      if(d.memo) tail += " · 메모: " + d.memo;
+      if(d.photo) tail += " · 사진 촬영";
+      lines.push((i + 1) + ". " + d.space + " — " + d.name + ": " + statusLabel(d.status) + tail);
+    });
+    lines.push("");
+    lines.push("■ 요청 사항");
+    lines.push("- 위 내용은 입주 시점의 집 상태를 서로 확인하고 기록으로 남기기 위한 공유입니다.");
+    lines.push("- 수리·확인이 필요한 부분은 함께 확인할 수 있는 일정을 알려 주시거나, 가능한 범위에서 보수·조치해 주시면 감사하겠습니다.");
+    lines.push("- 확인이 끝나면 회신 주시면 감사하겠습니다.");
+    lines.push("");
+    lines.push("확인 후 회신 주시면 감사하겠습니다. 감사합니다.");
+    lines.push("");
+    lines.push("보내는 사람: " + sender);
+    lines.push("작성일: " + todayKr());
+    lines.push("");
+    lines.push("※ 본 내용은 입주 시점 상태 기록 공유용이며, 법적 판단이나 계약 조건의 변경을 의미하지 않습니다.");
+    return lines.join("\n");
+  }
+
+  function updateNotice(){
+    var defects = collectDefects();
+    var ta = $("noticeText");
+    if(!defects.length){
+      ta.value = "";
+      $("noticeHint").textContent = "발견한 하자(경미 / 수리·확인 필요)를 체크하면 여기에 정중한 상태 기록·협조 요청 문안이 자동으로 만들어집니다.";
+      $("copyBtn").disabled = true;
+    }else{
+      ta.value = buildNotice(defects);
+      $("noticeHint").textContent = "발견 하자 " + defects.length + "건이 통보문에 들어갑니다. 기본 정보와 문안을 확인한 뒤 복사해서 보내세요.";
+      $("copyBtn").disabled = false;
+    }
+    ta.style.height = "auto";
+    var h = ta.scrollHeight;
+    if(h > 0) ta.style.height = Math.min(Math.max(h + 4, 280), 680) + "px";
+  }
+
+  /* ---------- print sheet ---------- */
+  function buildPrint(){
+    var c = calcCounts();
+    var m = state.meta;
+    var addr = (m.unitAddr || "").trim();
+    var recvName = (m.receiverName || "").trim();
+    var role = m.receiverRole === "공인중개사" ? "공인중개사" : "임대인";
+    $("psDate").textContent = "입주일: " + (fmtKrDate(m.moveInDate) || "미입력") + " · 작성일: " + todayKr();
+    $("psMeta").innerHTML = "<b>" + escHtml(addr || "호수·주소 미입력") + "</b><br>보내는 사람: " + escHtml((m.senderName || "").trim() || "미입력") + "<br>받는 분: " + escHtml((recvName ? recvName + " " : "") + role);
+    $("psConfirmed").textContent = c.confirmed + " / " + c.total;
+    $("psDefects").textContent = c.defects + "건";
+    $("psMinor").textContent = c.minor + "건";
+    $("psFix").textContent = c.fix + "건";
+
+    var defects = collectDefects();
+    var dl = "";
+    if(!defects.length){
+      dl = '<p class="ps-empty">발견된 하자가 없습니다.</p>';
+    }else{
+      defects.forEach(function(d, i){
+        var cls = d.status === "minor" ? "minor" : "fix";
+        dl += '<div class="ps-def"><b>' + (i + 1) + '. ' + escHtml(d.space) + ' — ' + escHtml(d.name) + '</b> '
+          + '<span class="ps-tag ' + cls + '">' + statusLabel(d.status) + '</span>'
+          + (d.memo ? ' <span class="ps-memo">메모: ' + escHtml(d.memo) + '</span>' : '')
+          + (d.photo ? ' <span class="ps-memo">사진 촬영</span>' : '') + '</div>';
+      });
+    }
+    $("psDefectList").innerHTML = dl;
+
+    var ai = "";
+    SPACES.forEach(function(sp){
+      ai += '<div class="ps-grp"><div class="ps-grp-title">' + sp.num + ' ' + sp.title + '</div>';
+      sp.items.forEach(function(it){
+        var s = getItem(it.id);
+        var mark = s.status === "ok" ? "✓" : (s.status === "minor" ? "△" : (s.status === "fix" ? "✕" : "□"));
+        var memo = (s.memo || "").trim();
+        ai += '<div class="ps-it"><span class="ps-mk ' + (s.status || "unset") + '">' + mark + '</span><span>' + escHtml(it.name)
+          + (memo ? ' <em>(' + escHtml(memo) + ')</em>' : '')
+          + (s.photo ? ' <em>[사진]</em>' : '') + '</span></div>';
+      });
+      ai += '</div>';
+    });
+    $("psAllItems").innerHTML = ai;
+  }
+
+  /* ---------- copy ---------- */
+  function copyFallback(text){
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "-1000px";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try{ ok = document.execCommand("copy"); }catch(e){ ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function doCopy(){
+    var text = $("noticeText").value;
+    if(!text) return;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        toast("통보문을 복사했어요. 메시지나 메일에 붙여넣어 보내세요.");
+      }).catch(function(){
+        var ok = copyFallback(text);
+        toast(ok ? "통보문을 복사했어요. 메시지나 메일에 붙여넣어 보내세요." : "복사에 실패했어요. 본문을 길게 눌러 직접 복사해 주세요.");
+      });
+      return;
+    }
+    var ok2 = copyFallback(text);
+    toast(ok2 ? "통보문을 복사했어요. 메시지나 메일에 붙여넣어 보내세요." : "복사에 실패했어요. 본문을 길게 눌러 직접 복사해 주세요.");
+  }
+
+  /* ---------- role seg ---------- */
+  function syncRoleUI(){
+    var btns = document.querySelectorAll(".seg-btn[data-role]");
+    for(var i = 0; i < btns.length; i++){
+      btns[i].setAttribute("aria-pressed", btns[i].getAttribute("data-role") === state.meta.receiverRole ? "true" : "false");
+    }
+  }
+
+  /* ---------- events ---------- */
+  var metaFields = [["moveInDate","moveInDate"],["unitAddr","unitAddr"],["senderName","senderName"],["receiverName","receiverName"]];
+  metaFields.forEach(function(pair){
+    $(pair[0]).addEventListener("input", function(){
+      state.meta[pair[1]] = this.value;
+      save();
+      updateNotice();
+    });
+  });
+  var roleBtns = document.querySelectorAll(".seg-btn[data-role]");
+  for(var r = 0; r < roleBtns.length; r++){
+    roleBtns[r].addEventListener("click", function(){
+      state.meta.receiverRole = this.getAttribute("data-role") === "공인중개사" ? "공인중개사" : "임대인";
+      syncRoleUI();
+      save();
+      updateNotice();
+    });
+  }
+
+  $("checklist").addEventListener("click", function(e){
+    var btn = e.target.closest ? e.target.closest("[data-status]") : null;
+    if(!btn) return;
+    var card = btn.closest(".defect-item");
+    if(!card) return;
+    var id = card.getAttribute("data-id");
+    var want = btn.getAttribute("data-status");
+    var cur = getItem(id).status;
+    var next = cur === want ? "" : want;
+    setItem(id, { status: next });
+    var btns = card.querySelectorAll("[data-status]");
+    for(var i = 0; i < btns.length; i++) btns[i].setAttribute("aria-pressed", btns[i].getAttribute("data-status") === next ? "true" : "false");
+    save();
+    updateSummary();
+  });
+  $("checklist").addEventListener("input", function(e){
+    var el = e.target;
+    if(!el || el.getAttribute("data-memo") === null) return;
+    var card = el.closest(".defect-item");
+    if(!card) return;
+    setItem(card.getAttribute("data-id"), { memo: el.value });
+    save();
+    updateSummary();
+  });
+  $("checklist").addEventListener("change", function(e){
+    var el = e.target;
+    if(!el || el.getAttribute("data-photo") === null) return;
+    var card = el.closest(".defect-item");
+    if(!card) return;
+    setItem(card.getAttribute("data-id"), { photo: !!el.checked });
+    save();
+    updateSummary();
+  });
+
+  $("resetBtn").addEventListener("click", function(){
+    if(!window.confirm("체크한 상태·메모·사진 체크를 모두 초기화할까요? (기본 정보는 유지됩니다)")) return;
+    state.items = {};
+    save();
+    renderChecklist();
+    syncChecklistUI();
+    updateSummary();
+    toast("체크 내용을 초기화했어요.");
+  });
+
+  $("copyBtn").addEventListener("click", doCopy);
+
+  $("printBtn").addEventListener("click", function(){
+    buildPrint();
+    window.print();
+  });
+
+  /* ---------- init ---------- */
+  function init(){
+    var restored = load();
+    if(!restored){
+      state.meta.moveInDate = todayISO();
+    }
+    $("moveInDate").value = state.meta.moveInDate;
+    $("unitAddr").value = state.meta.unitAddr;
+    $("senderName").value = state.meta.senderName;
+    $("receiverName").value = state.meta.receiverName;
+    syncRoleUI();
+    renderChecklist();
+    syncChecklistUI();
+    updateSummary();
+  }
+  init();
+})();
+</script>
+</body>
+</html>
