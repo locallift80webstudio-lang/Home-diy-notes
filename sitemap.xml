@@ -8,15 +8,9 @@
   </url>
   <url>
     <loc>https://locallift80webstudio-lang.github.io/Home-diy-notes/deals/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://locallift80webstudio-lang.github.io/Home-diy-notes/deals/sash-seals/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://locallift80webstudio-lang.github.io/Home-diy-notes/deals/sash-seals-kr/</loc>
@@ -140,7 +134,7 @@
   </url>
   <url>
     <loc>https://locallift80webstudio-lang.github.io/Home-diy-notes/tools/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -183,6 +177,12 @@
   <url>
     <loc>https://locallift80webstudio-lang.github.io/Home-diy-notes/tools/boiler-error-check/</loc>
     <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://locallift80webstudio-lang.github.io/Home-diy-notes/tools/heating-bill-check/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
