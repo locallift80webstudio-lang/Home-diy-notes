@@ -197,10 +197,12 @@ main section[id]{scroll-margin-top:110px}
 .fact-list b{color:var(--ink);font-weight:900;margin-right:4px}
 .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0 10px}
 .rate-table{width:100%;border-collapse:collapse;font-size:12.5px;line-height:1.45;min-width:300px}
-.rate-table th,.rate-table td{border:1px solid var(--line);padding:7px 6px;text-align:center}
+.rate-table th,.rate-table td{border:1px solid var(--line);padding:7px 6px;text-align:center;word-break:keep-all;overflow-wrap:normal}
 .rate-table th{background:var(--navy);color:#fff;font-weight:800}
 .rate-table td:first-child{font-weight:800;color:var(--ink);text-align:left;padding-left:9px}
-.rate-table td b{color:var(--navy)}
+.rate-table td b{color:var(--navy);white-space:nowrap}
+.rate-table.dist{font-size:12px}
+.rate-table.dist th:last-child,.rate-table.dist td:last-child{font-size:11.5px;padding-left:3px;padding-right:3px}
 .rate-table tr:nth-child(even) td{background:var(--surface-2)}
 .warn-box{display:flex;gap:8px;align-items:flex-start;background:var(--amber-soft);border:1px solid var(--amber-line);border-radius:12px;padding:10px 12px;font-size:12.8px;line-height:1.62;color:var(--amber-ink);font-weight:700;margin:8px 0}
 .warn-box .ic{flex:none;font-weight:900}
@@ -733,7 +735,7 @@ footer.site p{color:#9db6cd;margin:0;font-size:12.5px}
       '<p class="hint-line">지역난방 세대는 도시가스 고지서에 취사용 사용량만 나와 개인 캐시백 대상에서 제외됩니다. 대신 아파트 관리비 고지서의 <b>난방비(열요금)</b>를 살펴보세요.</p>' +
       '<h4 style="margin-top:12px">참고 · 한국지역난방공사 주택용 열요금표</h4>' +
       '<p class="hint-line">2024-07-01부 요금표(2026년 7월 동결) · 금액은 부가세 별도</p>' +
-      '<div class="table-scroll"><table class="rate-table" aria-label="한국지역난방공사 주택용 열요금표">' +
+      '<div class="table-scroll"><table class="rate-table dist" aria-label="한국지역난방공사 주택용 열요금표">' +
         '<thead><tr><th scope="col">구분</th><th scope="col">단가</th><th scope="col">부가세 포함(약)</th></tr></thead>' +
         '<tbody>' +
           '<tr><td>기본요금 (계약면적)</td><td><b>52.40원/㎡</b></td><td>57.64원/㎡</td></tr>' +
