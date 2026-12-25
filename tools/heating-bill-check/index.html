@@ -520,6 +520,7 @@ footer.site p{color:#9db6cd;margin:0;font-size:12.5px}
     }
     $("typeInfoText").innerHTML = HEAT[t].info;
     $("usageRow").hidden = (t !== "individual");
+    if($("result") && !$("result").hidden) run(false);
   }
 
   /* ---------- option buttons ---------- */
@@ -770,7 +771,7 @@ footer.site p{color:#9db6cd;margin:0;font-size:12.5px}
   }
 
   /* ---------- run ---------- */
-  function run(){
+  function run(scroll){
     var d = diagnose(state);
 
     var v = $("verdict");
@@ -817,7 +818,9 @@ footer.site p{color:#9db6cd;margin:0;font-size:12.5px}
 
     $("result").hidden = false;
     $("cashback").hidden = false;
-    try{ $("result").scrollIntoView({behavior:"smooth", block:"start"}); }catch(e){}
+    if(scroll !== false){
+      try{ $("result").scrollIntoView({behavior:"smooth", block:"start"}); }catch(e){}
+    }
   }
 
   $("runBtn").addEventListener("click", run);
