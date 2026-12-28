@@ -6,7 +6,7 @@
     <description>직접 뜯어보고 직접 고친 집 이야기. 전기 배선, 스마트 스위치, 지그비, 각방 난방, 창호 자동화까지 실제로 해보고 사진과 비용을 그대로 남긴 기록입니다.</description>
     <language>ko</language>
     <copyright>© 2026 홈DIY 노트</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 20:15:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 28 Dec 2026 21:00:00 +0900</lastBuildDate>
     <generator>홈DIY 노트</generator>
     <atom:link href="https://locallift80webstudio-lang.github.io/Home-diy-notes/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -14,6 +14,15 @@
       <title>홈DIY 노트</title>
       <link>https://locallift80webstudio-lang.github.io/Home-diy-notes/</link>
     </image>
+    <item>
+      <title>싱크대 상부장 간접등, 스위치 배선 없이 무선으로 해결했습니다 💡</title>
+      <link>https://locallift80webstudio-lang.github.io/Home-diy-notes/posts/sink-indirect-light-rf-switch.html</link>
+      <guid isPermaLink="true">https://locallift80webstudio-lang.github.io/Home-diy-notes/posts/sink-indirect-light-rf-switch.html</guid>
+      <pubDate>Sun, 28 Dec 2026 21:00:00 +0900</pubDate>
+      <category>전기</category>
+      <category>스마트홈</category>
+      <description>인테리어에서 스위치를 새로 만들기 힘들다고 해서 상부장 아래 간접등 홈과 콘센트 한 회로만 미리 살려두고, 알리익스프레스 RF 433MHz 무선 스위치(수신 모듈 1개 + 무선 스위치 2개 옵션)로 T3 간접등을 켠 기록. Input L·N / Output L·N 결선과 차단기·극성 안전 안내를 사진 7장으로 정리했습니다.</description>
+    </item>
     <item>
       <title>실외기실 루버창 자동화 완성기 3탄 — 에어컨 켜면 저절로 열린다! 상·하 병렬 액추에이터 + 투명 하이박스 배선 + 몰딩 마감</title>
       <link>https://locallift80webstudio-lang.github.io/Home-diy-notes/posts/louver-window-automation-diy.html</link>
