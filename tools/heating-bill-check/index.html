@@ -231,6 +231,12 @@ main section[id]{scroll-margin-top:110px}
 .rel-link span{font-size:12.5px;color:var(--muted);font-weight:700;line-height:1.5}
 .aff-note{display:flex;gap:8px;align-items:flex-start;background:var(--amber-soft);border:1px solid var(--amber-line);border-radius:11px;padding:9px 11px;font-size:12.5px;line-height:1.6;color:var(--amber-ink);font-weight:700;margin:10px 0 0}
 .aff-note .ic{flex:none;font-weight:900}
+.fix-grid{display:grid;gap:8px;margin:8px 0 0}
+.fix-card{display:block;border:1.5px solid var(--line-2);border-radius:13px;padding:11px 12px;background:var(--surface-2);min-width:0;text-decoration:none}
+.fix-card:hover{border-color:var(--blue-2);background:#f5faff}
+.fix-card .fix-tag{display:inline-block;font-size:10.5px;font-weight:900;letter-spacing:.04em;color:#0c4c78;background:var(--ice);border:1px solid #bfdcf2;border-radius:999px;padding:2px 7px;margin-bottom:4px}
+.fix-card b{display:block;font-size:14.5px;font-weight:900;color:var(--ink);line-height:1.42;margin-bottom:2px}
+.fix-card .fix-desc{display:block;font-size:12.5px;color:var(--muted);font-weight:700;line-height:1.55}
 .ftc{font-size:11.5px;color:var(--muted);line-height:1.6;margin:8px 0 0}
 details.faq{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:8px;overflow:hidden}
 details.faq summary{cursor:pointer;padding:12px 14px;font-weight:800;font-size:14px;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center}
@@ -394,6 +400,26 @@ footer.site p{color:#9db6cd;margin:0;font-size:12.5px}
       <p class="sub-title">오늘 바로 바꿀 설정</p>
       <ul class="action-list" id="actionList"></ul>
 
+      <p class="sub-title">원인별 해결책 — 최저가 픽</p>
+      <div class="fix-grid">
+        <a class="fix-card" href="../../deals/sash-seals-kr/" rel="sponsored noopener">
+          <span class="fix-tag">외풍 · 창문 틈새</span>
+          <b>샷시 바람막이·문풍지 20종 보기 →</b>
+          <span class="fix-desc">창문·문 틈으로 찬바람이 들어올 때 — 용도·설치 위치별 한국 샷시 기준 20종 비교</span>
+        </a>
+        <a class="fix-card" href="../../deals/freeze/" rel="sponsored noopener">
+          <span class="fix-tag">동파 · 보온</span>
+          <b>동파 방지 5종 보기 →</b>
+          <span class="fix-desc">보온재·열선·계량기·수도꼭지 커버·보온테이프 — 다음 한파 대비용</span>
+        </a>
+        <a class="fix-card" href="../../deals/winter/" rel="sponsored noopener">
+          <span class="fix-tag">동파 · 방한</span>
+          <b>휴대용 방한용품 10종 보기 →</b>
+          <span class="fix-desc">핫팩·손난로·발열조끼 등 — 한파 대비 방한용품</span>
+        </a>
+      </div>
+      <div class="aff-note"><span class="ic" aria-hidden="true">ⓘ</span><span>이 페이지에는 제휴 마케팅 링크가 포함되어 있으며, 이에 따른 일정액의 수수료를 제공받을 수 있습니다. 연결된 ‘최저가 픽’ 페이지는 쿠팡 파트너스·알리 어필리에이트 등 제휴 링크를 포함하고, 그 페이지를 거쳐 구매하면 일정 수수료를 받을 수 있습니다(구매 가격은 동일). 최저가 픽은 정보 제공 중개이며 결제·배송·하자·분실 책임은 판매자에 있습니다.</span></div>
+
       <div class="disclaimer-bot">이 결과는 입력한 생활습관 답변을 바탕으로 한 참고용 점검이며, 실제 난방비의 원인을 단정하지 않습니다. 집 구조·단열·외기온도·난방 방식·요금제에 따라 실제 차이는 달라집니다.</div>
     </section>
 
@@ -417,16 +443,20 @@ footer.site p{color:#9db6cd;margin:0;font-size:12.5px}
           <b>아파트 동파 위험 셀프 체크 →</b>
           <span>한파 전 배관 동파 위험 7문항 · 용인 기흥·수지 / 수원 광교·영통</span>
         </a>
-        <a class="rel-link" href="../../deals/winter/">
+        <a class="rel-link" href="../../deals/sash-seals-kr/" rel="sponsored noopener">
+          <b>샷시 바람막이·문풍지 20종 보기 →</b>
+          <span>최저가 픽 · 창문·문 틈 외풍 막는 용도별 20종 (한국 샷시 기준)</span>
+        </a>
+        <a class="rel-link" href="../../deals/winter/" rel="sponsored noopener">
           <b>휴대용 방한용품 10종 보기 →</b>
           <span>최저가 픽 · 핫팩·손난로·발열조끼 등</span>
         </a>
-        <a class="rel-link" href="../../deals/freeze/">
+        <a class="rel-link" href="../../deals/freeze/" rel="sponsored noopener">
           <b>동파 방지 5종 보기 →</b>
           <span>최저가 픽 · 보온재·열선·계량기·수도꼭지 커버·보온테이프</span>
         </a>
       </div>
-      <div class="aff-note"><span class="ic" aria-hidden="true">ⓘ</span><span>‘최저가 픽’ 페이지는 쿠팡 파트너스·알리 어필리에이트 등 제휴 링크를 포함하며 이에 따라 일정 수수료를 받을 수 있습니다. 최저가 픽은 정보 제공 중개이며 결제·배송·하자·분실 책임은 판매자에 있습니다. 이 페이지 자체에는 외부 제휴 링크가 없습니다.</span></div>
+      <div class="aff-note"><span class="ic" aria-hidden="true">ⓘ</span><span>이 페이지에는 제휴 마케팅 링크가 포함되어 있으며, 이에 따른 일정액의 수수료를 제공받을 수 있습니다. 연결된 ‘최저가 픽’ 페이지는 쿠팡 파트너스·알리 어필리에이트 등 제휴 링크를 포함하고, 그 페이지를 거쳐 구매하면 일정 수수료를 받을 수 있습니다(구매 가격은 동일). 최저가 픽은 정보 제공 중개이며 결제·배송·하자·분실 책임은 판매자에 있습니다.</span></div>
     </section>
 
     <!-- ===== FAQ ===== -->
