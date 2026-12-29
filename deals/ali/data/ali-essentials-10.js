@@ -1,18 +1,19 @@
-/* 알리익스프레스 생활 필수템 10종 — /deals/ali/ 데이터 (2026-12-17)
+/* 알리익스프레스 생활 필수템 10종 — /deals/ali/ 데이터 (1~7·9~10번 2026-12-17 · 8번 2026-12-29)
  *
  * ■ 이 파일 하나만 고치면 화면이 바뀝니다.
  *   items[i].affiliateUrl ← 알리익스프레스 어필리에이트(s.click.aliexpress.com) 링크
  *   items[i].price / listPrice / rating / reviewCount / sold / summary ← 조회값 갱신
  *
- * ■ 가격은 2026-12-17 일반 회원가(myung0130 로그인, 신규회원 쿠폰·첫구매 특가 미적용),
- *   페이지 기본 선택 옵션 기준입니다. 옵션·쿠폰·시점에 따라 달라집니다.
+ * ■ 가격은 일반 회원가(myung0130 로그인, 신규회원 쿠폰·첫구매 특가 미적용),
+ *   페이지 기본 선택 옵션 기준입니다. 1~7·9~10번은 2026-12-17, 8번은 2026-12-29 조회값입니다.
+ *   옵션·쿠폰·시점에 따라 달라집니다.
  * ■ cat 값은 categories의 id 중 하나여야 필터에 잡힙니다.
  */
 window.ALI_ESSENTIALS = {
   site: {
     name: "알리익스프레스 생활 필수템 10종",
-    updated: "2026-12-17",
-    priceBasis: "일반 회원가 · 기본 선택 옵션 기준 (2026-12-17 조회)",
+    updated: "2026-12-29",
+    priceBasis: "일반 회원가 · 기본 선택 옵션 기준 (1~7·9~10번 2026-12-17 · 8번 2026-12-29 조회)",
     shipping: "₩10,000 이상 주문 시 무료배송 (합배송)",
     disclosure: "이 포스팅은 알리익스프레스 어필리에이트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
@@ -177,23 +178,22 @@ window.ALI_ESSENTIALS = {
       no: 8,
       id: "oil-spray-dispenser",
       cat: "kitchen",
-      title: "올리브 오일 스프레이 디스펜서",
-      sub: "2세트 기준 · 세트당 950원 · 붓 포함",
-      badge: "2세트 · Choice 특가",
-      summary: "기존 URL(1005004871687387)이 삭제(404)라 교체. 2세트 기준가로 세트당 950원. 에어프라이어·베이킹용 미세 분사.",
-      productName: "200/300/500ml 오일 스프레이 병 올리브 오일 스프레이어(붓 포함)",
-      price: 1901,
-      listPrice: 3961,
+      title: "2-in-1 다크 글라스 오일 스프레이어 500ml",
+      sub: "Color: Black A · 500ml · Choice",
+      badge: "Choice",
+      summary: "2026-12-29 재확인: 판매 페이지 상품이 '2-in-1 Dark Glass Oil Sprayer'로 바뀜(12/17의 붓 포함 2세트 상품과 다른 상품). 500ml 유리 단품 · 붓 미포함 · 빠르게 누르면 미세 미스트 / 천천히 누르면 굵은 스트림 · Black A 재고 2개(Yellow도 ₩4,260) · 3개입 Black-3PCS ₩10,300(개당 ₩3,433) · 판매처 Miss Wendy Toy Box Store · KC 미표시 · ₩10,000 이상 무료배송 · 리뷰 1,130·판매 5,000+는 유사상품 합산(이 판매처 리뷰 60건·판매 463건)",
+      productName: "2-in-1 Dark Glass Oil Sprayer 500ml",
+      price: 4260,
+      listPrice: 8518,
       rating: 4.9,
-      reviewCount: 21268,
-      sold: "100,000+",
+      reviewCount: 1130,
+      sold: "5,000+ (유사상품 합산, 이 판매처 463건)",
       shipping: "₩10,000 이상 주문 시 무료배송",
-      checkedAt: "2026-12-17",
-      img: "img/08-oil-spray-dispenser.png",
-      alt: "올리브 오일을 담은 유리 스프레이 병과 붓 일러스트",
+      checkedAt: "2026-12-29",
+      img: "img/08-oil-spray-dispenser.jpg",
+      alt: "검은 캡이 달린 짙은 유리 오일 스프레이어로 그릴 위에 미세 미스트를 뿌리고 샐러드에 오일을 붓는 모습 — 알리 판매처 갤러리 실사진",
       affiliateUrl: "https://s.click.aliexpress.com/e/_c3Nrgmfr",
-      productUrl: "https://ko.aliexpress.com/item/1005009916222566.html",
-      unitPrice: 950
+      productUrl: "https://ko.aliexpress.com/item/1005009916222566.html"
     },
     {
       no: 9,
