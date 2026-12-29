@@ -128,6 +128,13 @@ a{color:inherit;text-decoration:none}
 footer{padding:22px 0 44px;color:var(--muted);font-size:12.5px}
 footer .wrap{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;align-items:center}
 footer a{font-weight:700;color:var(--ink-2);text-decoration:underline;text-underline-offset:3px}
+
+/* cross-series strip (English global pages only) */
+.series{background:#fff;border-bottom:1px solid var(--line);font-size:13px}
+.series .wrap{display:flex;gap:8px;align-items:center;padding-top:7px;padding-bottom:7px;flex-wrap:wrap}
+.series b{font-size:11px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase;font-weight:900}
+.series a{font-weight:800;color:var(--ink-2);background:var(--surface-2);border:1px solid var(--line);padding:4px 11px;border-radius:999px}
+.series a.cur{background:var(--navy);color:#fff;border-color:var(--navy)}
 </style>
 </head>
 <body>
@@ -149,6 +156,15 @@ footer a{font-weight:700;color:var(--ink-2);text-decoration:underline;text-under
     <span><b>USD general prices</b> shown on aliexpress.us with delivery to the <b>United States</b> (no new-user / welcome-deal prices). Most picks are <b>“Free shipping over $10.00”</b> — check your cart total. Delivery dates are what each listing showed on <b>Dec 21, 2026</b>.</span>
   </div>
 </div>
+
+<nav class="series" aria-label="LocalLift Global series">
+  <div class="wrap">
+    <b>LocalLift Global series</b>
+    <a href="/Home-diy-notes/deals/global-car/">Cars</a>
+    <a class="cur" href="/Home-diy-notes/deals/global-camping/">Camping</a>
+    <a href="/Home-diy-notes/deals/global-smarthome/">Smart Home &amp; Tools</a>
+  </div>
+</nav>
 
 <div class="sticky-zone">
   <header class="masthead">
@@ -454,7 +470,7 @@ footer a{font-weight:700;color:var(--ink-2);text-decoration:underline;text-under
 <footer>
   <div class="wrap">
     <span>© 2026 LocalLift Studio — Global camping finds (English edition). Affiliate guide; not the seller.</span>
-    <span><a href="#legal">How we checked</a> · <a href="https://www.youtube.com/@LocalLiftStudioHQ" target="_blank" rel="noopener">YouTube @LocalLiftStudioHQ</a></span>
+    <span><a href="#legal">How we checked</a> · <a href="https://www.youtube.com/@LocalLiftStudioHQ" target="_blank" rel="noopener">YouTube @LocalLiftStudioHQ</a> · <a href="/Home-diy-notes/deals/global-car/">Global Cars</a> · <a href="/Home-diy-notes/deals/global-smarthome/">Global Smart Home &amp; Tools</a></span>
   </div>
 </footer>
 
