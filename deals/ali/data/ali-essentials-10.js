@@ -1,19 +1,19 @@
-/* 알리익스프레스 생활 필수템 10종 — /deals/ali/ 데이터 (1~7·9~10번 2026-12-17 · 8번 2026-12-29)
+/* 알리익스프레스 생활 필수템 10종 — /deals/ali/ 데이터 (1~2·4~7·9~10번 2026-12-17 · 3번 2026-12-30 · 8번 2026-12-29)
  *
  * ■ 이 파일 하나만 고치면 화면이 바뀝니다.
  *   items[i].affiliateUrl ← 알리익스프레스 어필리에이트(s.click.aliexpress.com) 링크
  *   items[i].price / listPrice / rating / reviewCount / sold / summary ← 조회값 갱신
  *
  * ■ 가격은 일반 회원가(myung0130 로그인, 신규회원 쿠폰·첫구매 특가 미적용),
- *   페이지 기본 선택 옵션 기준입니다. 1~7·9~10번은 2026-12-17, 8번은 2026-12-29 조회값입니다.
+ *   페이지 기본 선택 옵션 기준입니다. 1~2·4~7·9~10번은 2026-12-17, 3번은 2026-12-30, 8번은 2026-12-29 조회값입니다.
  *   옵션·쿠폰·시점에 따라 달라집니다.
  * ■ cat 값은 categories의 id 중 하나여야 필터에 잡힙니다.
  */
 window.ALI_ESSENTIALS = {
   site: {
     name: "알리익스프레스 생활 필수템 10종",
-    updated: "2026-12-29",
-    priceBasis: "일반 회원가 · 기본 선택 옵션 기준 (1~7·9~10번 2026-12-17 · 8번 2026-12-29 조회)",
+    updated: "2026-12-30",
+    priceBasis: "일반 회원가 · 기본 선택 옵션 기준 (1~2·4~7·9~10번 2026-12-17 · 3번 2026-12-30 · 8번 2026-12-29 조회)",
     shipping: "₩10,000 이상 주문 시 무료배송 (합배송)",
     disclosure: "이 포스팅은 알리익스프레스 어필리에이트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
@@ -73,22 +73,22 @@ window.ALI_ESSENTIALS = {
       id: "toothbrush-holder-2pcs",
       cat: "bath",
       title: "접착식 전동칫솔 거치대 2개",
-      sub: "2개입 기준 · 개당 1,620원 · Choice 한정특가",
-      badge: "2개입 · Choice 특가",
-      summary: "2PCS(2개입) 기준 가격. 먼저 검토한 1005010599798749(2/3/4PCS)는 SiteStripe에 '제휴 프로그램 대상 아님'으로 떠 s.click 링크 발급이 불가해 제휴 가능한 이 상품으로 교체. 재고 9개.",
+      sub: "2개입 · 개당 1,630원 · Choice",
+      badge: "Choice",
+      summary: "기본옵션 2PCS Gray(2개입) 기준 가격. 옵션 8종 중 4pcs-Gray는 품절이고 3pcs-Brown은 개당 ₩1,567. 살균(UV) 기능 표기 없음(판매 이미지의 보라색 불빛 그래픽과 별개로 상품 정보·설명에 UV 표기 없음). 뒷면 강력 양면테이프 접착(무타공). 해외직구 · KC 인증 미확인 · 국내 A/S 없음. 리뷰·판매량은 판매 페이지 표시값(유사상품 합산 문구 없음).",
       productName: "2PCS 칫솔 홀더 플립탑 벽걸이형 칫솔 랙 방진 칫솔 보관함",
-      price: 3240,
-      listPrice: 6783,
+      price: 3260,
+      listPrice: 6792,
       rating: 4.9,
-      reviewCount: 2468,
+      reviewCount: 2251,
       sold: "10,000+",
       shipping: "₩10,000 이상 주문 시 무료배송",
-      checkedAt: "2026-12-17",
-      img: "img/03-toothbrush-holder-2pcs.png",
-      alt: "흰색 벽걸이 전동칫솔 거치대 2개가 나란히 놓인 일러스트",
+      checkedAt: "2026-12-30",
+      img: "img/03-toothbrush-holder-2pcs.jpg",
+      alt: "벽에 붙인 흰색 접착식 전동칫솔 거치대 2개(2PCS)에 전동칫솔을 넣고 앞면 커버를 여는 모습 — 알리 판매처 갤러리 실사진",
       affiliateUrl: "https://s.click.aliexpress.com/e/_c3S1tahj",
       productUrl: "https://ko.aliexpress.com/item/1005008722004631.html",
-      unitPrice: 1620
+      unitPrice: 1630
     },
     {
       no: 4,
@@ -181,7 +181,7 @@ window.ALI_ESSENTIALS = {
       title: "2-in-1 다크 글라스 오일 스프레이어 500ml",
       sub: "Color: Black A · 500ml · Choice",
       badge: "Choice",
-      summary: "2026-12-29 재확인: 판매 페이지 상품이 '2-in-1 Dark Glass Oil Sprayer'로 바뀜(12/17의 붓 포함 2세트 상품과 다른 상품). 500ml 유리 단품 · 붓 미포함 · 빠르게 누르면 미세 미스트 / 천천히 누르면 굵은 스트림 · Black A 재고 2개(Yellow도 ₩4,260) · 3개입 Black-3PCS ₩10,300(개당 ₩3,433) · 판매처 Miss Wendy Toy Box Store · KC 미표시 · ₩10,000 이상 무료배송 · 리뷰 1,130·판매 5,000+는 유사상품 합산(이 판매처 리뷰 60건·판매 463건)",
+      summary: "2026-12-29 재확인: 판매 페이지 상품이 '2-in-1 Dark Glass Oil Sprayer'로 바뀜(12/17의 붓 포함 2세트 상품과 다른 상품). 500ml 유리 단품 · 붓 미포함 · 빠르게 누르면 미세 미스트 / 천천히 누르면 굵은 스트림 · Black A ₩4,260(Yellow도 ₩4,260) · 3개입 Black-3PCS ₩10,300(개당 ₩3,433) · 판매처 Miss Wendy Toy Box Store · KC 미표시 · ₩10,000 이상 무료배송 · 리뷰 1,130·판매 5,000+는 유사상품 합산(이 판매처 리뷰 60건·판매 463건)",
       productName: "2-in-1 Dark Glass Oil Sprayer 500ml",
       price: 4260,
       listPrice: 8518,
