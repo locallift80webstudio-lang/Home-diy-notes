@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>[루버창 번외] 윗쪽 루버창도 아래와 같이 움직이게 — 액추에이터 연동 DIY — 홈DIY 노트</title>
+<meta name="description" content="지난번 아래쪽 루버창 자동화에 이어, 윗쪽 루버창에도 12V 리니어 액추에이터를 달아 아래쪽과 같이 움직이도록 연동한 기록. 손잡이를 떼고 링크 탭에 연결하는 과정, 기존 2CH 지그비 컨트롤러 박스의 Wago(와고) 커넥터 2개 배선 정리, 화재 시 피난용 표시 창의 비상 개방 확인까지 사진 9장으로 정리했습니다.">
+<meta name="theme-color" content="#0d7a68">
+<meta property="og:type" content="article">
+<meta property="og:title" content="[루버창 번외] 윗쪽 루버창도 아래와 같이 움직이게 — 액추에이터 연동 DIY">
+<meta property="og:description" content="윗쪽 루버창에도 12V 리니어 액추에이터를 달아 아래쪽과 같은 방향 신호로 함께 움직이게 연결했습니다. 사진 9장과 배선 정리 기록.">
+<meta property="og:url" content="https://locallift80webstudio-lang.github.io/Home-diy-notes/posts/louver-upper-link-diy.html">
+<meta property="og:image" content="https://locallift80webstudio-lang.github.io/Home-diy-notes/assets/louver-upper-link/09.jpg">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="[루버창 번외] 윗쪽 루버창도 아래와 같이 움직이게 — 액추에이터 연동 DIY">
+<meta name="twitter:description" content="윗쪽 루버창에 리니어 액추에이터 연동. 링크 탭 연결·Wago 커넥터 2개 배선 정리 사진 9장.">
+<meta name="twitter:image" content="https://locallift80webstudio-lang.github.io/Home-diy-notes/assets/louver-upper-link/09.jpg">
+<meta property="article:published_time" content="2026-12-30">
+<link rel="canonical" href="https://locallift80webstudio-lang.github.io/Home-diy-notes/posts/louver-upper-link-diy.html">
+<link rel="alternate" type="application/rss+xml" title="홈DIY 노트 RSS" href="https://locallift80webstudio-lang.github.io/Home-diy-notes/feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f6e5c'/%3E%3Cpath d='M16 7 6.5 15.2h2.8V25h5v-5.4h3.4V25h5v-9.8h2.8z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Batang:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/style.css?v=8">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "[루버창 번외] 윗쪽 루버창도 아래와 같이 움직이게 — 액추에이터 연동 DIY",
+  "datePublished": "2026-12-30",
+  "inLanguage": "ko",
+  "image": "https://locallift80webstudio-lang.github.io/Home-diy-notes/assets/louver-upper-link/09.jpg",
+  "mainEntityOfPage": "https://locallift80webstudio-lang.github.io/Home-diy-notes/posts/louver-upper-link-diy.html",
+  "keywords": "루버창, 윗쪽 루버창, 리니어 액추에이터, 실외기실 루버창, 스마트홈, 지그비, 투야, 와고 커넥터, 에어컨 실외기실, 아파트 DIY, 홈DIY"
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="../">
+      <span class="mark" aria-hidden="true">홈</span>
+      <span>홈DIY 노트<small>HOME DIY NOTES</small></span>
+    </a>
+    <nav class="site-nav">
+      <a href="../#posts">글</a>
+      <a href="../#about">소개</a>
+    </nav>
+  </div>
+</header>
+
+<article class="article">
+  <header class="article-head">
+    <p class="crumb"><a href="../">홈DIY 노트</a> › 전기 · 스마트홈</p>
+    <span class="kicker">전기 · 스마트홈</span>
+    <h1>[루버창 번외] <span class="hl">윗쪽 루버창도</span><br>아래와 같이 움직이게 — 액추에이터 연동 DIY</h1>
+    <div class="meta">
+      <span>2026. 12. 30</span>
+      <span>사진 9장</span>
+      <span>약 4분</span>
+    </div>
+  </header>
+
+  <div class="prose">
+
+    <div class="disclosure-top">
+      이 글의 알리익스프레스 제품 링크는 <strong>어필리에이트(제휴) 활동</strong>의 일환으로, 링크를 통해 구매하시면 일정액의 수수료를 제공받을 수 있습니다. 가격은 변동될 수 있으니 구매 전 판매처에서 확인하세요.
+    </div>
+
+    <div class="notice">
+      <p><strong>⚠️ 작업 전 안전 안내</strong><br>작업 전 전원을 먼저 차단하세요. 루버창은 <strong>화재 시 피난용 표시가 있는 창</strong>이라, 비상시에 여는 데 방해가 되지 않는지 꼭 확인하면서 작업했습니다. 전기 배선 작업이 익숙하지 않으면 전문가에게 맡기는 게 안전합니다.</p>
+    </div>
+
+    <p class="lead">지난번 에어컨 연동으로 아래쪽 루버창은 자동으로 열고 닫히게 만들었는데요. 윗쪽 루버창은 손잡이로 따로 여닫아야 해서, 이번에는 윗쪽에도 리니어 액추에이터를 달아 아래쪽과 같이 움직이도록 연동했습니다. 🔧</p>
+
+    <div class="summary">
+      <p class="summary-title">👀 한눈에 보는 요약</p>
+      <div class="stats">
+        <div class="stat teal"><b>12V</b><i>윗쪽에 추가한 리니어 액추에이터</i></div>
+        <div class="stat"><b>2CH</b><i>기존 지그비 컨트롤러 그대로 사용</i></div>
+        <div class="stat hl"><b>Wago ×2</b><i>컨트롤러 박스 배선 정리</i></div>
+        <div class="stat"><b>9장</b><i>작업 전부터 열린 상태까지</i></div>
+      </div>
+    </div>
+
+    <nav class="toc" aria-label="목차">
+      <strong>목차</strong>
+      <ol>
+        <li><a href="#before">1️⃣ 작업 전 윗쪽 루버창</a></li>
+        <li><a href="#tab">2️⃣ 손잡이를 떼고 링크 탭 확인</a></li>
+        <li><a href="#slot">3️⃣ 커버를 열고 슬롯 확인</a></li>
+        <li><a href="#position">4️⃣ 액추에이터 위치 잡기</a></li>
+        <li><a href="#link">5️⃣ 링크 연결</a></li>
+        <li><a href="#mount">6️⃣ 액추에이터 고정과 배선</a></li>
+        <li><a href="#box">7️⃣ 기존 컨트롤러 박스 배선 정리</a></li>
+        <li><a href="#closed">8️⃣ 닫힌 상태 확인</a></li>
+        <li><a href="#open">9️⃣ 열린 상태 — 아래와 같이 열림</a></li>
+        <li><a href="#wrap">마무리</a></li>
+      </ol>
+    </nav>
+
+    <p>시리즈 앞 편은 여기서 보실 수 있습니다.<br>
+    👉 <a href="louver-window-automation-diy.html">실외기실 루버창 자동화 완성기 3탄</a> · <a href="louver-actuator-2.html">2탄 — 액추에이터 결선 + 온도센서 장착기</a></p>
+
+    <p>사용한 액추에이터는 지난번과 같은 12V 리니어 액추에이터입니다.</p>
+
+    <div class="product">
+      <span class="label">AD · 제휴 링크</span>
+      <p class="name">👉 액추에이터 — 12V 리니어 액추에이터 100mm 스트로크 96N</p>
+      <p class="desc">윗쪽 루버창용으로 1개 추가. 지난번 아래쪽에 쓴 것과 같은 12V 리니어 액추에이터입니다.</p>
+      <a class="cta" href="https://s.click.aliexpress.com/e/_c3fSYEdJ" target="_blank" rel="sponsored nofollow noopener">알리익스프레스에서 보기 →</a>
+      <p class="fineprint">구매 시 일정액의 수수료를 제공받습니다. 가격은 환율·프로모션에 따라 달라질 수 있습니다.</p>
+    </div>
+
+    <p>제어는 기존 2CH 지그비 컨트롤러를 그대로 썼습니다.</p>
+
+    <div class="product">
+      <span class="label">AD · 제휴 링크</span>
+      <p class="name">👉 지그비 컨트롤러 — 2CH 지그비 DC 정역 컨트롤러</p>
+      <p class="desc">기존 2채널 지그비 컨트롤러를 그대로 사용했습니다. 아래쪽과 같은 방향 신호를 받도록 연결했습니다.</p>
+      <a class="cta" href="https://s.click.aliexpress.com/e/_c3Nb16hB" target="_blank" rel="sponsored nofollow noopener">알리익스프레스에서 보기 →</a>
+      <p class="fineprint">구매 시 일정액의 수수료를 제공받습니다. 가격은 환율·프로모션에 따라 달라질 수 있습니다.</p>
+    </div>
+
+    <p>전원은 기존 12V 어댑터 구성을 유지했습니다.</p>
+
+    <div class="product">
+      <span class="label">AD · 제휴 링크</span>
+      <p class="name">👉 전원 어댑터 — 12V 5A 전원 어댑터</p>
+      <p class="desc">기존 12V 어댑터 구성을 그대로 유지했습니다.</p>
+      <a class="cta" href="https://s.click.aliexpress.com/e/_c3CO0yDr" target="_blank" rel="sponsored nofollow noopener">알리익스프레스에서 보기 →</a>
+      <p class="fineprint">구매 시 일정액의 수수료를 제공받습니다. 가격은 환율·프로모션에 따라 달라질 수 있습니다.</p>
+    </div>
+
+    <p class="warn">⚠️ 작업 전 전원을 먼저 차단하세요. 루버창은 화재 시 피난용 표시가 있는 창이라, 비상시에 여는 데 방해가 되지 않는지 꼭 확인하면서 작업했습니다.</p>
+
+    <h2 id="before"><span class="step-no">1</span>1️⃣ 작업 전 윗쪽 루버창</h2>
+
+    <figure class="shot tall">
+      <span class="shot-no">사진 01</span>
+      <a class="shot-link" href="../assets/louver-upper-link/01.jpg" target="_blank" rel="noopener" aria-label="사진 크게 보기"><img src="../assets/louver-upper-link/01.jpg" alt="작업 전 윗쪽 루버창 — 검은 손잡이와 아래쪽 잠금 체인, 피난용 안내 스티커가 보이는 모습" width="871" height="2048" loading="lazy" decoding="async"></a>
+      <figcaption>사진 01 — 작업 전 윗쪽 루버창. 손잡이와 아래쪽 잠금 체인이 보입니다.</figcaption>
+    </figure>
+
+    <p>윗쪽 루버창 손잡이와 아래쪽 잠금 체인이 보이는 작업 전 모습입니다.</p>
+
+    <h2 id="tab"><span class="step-no">2</span>2️⃣ 손잡이를 떼고 링크 탭 확인</h2>
+
+    <figure class="shot tall">
+      <span class="shot-no">사진 02</span>
+      <a class="shot-link" href="../assets/louver-upper-link/02.jpg" target="_blank" rel="noopener" aria-label="사진 크게 보기"><img src="../assets/louver-upper-link/02.jpg" alt="손잡이를 떼어낸 뒤 드러난 금속 탭 — 빨간 원으로 액추에이터 링크와 연결할 자리를 표시한 모습" width="871" height="2048" loading="lazy" decoding="async"></a>
+      <figcaption>사진 02 — 빨간 원 부분이 액추에이터 링크와 연결할 금속 탭입니다.</figcaption>
+    </figure>
+
+    <p>손잡이를 떼어내면 루버 날개를 움직이는 금속 탭이 드러납니다. 빨간 원 부분이 액추에이터 링크와 연결할 자리예요. 탭을 손으로 움직여 날개가 열리는 방향을 먼저 확인했습니다. 이 구조는 링크를 아래로 내려야 열립니다.</p>
+
+    <h2 id="slot"><span class="step-no">3</span>3️⃣ 커버를 열고 슬롯 확인</h2>
+
+    <figure class="shot tall">
+      <span class="shot-no">사진 03</span>
+      <a class="shot-link" href="../assets/louver-upper-link/03.jpg" target="_blank" rel="noopener" aria-label="사진 크게 보기"><img src="../assets/louver-upper-link/03.jpg" alt="커버를 연 윗쪽 루버창 — 금속 탭이 위아래로 움직이는 슬롯이 보이는 모습" width="871" height="2048" loading="lazy" decoding="async"></a>
+      <figcaption>사진 03 — 커버를 열면 탭이 위아래로 움직일 슬롯이 보입니다.</figcaption>
+    </figure>
+
+    <p>커버까지 열면 탭이 위아래로 움직이는 슬롯이 보입니다. 액추에이터가 밀고 당길 때 탭이 슬롯 안에서 걸리지 않고 움직일 공간이 있는지 확인하는 단계예요.</p>
+
+    <h2 id="position"><span class="step-no">4</span>4️⃣ 액추에이터 위치 잡기</h2>
+
+    <figure class="shot tall">
+      <span class="shot-no">사진 04</span>
+      <a class="shot-link" href="../assets/louver-upper-link/04.jpg" target="_blank" rel="noopener" aria-label="사진 크게 보기"><img src="../assets/louver-upper-link/04.jpg" alt="액추에이터를 손으로 대어 보며 고정 위치와 길이를 잡는 모습" width="871" height="2048" loading="lazy" decoding="async"></a>
+      <figcaption>사진 04 — 액추에이터를 손으로 대어 보며 고정 위치와 길이를 잡았습니다.</figcaption>
+    </figure>
+
+    <p>액추에이터를 손으로 대어 보며 고정 위치와 길이를 잡았습니다. 닫힌 상태에서 피스톤이 들어가 있는 방향으로 잡아야, 열 때 피스톤이 나오면서 링크를 아래로 밀어 날개가 열립니다.</p>
+
+    <h2 id="link"><span class="step-no">5</span>5️⃣ 링크 연결</h2>
+
+    <figure class="shot tall">
+      <span class="shot-no">사진 05</span>
+      <a class="shot-link" href="../assets/louver-upper-link/05.jpg" target="_blank" rel="noopener" aria-label="사진 크게 보기"><img src="../assets/louver-upper-link/05.jpg" alt="액추에이터 끝과 금속 탭을 링크로 연결하고 볼트로 고정한 모습 — 빨간 원으로 연결부를 표시" width="871" height="2048" loading="lazy" decoding="async"></a>
+      <figcaption>사진 05 — 빨간 원이 액추에이터 링크와 금속 탭의 연결부입니다.</figcaption>
+    </figure>
+
+    <p>액추에이터 끝과 금속 탭을 링크로 연결하고 볼트로 고정했습니다. 빨간 원이 연결부예요. 볼트를 너무 꽉 조이면 링크가 꺾이는 각도가 막힐 수 있어, 움직이며 각도가 변할 수 있게 고정했습니다.</p>
+
+    <h2 id="mount"><span class="step-no">6</span>6️⃣ 액추에이터 고정과 배선</h2>
+
+    <figure class="shot tall">
+      <span class="shot-no">사진 06</span>
+      <a class="shot-link" href="../assets/louver-upper-link/06.jpg" target="_blank" rel="noopener" aria-label="사진 크게 보기"><img src="../assets/louver-upper-link/06.jpg" alt="창틀에 고정한 액추에이터와 위쪽으로 뺀 빨간선·검은선 배선" width="871" height="2048" loading="lazy" decoding="async"></a>
+      <figcaption>사진 06 — 액추에이터 몸통을 창틀에 고정하고 빨간선·검은선을 위쪽으로 빼서 정리했습니다.</figcaption>
+    </figure>
+
+    <p>액추에이터 몸통을 창틀에 고정하고 빨간선·검은선을 위쪽으로 빼서 정리했습니다. 선은 몰딩 쪽으로 넘겨 날개나 손잡이와 간섭이 없게 했습니다.</p>
+
+    <h2 id="box"><span class="step-no">7</span>7️⃣ 기존 컨트롤러 박스 배선 정리</h2>
+
+    <figure class="shot tall">
+      <span class="shot-no">사진 07</span>
+      <a class="shot-link" href="../assets/louver-upper-link/07.jpg" target="_blank" rel="noopener" aria-label="사진 크게 보기"><img src="../assets/louver-upper-link/07.jpg" alt="기존 2CH 지그비 스위치 박스 안 배선 — 빨간 동그라미로 표시한 Wago(와고) 커넥터 2개" width="871" height="2048" loading="lazy" decoding="async"></a>
+      <figcaption>사진 07 — 빨간 동그라미로 표시한 Wago(와고) 커넥터 2개로 배선을 정리한 컨트롤러 박스.</figcaption>
+    </figure>
+
+    <p>기존 2CH 지그비 스위치가 들어 있는 박스 안에서 배선을 정리했습니다. 아래쪽과 같은 방향 신호를 받도록 연결해, 아래 루버가 열릴 때 윗쪽도 같이 열리고 닫힐 때도 같이 닫히는 구조입니다. 연결은 빨간 동그라미 표시한 Wago(와고) 커넥터 2개로 정리했고, 전원을 넣기 전에 극성과 선이 눌린 곳이 없는지 다시 확인했습니다.</p>
+
+    <h2 id="closed"><span class="step-no">8</span>8️⃣ 닫힌 상태 확인</h2>
+
+    <figure class="shot tall">
+      <span class="shot-no">사진 08</span>
+      <a class="shot-link" href="../assets/louver-upper-link/08.jpg" target="_blank" rel="noopener" aria-label="사진 크게 보기"><img src="../assets/louver-upper-link/08.jpg" alt="선반 너머로 본 윗쪽 루버창 닫힌 상태" width="871" height="2048" loading="lazy" decoding="async"></a>
+      <figcaption>사진 08 — 선반 너머로 본 닫힌 상태. 윗쪽 날개가 닫혀 있습니다.</figcaption>
+    </figure>
+
+    <p>선반 너머로 본 닫힌 상태입니다. 윗쪽 날개가 닫혀 있고 액추에이터도 제자리에 붙어 있습니다.</p>
+
+    <h2 id="open"><span class="step-no">9</span>9️⃣ 열린 상태 — 아래와 같이 열림</h2>
+
+    <figure class="shot tall">
+      <span class="shot-no">사진 09</span>
+      <a class="shot-link" href="../assets/louver-upper-link/09.jpg" target="_blank" rel="noopener" aria-label="사진 크게 보기"><img src="../assets/louver-upper-link/09.jpg" alt="열린 윗쪽 루버창 — 날개가 열리고 액추에이터 링크가 아래로 내려간 모습" width="871" height="2048" loading="lazy" decoding="async"></a>
+      <figcaption>사진 09 — 열린 상태. 윗쪽 날개가 열리고 액추에이터 링크가 아래로 내려갔습니다.</figcaption>
+    </figure>
+
+    <p>열린 상태입니다. 윗쪽 날개가 열리고 액추에이터 링크가 아래로 내려간 모습이 보입니다. 아래쪽 루버와 같이 움직이는지, 끝까지 열리고 닫힐 때 걸리는 곳은 없는지 확인했습니다. ✅</p>
+
+    <h2 id="wrap"><span class="step-no">✓</span>마무리</h2>
+
+    <p>이제 에어컨이 돌면 아래쪽만 열리는 게 아니라 윗쪽 루버까지 같이 열립니다. 실외기실 공기 흐름이 위아래로 같이 트이는 구조가 됐어요.<br>
+    다음에는 실제 에어컨 가동 때 위아래가 같이 여닫히는 모습을 영상으로 확인해 보겠습니다.</p>
+
+    <div class="card">
+      <p><strong>🛒 이번 글에 나온 부품 (알리익스프레스 제휴 링크)</strong></p>
+      <div class="product">
+        <span class="label">AD · 제휴 링크</span>
+        <p class="name">리니어 액추에이터 12V 100mm 96N</p>
+        <a class="cta" href="https://s.click.aliexpress.com/e/_c3fSYEdJ" target="_blank" rel="sponsored nofollow noopener">알리익스프레스에서 보기 →</a>
+      </div>
+      <div class="product">
+        <span class="label">AD · 제휴 링크</span>
+        <p class="name">2CH 지그비 DC 정역 컨트롤러</p>
+        <a class="cta" href="https://s.click.aliexpress.com/e/_c3Nb16hB" target="_blank" rel="sponsored nofollow noopener">알리익스프레스에서 보기 →</a>
+      </div>
+      <div class="product">
+        <span class="label">AD · 제휴 링크</span>
+        <p class="name">12V 5A 전원 어댑터</p>
+        <a class="cta" href="https://s.click.aliexpress.com/e/_c3CO0yDr" target="_blank" rel="sponsored nofollow noopener">알리익스프레스에서 보기 →</a>
+      </div>
+      <p class="fineprint">※ 이 포스팅은 알리익스프레스 어필리에이트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격은 환율·프로모션에 따라 달라질 수 있습니다.</p>
+    </div>
+
+    <ul class="tags" aria-label="태그">
+      <li>#루버창</li>
+      <li>#리니어액추에이터</li>
+      <li>#스마트홈</li>
+      <li>#지그비</li>
+      <li>#투야</li>
+      <li>#에어컨실외기실</li>
+      <li>#아파트DIY</li>
+      <li>#홈DIY</li>
+    </ul>
+
+    <div class="notice">
+      <p><strong>대가성 안내</strong><br>이 글의 알리익스프레스 제품 링크는 어필리에이트(제휴) 활동의 일환으로, 링크를 통해 구매하시면 일정액의 수수료를 제공받을 수 있습니다. 가격은 변동될 수 있으니 구매 전 판매처에서 확인하세요.</p>
+      <p><strong>안전 안내</strong><br>작업 전 전원을 먼저 차단하세요. 루버창은 화재 시 피난용 표시가 있는 창이라, 비상시에 여는 데 방해가 되지 않는지 꼭 확인하세요. 전기 배선 작업이 익숙하지 않으면 전문가에게 맡기세요.</p>
+    </div>
+
+    <div class="article-foot">
+      <a href="../">← 글 목록으로</a>
+      <a href="louver-window-automation-diy.html">실외기실 루버창 자동화 완성기 3탄</a>
+      <a href="louver-actuator-2.html">2탄: 액추에이터 결선 + 온도센서 장착기</a>
+    </div>
+
+  </div>
+</article>
+
+<footer class="site-footer">
+  <div class="inner">
+    <p>© 2026 홈DIY 노트</p>
+    <p class="disclosure">직접 사서 직접 시공한 기록만 올립니다. 일부 글에는 알리익스프레스 어필리에이트 링크가 포함될 수 있습니다.</p>
+  </div>
+</footer>
+
+</body>
+</html>
