@@ -75,6 +75,10 @@
 .bc-axis{display:flex;justify-content:space-between;font-size:11px;color:var(--sub);font-variant-numeric:tabular-nums;border-top:1px dashed var(--line-soft);padding-top:7px;margin-top:1px}
 .bc-axis span{white-space:nowrap}
 
+.recap{border:1px solid #ffd9c7;border-radius:18px;background:linear-gradient(180deg,#fff9f6 0%,#ffffff 70%);padding:18px 18px 8px;margin:26px 0}
+.recap>p:first-child{margin:0 0 4px;font-family:var(--f-display);font-size:15px;line-height:1.5;color:var(--ink)}
+.recap .product{margin:14px 0}
+.recap .fineprint{font-size:12px;line-height:1.6;color:#8d97a3;margin:8px 0 10px}
 .savingbox{border:1px solid #ffdcc6;background:linear-gradient(160deg,#fff4ec 0%,#fffdfb 100%);border-radius:16px;padding:16px 18px 14px;margin:0 0 24px}
 .savingbox .saving-title{margin:0 0 8px;font-family:var(--f-display);font-size:14.5px;line-height:1.5;color:#b04f17}
 .savingbox ul{margin:0;padding:0;list-style:none;display:grid;gap:5px}
@@ -102,6 +106,8 @@
   .pb-row.total{background:linear-gradient(150deg,#10231f 0%,#141a20 72%);border-color:var(--accent);box-shadow:0 16px 30px -26px rgba(79,209,181,.65)}
   .bc-bar{background:linear-gradient(90deg,#3c4958 0%,#55657a 100%)}
   .bc-row.diy .bc-bar{background:linear-gradient(90deg,#0f8f79 0%,#4fd1b5 100%)}
+  .recap{background:linear-gradient(180deg,#201812 0%,#141a20 70%);border-color:#4a2b1c}
+  .recap .fineprint{color:#7c8797}
   .savingbox{background:linear-gradient(160deg,#211710 0%,#141a20 100%);border-color:#4a2f1f}
   .savingbox .saving-title{color:#ffb08a}
   .savingbox li{color:#e6d3c6}
@@ -239,7 +245,7 @@
       <p><strong>💡 추가 비용 0원</strong><br>과열 감지에 쓰는 <strong>투야 온습도 센서</strong>는 기존에 갖고 있던 제품을 그대로 재사용했습니다.</p>
     </div>
 
-    <div class="card">
+    <div class="recap">
       <p><strong>🛒 알리익스프레스에서 산 부품 (제휴 링크)</strong></p>
       <div class="product">
         <span class="label">AD · 제휴 링크</span>
@@ -271,6 +277,7 @@
       </div>
       <p class="fineprint">※ 이 포스팅은 알리익스프레스 어필리에이트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격은 환율·프로모션에 따라 달라질 수 있습니다.</p>
     </div>
+
 
     <h2 id="domestic"><span class="step-no">3</span>🧰 국내 부자재 3종 — 25,310원</h2>
 
@@ -305,7 +312,7 @@
           <strong class="pb-name">부자재 3종 (하이박스 + 케이블몰딩 + 누전차단기)</strong>
           <span class="pb-desc">유진마켓 투명 하이박스 150×200×110mm 12,500원(12/17 도착) + 리버브 사다리꼴형 케이블몰딩 3M 15mm 화이트 6,700원(12/21 도착) + 진흥전기 주택용 누전차단기 JER-E2S(D20) 20A 6,110원 · 와고 커넥터·자투리 배선·피스 등 기존 소모품 제외</span>
         </div>
-        <b class="pb-price">25,310<small>원</small></b>
+        <b class="pb-price">25,310원<small>실구매 영수증 3종</small></b>
       </div>
 
       <div class="pb-row total">
@@ -314,7 +321,7 @@
           <strong class="pb-name">알리 5종 + 국내 부자재 3종 = 실외기실 루버창 자동화 전체 비용</strong>
           <span class="pb-desc">알리 결제액 US $61.66(약 84,323원) + 국내 부자재 3종 25,310원 = 약 109,633원 · 원화 표기 합산 기준 109,891원 · 1탄·2탄·3탄·윗쪽 연동 번외까지 전부 포함</span>
         </div>
-        <b class="pb-price">약 109,633<small>원 · 약 11만 원</small></b>
+        <b class="pb-price">약 109,633원<small>약 11만 원 · 원화 합산 109,891원</small></b>
       </div>
     </div>
 
@@ -346,7 +353,7 @@
           <strong class="pb-name"><a href="https://kmong.com/gig/779865" target="_blank" rel="noopener">ALS 자동개폐기 듀얼</a> — 상하분리형 · 모터 2개 · 실외기 1대·루버 2개</strong>
           <span class="pb-desc">크몽 · 단일형(루버 1개) 385,000원 / 듀얼 2대(실외기 2대) 660,000원 · 이번 시공과 가장 비슷한 상하분리형 구성</span>
         </div>
-        <b class="pb-price">550,000<small>원</small></b>
+        <b class="pb-price">550,000원</b>
       </div>
 
       <div class="pb-row">
@@ -355,7 +362,7 @@
           <strong class="pb-name">우집사 — <a href="https://woozipsa.com/pro_detail.php?id=717" target="_blank" rel="noopener">루밋 자동개폐장치 기본형</a> (공구·할인가)</strong>
           <span class="pb-desc">정가 580,000원 → 할인 480,000원 · 공구가 44~61만 원대 · 기본(손잡이 1개) 기준</span>
         </div>
-        <b class="pb-price">480,000<small>원</small></b>
+        <b class="pb-price">480,000원</b>
       </div>
 
       <div class="pb-row">
@@ -364,7 +371,7 @@
           <strong class="pb-name"><a href="https://store.ohou.se/goods/2585273" target="_blank" rel="noopener">루밋 OC1-CD-BLUE</a> — 손잡이 1개 기준 설치제품</strong>
           <span class="pb-desc">오늘의집 · 수동손잡이 1개 자동 개폐기, 기사 방문 설치</span>
         </div>
-        <b class="pb-price">630,000<small>원</small></b>
+        <b class="pb-price">630,000원</b>
       </div>
 
       <div class="pb-row">
@@ -373,7 +380,7 @@
           <strong class="pb-name"><a href="https://auto.elecsafe.kr/entry/%EC%9D%BC%EB%A0%89%EC%84%B8%EC%9D%B4%ED%94%84-%EB%A3%A8%EB%B2%84-%EC%9E%90%EB%8F%99-%EA%B0%9C%ED%8F%90%EA%B8%B0" target="_blank" rel="noopener">일렉세이프</a> — 손잡이 1개 + 용인 등 기타지역 출장비 8만 원</strong>
           <span class="pb-desc">기본 630,000원 + 기타지역 출장비 80,000원 = 710,000원 · 기본(손잡이 1개) 기준</span>
         </div>
-        <b class="pb-price">710,000<small>원</small></b>
+        <b class="pb-price">710,000원</b>
       </div>
     </div>
 
@@ -429,7 +436,7 @@
       <div class="part"><span class="k">번외편 (이번 글)</span><span class="v">💰 직접 시공 DIY 총비용 결산 vs 시중 자동 개폐기 가격 비교</span></div>
     </div>
 
-    <div class="card">
+    <div class="recap">
       <p><strong>🛒 이 시리즈 부품 (알리익스프레스 제휴 링크)</strong></p>
       <div class="product">
         <span class="label">AD · 제휴 링크</span>
@@ -453,6 +460,7 @@
       </div>
       <p class="fineprint">※ 이 포스팅은 알리익스프레스 어필리에이트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격은 환율·프로모션에 따라 달라질 수 있습니다.</p>
     </div>
+
 
     <ul class="tags" aria-label="태그">
       <li>#루버창자동화</li>
