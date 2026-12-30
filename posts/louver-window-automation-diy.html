@@ -59,6 +59,41 @@ body{font-family:-apple-system,'Malgun Gothic',sans-serif;font-size:19px;line-he
 .prose .toc{font-size:19px;line-height:1.75}
 .article .meta,.prose figcaption{font-size:16px;line-height:1.75}
 @media(max-width:560px){body,.prose{font-size:18px}.article h1,.article-head h1{font-size:30px}}
+/* ── 최종 금액 비교 (2026. 12. 30 추가) ── */
+.priceboard{display:grid;gap:8px;margin:20px 0 18px}
+.priceboard .pb-title{margin:0 0 4px;font-family:var(--f-display);font-size:17px;line-height:1.45;color:var(--accent-deep)}
+.priceboard .pb-title span{display:block;font-family:var(--f-body);font-size:12.5px;line-height:1.55;color:var(--sub);margin-top:2px}
+.pb-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;align-items:center;border:1px solid var(--line-soft);background:var(--surface);border-radius:14px;padding:12px 16px}
+.pb-info{min-width:0}
+.pb-tag{display:inline-block;font-family:var(--f-display);font-size:11.5px;letter-spacing:.03em;padding:2px 9px;border-radius:999px;background:var(--soft);color:var(--sub);margin-bottom:4px}
+.pb-name{display:block;font-family:var(--f-head);font-weight:600;font-size:15px;line-height:1.5;color:var(--ink);letter-spacing:-.02em;word-break:keep-all}
+.pb-name a{color:var(--accent-deep);text-decoration:underline;text-underline-offset:2px}
+.pb-desc{display:block;font-size:12.5px;color:var(--sub);line-height:1.6;margin-top:3px;word-break:keep-all}
+.pb-price{font-family:var(--f-head);font-weight:700;font-size:20px;letter-spacing:-.04em;color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right;line-height:1.2}
+.pb-price small{font-family:var(--f-body);font-size:11.5px;font-weight:600;color:var(--sub);margin-left:2px;letter-spacing:0}
+.pb-row.diy{border-color:#cfe9e1;background:linear-gradient(165deg,#f1fbf7 0%,#ffffff 70%)}
+.pb-row.diy .pb-tag{background:var(--accent-soft);color:var(--accent-deep)}
+.pb-row.diy .pb-price{color:var(--accent)}
+.pb-row.total{border:1.5px solid var(--accent);background:linear-gradient(150deg,#e8f6f1 0%,#ffffff 72%);box-shadow:0 16px 30px -26px rgba(13,122,104,.85)}
+.pb-row.total .pb-price{font-size:25px}
+.pb-row.total .pb-price small{font-size:12px}
+.savingbox{border:1px solid #ffdcc6;background:linear-gradient(160deg,#fff4ec 0%,#fffdfb 100%);border-radius:16px;padding:16px 18px 14px;margin:0 0 24px}
+.savingbox .saving-title{margin:0 0 8px;font-family:var(--f-display);font-size:14.5px;line-height:1.5;color:#b04f17}
+.savingbox ul{margin:0;padding:0;list-style:none;display:grid;gap:5px}
+.savingbox li{position:relative;padding-left:14px;font-size:14px;line-height:1.6;color:#5a4435;word-break:keep-all}
+.savingbox li::before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:#f2a06a}
+.savingbox strong{color:var(--warm);font-weight:700}
+.savingbox b{font-weight:600;color:#33414f}
+.pc-note{font-size:13px;line-height:1.7;color:var(--sub);margin:-8px 0 26px;word-break:keep-all}
+@media(max-width:560px){
+  .pb-row{padding:11px 13px;gap:2px 10px}
+  .pb-name{font-size:14px}
+  .pb-desc{font-size:12px}
+  .pb-price{font-size:18px}
+  .pb-row.total .pb-price{font-size:21px}
+  .savingbox{padding:14px 15px 12px}
+  .savingbox li{font-size:13.5px}
+}
 </style>
 </head>
 <body>
@@ -119,6 +154,7 @@ body{font-family:-apple-system,'Malgun Gothic',sans-serif;font-size:19px;line-he
         <li><a href="#finish">🔌 몰딩 마감</a></li>
         <li><a href="#video">🎬 열림과 닫힘 영상</a></li>
         <li><a href="#automation">📱 스마트라이프 자동화 설정</a></li>
+        <li><a href="#final-compare">📊 최종 금액 비교 — 직접 시공 DIY vs 온라인 완제품</a></li>
         <li><a href="#wrap">✅ 정리 — 비용과 부품 링크</a></li>
       </ol>
     </nav>
@@ -152,7 +188,7 @@ body{font-family:-apple-system,'Malgun Gothic',sans-serif;font-size:19px;line-he
       </div>
     </div>
 
-    <p>부품값만 보면 <strong>약 41만 원 차이</strong>입니다. 하이박스와 부자재를 더해도 국산 시공가의 절반이 안 됩니다. 대신 브래킷 위치 맞추기, 배선, 앱 자동화는 전부 직접 해야 합니다.</p>
+    <p>부품값만 보면 <strong>약 41만 원 차이</strong>입니다. 하이박스와 부자재를 더해도 국산 시공가의 절반이 안 됩니다. 대신 브래킷 위치 맞추기, 배선, 앱 자동화는 전부 직접 해야 합니다. 2026. 12. 30 기준으로 다시 조회한 완제품 가격과 실제 부자재 영수증까지 합친 <a href="#final-compare">최종 금액 비교표는 7번 항목</a>에 정리했습니다.</p>
 
     <div class="parts">
       <div class="part"><span class="k">액추에이터 ×2</span><span class="v">12V 미니 리니어 액추에이터 — <code>100mm Stroke</code> · <code>96N</code> · 9.5mm/s · IP54 (<code>ToolStock Store</code>, 각 US $16.63 / ₩23,000)</span></div>
@@ -305,9 +341,123 @@ body{font-family:-apple-system,'Malgun Gothic',sans-serif;font-size:19px;line-he
       <p class="fineprint">구매 시 일정액의 수수료를 제공받습니다. 가격은 환율·프로모션에 따라 달라질 수 있습니다.</p>
     </div>
 
+    <h2 id="final-compare"><span class="step-no">7</span>📊 최종 금액 비교 — 직접 시공 DIY vs 온라인 완제품</h2>
+
+    <p>처음 견적을 알아봤던 12월 7일과 달리, <strong>2026년 12월 30일</strong> 기준으로 온라인에서 판매 중인 자동 루버창 완제품 가격을 다시 조회하고, 실제 구매 영수증까지 대조해 최종 금액을 정리했습니다. 기준은 이번 시공과 같은 <strong>상하분리형(위·아래 모터 2개) · 전류+온도 자동 연동</strong>입니다.</p>
+
+    <div class="priceboard">
+      <p class="pb-title">⚡ 실외기실 자동 루버창 최종 금액 비교 <span>2026. 12. 30 조회 · 상하분리형(위·아래 모터 2개) · 전류+온도 자동 연동 기준</span></p>
+
+      <div class="pb-row diy">
+        <div class="pb-info">
+          <span class="pb-tag">직접 시공 DIY</span>
+          <strong class="pb-name">알리 핵심 부품 5종</strong>
+          <span class="pb-desc">아래 액추에이터 100mm·96N 23,000원 + 2채널 투야 지그비 정역 컨트롤러 12,850원 + 12V 5A DC 어댑터 6,670원 + 투야 지그비 80A 1CT 에너지 미터 19,450원(할인 -389원 포함 61,581원) + 위쪽 액추에이터 100mm·96N 약 23,000원(US $16.63)</span>
+        </div>
+        <b class="pb-price">84,581<small>원</small></b>
+      </div>
+
+      <div class="pb-row diy">
+        <div class="pb-info">
+          <span class="pb-tag">직접 시공 DIY</span>
+          <strong class="pb-name">국내 부자재 3종 (실구매 영수증)</strong>
+          <span class="pb-desc">유진마켓 투명 하이박스 150×200×110mm 12,500원 + 리버브 사다리꼴형 케이블몰딩 3M 15mm 화이트 6,700원 + 진흥전기 주택용 누전차단기 JER-E2S(D20) 20A 6,110원</span>
+        </div>
+        <b class="pb-price">25,310<small>원</small></b>
+      </div>
+
+      <div class="pb-row total">
+        <div class="pb-info">
+          <span class="pb-tag">최종 DIY 합계</span>
+          <strong class="pb-name">부품 5종 + 부자재 3종 실구매</strong>
+          <span class="pb-desc">기존 보유 투야 온습도 센서 재사용 0원 · 와고 커넥터·자투리 전선 등 소모품 제외</span>
+        </div>
+        <b class="pb-price">109,891<small>원 · 약 11만 원</small></b>
+      </div>
+
+      <div class="pb-row">
+        <div class="pb-info">
+          <span class="pb-tag">온라인 완제품 · 시공 포함</span>
+          <strong class="pb-name"><a href="https://kmong.com/gig/779865" target="_blank" rel="noopener">ALS 자동개폐기 듀얼</a> — 상하분리형 · 실외기 1대 · 루버 2개</strong>
+          <span class="pb-desc">크몽 · 단일형(루버 1개) 385,000원 / 듀얼 2대(실외기 2대) 660,000원</span>
+        </div>
+        <b class="pb-price">550,000<small>원</small></b>
+      </div>
+
+      <div class="pb-row">
+        <div class="pb-info">
+          <span class="pb-tag">온라인 완제품 · 시공 포함</span>
+          <strong class="pb-name">우집사 — <a href="https://woozipsa.com/pro_detail.php?id=717" target="_blank" rel="noopener">루밋 자동개폐장치 기본형</a> (공구·할인가)</strong>
+          <span class="pb-desc">정가 580,000원 → 17% 할인 480,000원 · 공구가 44~61만 원대</span>
+        </div>
+        <b class="pb-price">480,000<small>원</small></b>
+      </div>
+
+      <div class="pb-row">
+        <div class="pb-info">
+          <span class="pb-tag">온라인 완제품 · 시공 포함</span>
+          <strong class="pb-name"><a href="https://store.ohou.se/goods/2585273" target="_blank" rel="noopener">루밋 OC1-CD-BLUE</a> — 손잡이 1개 기준 설치제품</strong>
+          <span class="pb-desc">오늘의집 · 수동손잡이 1개 자동 개폐기, 기사 방문 설치</span>
+        </div>
+        <b class="pb-price">630,000<small>원</small></b>
+      </div>
+
+      <div class="pb-row">
+        <div class="pb-info">
+          <span class="pb-tag">온라인 완제품 · 시공 포함</span>
+          <strong class="pb-name"><a href="https://auto.elecsafe.kr/entry/%EC%9D%BC%EB%A0%89%EC%84%B8%EC%9D%B4%ED%94%84-%EB%A3%A8%EB%B2%84-%EC%9E%90%EB%8F%99-%EA%B0%9C%ED%8F%90%EA%B8%B0" target="_blank" rel="noopener">일렉세이프</a> — 손잡이 1개 + 용인 등 기타지역 출장비 8만 원</strong>
+          <span class="pb-desc">기본 630,000원 + 기타지역 출장비 80,000원 = 710,000원</span>
+        </div>
+        <b class="pb-price">710,000<small>원</small></b>
+      </div>
+    </div>
+
+    <div class="savingbox">
+      <p class="saving-title">💸 최종 DIY 합계 109,891원과 비교하면</p>
+      <ul>
+        <li>ALS 자동개폐기 듀얼 <b>550,000원</b> 대비 <strong>440,109원 절약</strong> — 약 1/5 가격</li>
+        <li>우집사 루밋 기본형 <b>480,000원</b> 대비 <strong>370,109원 절약</strong></li>
+        <li>루밋 OC1-CD-BLUE <b>630,000원</b> 대비 <strong>520,109원 절약</strong></li>
+        <li>일렉세이프 <b>710,000원</b> 대비 <strong>600,109원 절약</strong></li>
+      </ul>
+    </div>
+
+    <div class="parts">
+      <div class="part"><span class="k">알리 5종</span><span class="v">아래 액추에이터 100mm·96N 23,000원 + 2채널 투야 지그비 정역 컨트롤러 12,850원 + 12V 5A DC 어댑터 6,670원 + 투야 지그비 80A 1CT 에너지 미터 19,450원(할인 -389원 포함 <strong>61,581원</strong>) + 위쪽 액추에이터 100mm·96N 약 23,000원(US $16.63) = <strong>84,581원</strong></span></div>
+      <div class="part"><span class="k">하이박스</span><span class="v">유진마켓 투명 하이박스 150×200×110mm — <strong>12,500원</strong> (1개, 12/17 도착)</span></div>
+      <div class="part"><span class="k">케이블몰딩</span><span class="v">리버브 사다리꼴형 케이블몰딩 3M 15mm 화이트 — <strong>6,700원</strong> (1개, 12/21 도착)</span></div>
+      <div class="part"><span class="k">누전차단기</span><span class="v">진흥전기 주택용 누전차단기 JER-E2S(D20) 20A — <strong>6,110원</strong> (1개, 2P · 2.5kA · 0.03초 이내 · KS 인증)</span></div>
+      <div class="part"><span class="k">부자재 합계</span><span class="v">12,500 + 6,700 + 6,110 = <strong>25,310원</strong> · 알리 5종(84,581원)과 합친 최종 DIY 합계 <strong>109,891원</strong></span></div>
+    </div>
+
+    <div class="compare">
+      <div class="side">
+        <span class="side-label">온라인 완제품 강점</span>
+        <ul>
+          <li>KC·전파 인증 제품으로 안전성 검증</li>
+          <li>끼임 자동멈춤·리셋 등 안전 기능</li>
+          <li>무상 A/S 보증 · 방문 시공 30~40분</li>
+        </ul>
+      </div>
+      <div class="side win">
+        <span class="side-label">직접 시공 DIY 강점</span>
+        <ul>
+          <li>압도적인 가성비 — 완제품의 약 1/5 가격</li>
+          <li>기존 투야(Smart Life)·지그비 센서와 바로 통합</li>
+          <li>전류·온도 조건을 집 환경에 맞게 커스터마이징</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="notice">
+      <p><strong>가격 비교 참고</strong><br>온라인 시공가는 2026. 12. 30 조회 기준이며, 우집사·루밋·일렉세이프는 기본(손잡이 1개) 기준이라 상하분리형 2개 설치 시 추가 비용이 발생할 수 있습니다. 온라인 가격은 판매처 사정에 따라 달라질 수 있습니다.</p>
+    </div>
+
+    <p class="pc-note">※ 본문 3단계에서 <code>HME-32Lh C20</code>으로 소개한 누전차단기는 실제 구매 내역 기준 <strong>진흥전기 주택용 누전차단기 JER-E2S(D20) 20A</strong>(6,110원)입니다. 부자재 금액은 실제 주문 영수증 기준으로 계산했으며, 와고 커넥터·자투리 전선·직결피스 등 소모품은 제외했습니다.</p>
+
     <h2 id="wrap"><span class="step-no">✓</span>✅ 정리 — 비용과 부품 링크</h2>
 
-    <p>1탄(CT 전력계)부터 3탄(장착·하이박스·자동화)까지 부품 5종 실구매는 <strong>84,581원</strong>. 국산 상하분리형 시공(50만 원~)과 비교하면 하이박스·부자재를 더해도 <strong>절반 이하</strong>로 끝냈습니다. 에어컨을 켜면 루버창이 저절로 열리고, 끄면 닫히는 걸 직접 눈으로 보니 그동안의 삽질이 다 보상받는 느낌입니다.</p>
+    <p>1탄(CT 전력계)부터 3탄(장착·하이박스·자동화)까지 알리 부품 5종 실구매는 <strong>84,581원</strong>, 국내 부자재 3종(25,310원)까지 더한 최종 합계는 <strong>109,891원</strong>입니다. 온라인 완제품(2026. 12. 30 조회 480,000~710,000원)과 비교하면 <strong>370,109~600,109원</strong>을 아낀 셈입니다. 에어컨을 켜면 루버창이 저절로 열리고, 끄면 닫히는 걸 직접 눈으로 보니 그동안의 삽질이 다 보상받는 느낌입니다.</p>
 
     <div class="parts">
       <div class="part"><span class="k">1탄</span><span class="v"><a href="zigbee-power-meter.html">지그비 전력계 분전반 설치기</a> — 에어컨 켜짐 감지</span></div>
