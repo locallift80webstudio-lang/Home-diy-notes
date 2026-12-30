@@ -27,7 +27,7 @@
   "url":"https://locallift80webstudio-lang.github.io/Home-diy-notes/links/",
   "description":"인스타그램 @elect_wood 프로필 링크 통합 허브 — 무료 셀프 체크 도구와 최저가 픽 모음.",
   "inLanguage":"ko-KR",
-  "dateModified":"2026-12-28",
+  "dateModified":"2026-12-30",
   "isPartOf":{"@type":"WebSite","name":"홈DIY 노트","url":"https://locallift80webstudio-lang.github.io/Home-diy-notes/"}
 }
 </script>
@@ -88,6 +88,7 @@ main{padding:6px 0 26px}
 .card.featured{background:linear-gradient(180deg,#f3f9ff 0%,#ffffff 72%);border-color:#c9e0f5}
 .card.featured .ic{background:var(--ice);border-color:var(--ice-line)}
 .card.ghost{background:var(--surface-2);box-shadow:none}
+.card[hidden]{display:none!important}
 
 /* 푸터 고지 */
 .foot{margin-top:22px;background:var(--navy);color:#94a3b8;font-size:12px;line-height:1.65;
@@ -123,7 +124,7 @@ main{padding:6px 0 26px}
   <section class="sec" aria-labelledby="s1">
     <div class="sec-head">
       <h2 id="s1">지금 제일 많이 찾는 무료 체크</h2>
-      <span class="stag">설 장거리·2027 건강검진·연차·12/31 마감 · 상단 고정</span>
+      <span class="stag" id="s1stag">설 장거리·2027 건강검진·연차·12/31 마감 · 상단 고정</span>
     </div>
     <div class="list">
 
@@ -154,16 +155,16 @@ main{padding:6px 0 26px}
         <span class="chev" aria-hidden="true">›</span>
       </a>
 
-      <a class="card featured" href="../tools/dec31-check/">
+      <a class="card featured" href="../tools/dec31-check/" id="card-dec31">
         <span class="ic" aria-hidden="true">⏰</span>
         <span class="body">
           <span class="t">12월 31일 마감 2가지 1분 체크</span>
-          <span class="pill hot">D-4 · 12/31 마감</span>
+          <span class="pill hot" id="dec31Pill">D-1 · 12/31 마감</span>
         </span>
         <span class="chev" aria-hidden="true">›</span>
       </a>
 
-      <a class="card featured" href="../tools/january-money-check/">
+      <a class="card featured" href="../tools/january-money-check/" id="card-january">
         <span class="ic" aria-hidden="true">🗓️</span>
         <span class="body">
           <span class="t">2027년 1월 돈 새는 날짜 1분 체크</span>
@@ -176,7 +177,7 @@ main{padding:6px 0 26px}
         <span class="ic" aria-hidden="true">🔥</span>
         <span class="body">
           <span class="t">보일러 에러코드 1분 체크</span>
-          <span class="pill hot">12/25~26 한파 필수</span>
+          <span class="pill hot" id="boilerPill">한파 필수 체크</span>
         </span>
         <span class="chev" aria-hidden="true">›</span>
       </a>
@@ -360,10 +361,34 @@ main{padding:6px 0 26px}
   <div class="wrap">
     <p class="disc"><strong>쿠팡 파트너스 고지</strong> — 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
     <p class="disc">최저가 픽은 최저가 정보 제공·중개 페이지로, 거래 당사자가 아니며 하자·파손·분실·교환·환불·A/S 책임은 각 판매처에 있습니다.</p>
-    <p class="upd">최근 업데이트: <time datetime="2026-12-29">2026-12-29</time></p>
+    <p class="upd">최근 업데이트: <time datetime="2026-12-30">2026-12-30</time></p>
     <p class="home"><a href="../">홈DIY 노트</a> · <a href="../deals/">최저가 픽</a> · <a href="../tools/">무료 도구</a></p>
   </div>
 </footer>
 
+<script>
+(function(){
+  var DAY=86400000;
+  var now=new Date();
+  var kst=new Date(now.getTime()+9*60*60*1000); /* KST(UTC+9) 기준 오늘 날짜 */
+  var today=Date.UTC(kst.getUTCFullYear(),kst.getUTCMonth(),kst.getUTCDate());
+  var end=Date.UTC(2026,11,31); /* 2026-12-31 00:00 KST */
+  var diff=Math.round((end-today)/DAY);
+  var dec31=document.getElementById('card-dec31');
+  var pill=document.getElementById('dec31Pill');
+  var jan=document.getElementById('card-january');
+  if(diff>0){
+    pill.textContent='D-'+diff+' · 12/31 마감';
+  }else if(diff===0){
+    pill.textContent='D-Day · 오늘 마감';
+  }else{
+    /* 2027-01-01 00:00 KST부터: 12/31 마감 카드 내림 + 1월 체크 카드를 상단 우선 위치로 승격 */
+    if(dec31){dec31.hidden=true;}
+    if(jan&&jan.parentNode){jan.parentNode.insertBefore(jan,jan.parentNode.firstElementChild);}
+    var stag=document.getElementById('s1stag');
+    if(stag){stag.textContent=stag.textContent.replace('·12/31 마감','');}
+  }
+})();
+</script>
 </body>
 </html>
