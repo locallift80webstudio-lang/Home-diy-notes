@@ -30,6 +30,6 @@ Shared CSS: `assets/guides.css`.
 
 ## Prices & facts (checked 2026-12-21)
 
-- Launch prices through 2027-01-01: A $12.99 (list $16.99), B $9.99 (list $12.99), bundle $19.99 (list $24.99).
+- Launch prices through 2027-01-02 13:23 KST (A, bundle; B $9.99 ends 2027-01-02 13:41 KST — live Gumroad discount data, 2026-12-31): A $12.99 (list $16.99), B $9.99 (list $12.99), bundle $19.99 (list $24.99).
 - Gumroad: `https://locallift8.gumroad.com/l/solo-contractor-ops-dashboard`, `.../home-renovation-budget-tracker`, `.../contractor-renovation-bundle`.
-- When the launch ends (2027-01-01), update the price text/pills and the JSON-LD answers in both articles and the hub.
+- When the launch ends (2027-01-02 13:23 KST; B 13:41 KST), update the price text/pills and the JSON-LD answers in both articles and the hub, plus the launch-price pills in /global-links/ and the tools pages (contractor-estimate-calculator, mileage-1099-checklist).
